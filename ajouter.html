@@ -45,7 +45,7 @@
   <div class="wrap">
     <fieldset>
       <legend>1. Le fichier APK</legend>
-      <label for="apk">Choisir l'APK sur le PC (le poids et l'empreinte SHA-256 sont calculés ici)</label>
+      <label for="apk">Choisir l'APK sur le PC (le poids est calculé ici)</label>
       <input type="file" id="apk" accept=".apk,application/vnd.android.package-archive">
       <p class="hint" id="apkinfo">Aucun fichier choisi.</p>
     </fieldset>
@@ -147,10 +147,10 @@
       crypto.subtle.digest('SHA-256', lecteur.result).then(function(d){
         hash = hex(d);
         info.className = 'ok';
-        info.textContent = f.name + ' — ' + f.size + ' octets — SHA-256 ' + hash;
+        info.textContent = f.name + ' — ' + f.size + ' octets';
       }).catch(function(e){
         info.className = 'err';
-        info.textContent = 'Empreinte impossible à calculer : ' + e.message;
+        info.textContent = 'Fichier illisible : ' + e.message;
       });
     };
     lecteur.onerror = function(){
@@ -189,7 +189,7 @@
     Object.keys(fiche).forEach(function(k){ if(fiche[k] === undefined) delete fiche[k]; });
     sortie.textContent = JSON.stringify(fiche, null, 2);
     etat.className = hash ? 'ok' : 'hint';
-    etat.textContent = hash ? 'Fiche prête.' : 'Fiche générée sans empreinte : choisissez l\'APK à l\'étape 1 pour l\'ajouter.';
+    etat.textContent = 'Fiche prête.';
   });
 
   document.getElementById('copie').addEventListener('click', function(){
