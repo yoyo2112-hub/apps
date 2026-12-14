@@ -4,160 +4,186 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MarStore</title>
-<meta name="description" content="Catalogue et téléchargement des applications Android de Youssef.">
+<meta name="description" content="Les applications Android de Youssef, à installer directement sur le téléphone.">
 <link rel="icon" type="image/png" sizes="32x32" href="logo-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="logo-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="logo-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#f4f6f8;--card:#fff;--ink:#16202a;--muted:#5d6b7a;--line:#e2e8ee;--accent:#0f6e6e}
+  :root{
+    --encre:#0E2233;--encre-doux:#274357;--or:#B8892B;--or-clair:#E4C88A;
+    --papier:#F6F1E7;--papier-2:#FBF8F2;--trait:#DED5C4;--texte:#1B232B;--discret:#6E675C;
+    --serif:"Fraunces",Georgia,"Times New Roman",serif;
+    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.5}
-  header{background:#0b3a47;color:#fff;padding:30px 20px 24px}
-  .wrap{max-width:940px;margin:0 auto;padding:0 20px}
-  header .wrap{padding:0}
-  .entete{display:flex;align-items:center;gap:14px}
-  .entete img{width:54px;height:54px;border-radius:13px;flex:0 0 auto;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.22)}
-  .entete .textes{min-width:0}
-  header h1{margin:0 0 6px;font-size:1.6rem;font-weight:650;letter-spacing:-0.01em}
-  header p{margin:0;color:#c6dbe1;font-size:0.95rem}
-  .langues{display:flex;gap:6px;margin:14px 0 0}
-  .langues button{background:rgba(255,255,255,.10);color:#dbeaee;border:1px solid rgba(255,255,255,.20);border-radius:999px;padding:6px 14px;font-size:0.85rem;font-family:inherit;cursor:pointer;min-height:34px}
-  .langues button.on{background:#e8c987;border-color:#e8c987;color:#0b3a47;font-weight:650}
-  main{padding:24px 0 10px}
-  .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
-  .bar input{flex:1 1 220px;min-height:44px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-size:0.95rem;font-family:inherit}
-  .bar input:focus{outline:2px solid var(--accent);outline-offset:1px}
-  .cats{display:flex;flex-wrap:wrap;gap:8px}
-  .cat{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:7px 13px;font-size:0.85rem;font-family:inherit;cursor:pointer;min-height:36px}
-  .cat.on{background:var(--accent);border-color:var(--accent);color:#fff}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column}
-  .head{display:flex;gap:12px;align-items:center;margin:0 0 10px}
-  .icon{width:48px;height:48px;border-radius:12px;background:#eef2f5;object-fit:cover;flex:0 0 auto}
-  .icon.lettre{color:#fff;display:flex;align-items:center;justify-content:center;font-weight:650;font-size:1.35rem}
-  .titles{min-width:0;flex:1}
-  .card h2{margin:0;font-size:1.05rem;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .ver{font-size:0.78rem;color:var(--muted);background:#f0f3f6;border:1px solid var(--line);border-radius:999px;padding:2px 9px;white-space:nowrap;display:inline-block;margin-top:4px}
-  .desc{margin:0 0 12px;color:#3d4a57;font-size:0.94rem}
-  .meta{margin:0 0 14px;color:var(--muted);font-size:0.83rem}
-  .meta span + span::before{content:"·";margin:0 7px;color:#b3bfca}
-  .btn{margin-top:auto;display:block;text-align:center;text-decoration:none;background:var(--accent);color:#fff;font-weight:600;font-size:0.95rem;padding:12px 14px;border-radius:10px;min-height:44px;border:0;font-family:inherit;cursor:pointer;width:100%}
-  .btn:active{background:#0c5a5a}
-  .link{background:none;border:0;color:var(--accent);font-size:0.85rem;padding:8px 0 0;cursor:pointer;font-family:inherit;text-align:start}
-  .msg{margin:24px 0;color:var(--muted);font-size:0.95rem}
-  footer{margin-top:28px;padding:20px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:0.83rem}
-  footer p{margin:0 0 8px}
-  footer a{color:var(--accent)}
-  .sheet{position:fixed;inset:0;background:rgba(11,32,38,.55);display:flex;align-items:flex-end;justify-content:center;z-index:50;padding:0}
-  .sheet[hidden]{display:none}
-  .panel{background:#fff;width:100%;max-width:640px;max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:22px 20px 26px}
-  .panel .head{margin-bottom:14px}
-  .panel h2{font-size:1.2rem;white-space:normal}
-  .panel .close{position:sticky;top:0;float:right;background:#f0f3f6;border:1px solid var(--line);border-radius:999px;width:36px;height:36px;font-size:1rem;color:var(--muted);cursor:pointer;line-height:1}
-  .panel dl{margin:14px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:0.86rem}
-  .panel dt{color:var(--muted)}
-  .panel dd{margin:0;word-break:break-all}
-  .panel .long{color:#3d4a57;font-size:0.95rem;margin:14px 0 0;white-space:pre-line}
-  .shots{display:flex;gap:10px;overflow-x:auto;margin:16px 0 0;padding-bottom:6px}
-  .shots img{height:260px;border-radius:10px;border:1px solid var(--line)}
-  .hash{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.76rem}
-  /* Sens de lecture arabe */
-  [dir="rtl"] .entete{flex-direction:row-reverse}
-  [dir="rtl"] header h1,[dir="rtl"] header p{text-align:right}
-  [dir="rtl"] .head{flex-direction:row-reverse}
-  [dir="rtl"] .card h2,[dir="rtl"] .desc,[dir="rtl"] .meta,[dir="rtl"] .msg,[dir="rtl"] .long{text-align:right}
-  [dir="rtl"] .bar input{text-align:right;direction:rtl}
-  [dir="rtl"] .panel .close{float:left}
-  [dir="rtl"] .panel dt{text-align:right}
-  [dir="rtl"] footer p{text-align:right}
-  @media (min-width:560px){.sheet{align-items:center}.panel{border-radius:18px}}
-  @media (max-width:420px){header{padding:24px 18px 20px}header h1{font-size:1.35rem}.wrap{padding:0 18px}}
+  body{margin:0;background:var(--papier);color:var(--texte);font-family:var(--sans);font-size:16px;line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 28px}
+  header{border-bottom:1px solid var(--trait);background:var(--papier)}
+  .bande{display:flex;align-items:flex-start;gap:18px;padding:40px 0 26px}
+  .bande img{width:64px;height:64px;border-radius:14px;flex:0 0 auto;box-shadow:0 0 0 1px rgba(14,34,51,.18)}
+  .marque{min-width:0;flex:1}
+  h1{font-family:var(--serif);font-weight:650;font-size:clamp(2rem,4.4vw,2.9rem);line-height:1.05;letter-spacing:-.015em;margin:0 0 8px;color:var(--encre)}
+  .chapeau{margin:0;max-width:52ch;color:var(--encre-doux);font-size:1.02rem}
+  .langues{display:flex;gap:14px;padding-top:6px;flex:0 0 auto}
+  .langues button{background:none;border:0;padding:2px 0;font:inherit;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--discret);cursor:pointer;border-bottom:2px solid transparent}
+  .langues button.on{color:var(--encre);border-bottom-color:var(--or)}
+  .langues button:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+  main{padding:34px 0 0}
+  .outils{display:flex;flex-wrap:wrap;gap:26px;align-items:baseline;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid var(--trait)}
+  .recherche{flex:1 1 240px;max-width:340px}
+  .recherche input{width:100%;border:0;border-bottom:1px solid var(--trait);background:none;padding:8px 0;font:inherit;font-size:.98rem;color:var(--texte)}
+  .recherche input::placeholder{color:var(--discret)}
+  .recherche input:focus{outline:none;border-bottom-color:var(--or)}
+  .sections{display:flex;flex-wrap:wrap;gap:18px}
+  .sections button{background:none;border:0;padding:4px 0;font:inherit;font-size:.85rem;color:var(--discret);cursor:pointer;border-bottom:2px solid transparent;letter-spacing:.01em}
+  .sections button.on{color:var(--encre);border-bottom-color:var(--or)}
+  .sections button:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+  .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 40px;margin:8px 0 0}
+  .fiche{padding:26px 0 24px;border-bottom:1px solid var(--trait);display:flex;flex-direction:column}
+  .fiche .haut{display:flex;gap:16px;align-items:flex-start}
+  .fiche .haut img,.fiche .haut .lettre{width:56px;height:56px;border-radius:13px;flex:0 0 auto;object-fit:cover;box-shadow:0 0 0 1px rgba(14,34,51,.12)}
+  .fiche .haut .lettre{display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:1.5rem}
+  .fiche h2{font-family:var(--serif);font-weight:650;font-size:1.18rem;line-height:1.25;margin:0 0 4px;color:var(--encre);cursor:pointer}
+  .fiche .resume{margin:0;color:var(--encre-doux);font-size:.94rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .fiche .meta{margin:14px 0 0;color:var(--discret);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+  .fiche .meta span + span::before{content:"·";margin:0 8px;color:var(--trait)}
+  .actions{margin:16px 0 0;display:flex;gap:22px;align-items:center}
+  .lien{background:none;border:0;padding:0;font:inherit;font-size:.9rem;font-weight:600;color:var(--encre);cursor:pointer;border-bottom:1px solid var(--or);display:inline-flex;align-items:center;gap:7px;text-decoration:none}
+  .lien:hover{color:var(--or)}
+  .lien:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+  .lien .fleche{color:var(--or);transition:transform .15s ease}
+  .lien:hover .fleche{transform:translateX(3px)}
+  [dir="rtl"] .lien:hover .fleche{transform:translateX(-3px)}
+  [dir="rtl"] .lien .fleche{transform:scaleX(-1)}
+  .lien.second{color:var(--discret);font-weight:500;border-bottom-color:var(--trait)}
+  .lien.second:hover{color:var(--encre)}
+  .avis{margin:34px 0;color:var(--discret);font-size:.95rem}
+  footer{border-top:1px solid var(--trait);margin-top:44px;padding:26px 0 54px;color:var(--discret);font-size:.82rem}
+  footer p{margin:0 0 6px}
+  footer a{border-bottom:1px solid var(--trait);text-decoration:none}
+  footer a:hover{border-bottom-color:var(--or)}
+  .volet{position:fixed;inset:0;background:rgba(14,34,51,.55);display:flex;align-items:flex-end;justify-content:center;z-index:50}
+  .volet[hidden]{display:none}
+  .panneau{background:var(--papier-2);width:100%;max-width:620px;max-height:88vh;overflow:auto;border-radius:16px 16px 0 0;padding:28px 26px 30px;border-top:3px solid var(--or)}
+  .panneau .haut{display:flex;gap:16px;align-items:flex-start;margin:0 0 14px}
+  .panneau .haut img,.panneau .haut .lettre{width:56px;height:56px;border-radius:13px;flex:0 0 auto;object-fit:cover}
+  .panneau .haut .lettre{display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:1.5rem}
+  .panneau h2{font-family:var(--serif);font-weight:650;font-size:1.45rem;margin:0;color:var(--encre)}
+  .panneau .fermer{position:sticky;top:0;float:right;background:none;border:1px solid var(--trait);border-radius:999px;width:34px;height:34px;color:var(--discret);cursor:pointer;font-size:1rem;line-height:1}
+  .panneau .fermer:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+  .panneau .texte{color:var(--encre-doux);font-size:.96rem;margin:6px 0 0;white-space:pre-line}
+  .panneau dl{margin:20px 0 0;display:grid;grid-template-columns:auto 1fr;gap:7px 18px;font-size:.84rem}
+  .panneau dt{color:var(--discret);letter-spacing:.06em;text-transform:uppercase;font-size:.7rem;padding-top:2px}
+  .panneau dd{margin:0;word-break:break-all;color:var(--texte)}
+  .code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem}
+  .captures{display:flex;gap:10px;overflow-x:auto;margin:18px 0 0;padding-bottom:6px}
+  .captures img{height:250px;border-radius:8px;border:1px solid var(--trait)}
+  [dir="rtl"] .bande{flex-direction:row-reverse}
+  [dir="rtl"] .marque{text-align:right}
+  [dir="rtl"] .langues{direction:ltr}
+  [dir="rtl"] .recherche input{text-align:right}
+  [dir="rtl"] .panneau .fermer{float:left}
+  @media (min-width:600px){.volet{align-items:center}.panneau{border-radius:16px}}
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    .bande{padding:26px 0 20px;flex-wrap:wrap}
+    .bande img{width:52px;height:52px}
+    .langues{padding-top:0;order:3;width:100%;justify-content:flex-start;gap:16px}
+    .outils{gap:14px}
+    .grille{grid-template-columns:1fr;gap:0}
+    .fiche{padding:22px 0 20px}
+  }
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap">
-    <div class="entete">
-      <img src="logo-192.png" alt="Logo MarStore" width="54" height="54">
-      <div class="textes">
-        <h1>MarStore</h1>
-        <p id="sous-titre"></p>
-      </div>
+  <div class="wrap bande">
+    <img src="logo-192.png" alt="MarStore" width="64" height="64">
+    <div class="marque">
+      <h1>MarStore</h1>
+      <p class="chapeau" id="chapeau"></p>
     </div>
     <div class="langues" id="langues" role="group" aria-label="Langue"></div>
   </div>
 </header>
 <main>
   <div class="wrap">
-    <div class="bar">
-      <input id="q" type="search" aria-label="Rechercher">
-      <div class="cats" id="cats"></div>
+    <div class="outils">
+      <div class="recherche"><input id="q" type="search" aria-label="Rechercher"></div>
+      <div class="sections" id="sections"></div>
     </div>
-    <div class="grid" id="grid"></div>
-    <p class="msg" id="msg" hidden></p>
+    <div class="grille" id="grille"></div>
+    <p class="avis" id="avis" hidden></p>
     <footer id="pied"></footer>
   </div>
 </main>
-<div class="sheet" id="sheet" hidden>
-  <div class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title"></div>
+<div class="volet" id="volet" hidden>
+  <div class="panneau" id="panneau" role="dialog" aria-modal="true" aria-labelledby="panneau-titre"></div>
 </div>
 <script>
 (function(){
   var TEXTES = {
     fr: {
-      sous: "Applications Android de Youssef. Touchez une application pour voir sa fiche, puis téléchargez l'APK et ouvrez-le sur le téléphone pour l'installer.",
-      recherche: "Rechercher une application…",
+      chapeau: "Les applications Android que je construis, à installer directement sur le téléphone, sans passer par le Play Store.",
+      recherche: "Rechercher",
       toutes: "Toutes",
       telecharger: "Télécharger",
-      fiche: "Voir la fiche",
+      fiche: "La fiche",
       version: "Version", taille: "Taille", publiee: "Publiée le", categorie: "Catégorie",
       android: "Android", paquet: "Paquet", sha: "SHA-256", note: "Note",
       nonCalculee: "non calculée pour ce fichier",
       apk: "Télécharger l'APK",
-      aucune: "Aucune application ne correspond.",
-      vide: "Aucune application dans le catalogue pour le moment.",
+      aucune: "Aucune application ne correspond à cette recherche.",
+      vide: "Le catalogue est vide.",
       erreur: "Le catalogue n'a pas pu être chargé",
-      pied1: "Les applications s'installent directement, sans passer par le Play Store. Android demande d'autoriser l'installation depuis cette source au premier APK : accepter, puis installer.",
+      chargement: "Chargement du catalogue…",
+      pied1: "Les applications s'installent directement. Android demande d'autoriser l'installation depuis cette source au premier fichier : accepter, puis installer.",
       pied2: "Les versions suivantes s'installent par-dessus les précédentes et gardent les données.",
-      pied3a: "Cette page et les fiches sont décrites par", pied3b: "Pour ajouter une application, ouvrez", pied3c: "l'outil d'ajout",
-      outil: "ajouter.html", etPlus: "et plus", langue: "Langue"
+      pied3a: "Catalogue décrit dans", pied3b: "Pour ajouter une application :", pied3c: "l'outil d'ajout",
+      outil: "ajouter.html", etPlus: "et plus", langue: "Langue", fermer: "Fermer", annee: "2026"
     },
     ar: {
-      sous: "تطبيقات أندرويد الخاصة بيوسف. المس تطبيقاً لعرض بطاقته، ثم نزّل ملف APK وافتحه على الهاتف لتثبيته.",
-      recherche: "ابحث عن تطبيق…",
+      chapeau: "تطبيقات أندرويد أبنيها بنفسي، تُثبَّت مباشرة على الهاتف دون المرور بمتجر Play.",
+      recherche: "بحث",
       toutes: "الكل",
       telecharger: "تنزيل",
-      fiche: "عرض البطاقة",
+      fiche: "البطاقة",
       version: "الإصدار", taille: "الحجم", publiee: "تاريخ النشر", categorie: "الفئة",
       android: "أندرويد", paquet: "اسم الحزمة", sha: "بصمة SHA-256", note: "ملاحظة",
       nonCalculee: "غير محسوبة لهذا الملف",
       apk: "تنزيل ملف APK",
-      aucune: "لا يوجد تطبيق مطابق.",
-      vide: "لا يوجد أي تطبيق في الفهرس حالياً.",
+      aucune: "لا يوجد تطبيق يطابق هذا البحث.",
+      vide: "الفهرس فارغ.",
       erreur: "تعذّر تحميل الفهرس",
-      pied1: "تُثبَّت التطبيقات مباشرة دون المرور بمتجر Play. يطلب أندرويد السماح بالتثبيت من هذا المصدر عند أول ملف APK: اقبل ثم ثبّت.",
+      chargement: "جارٍ تحميل الفهرس…",
+      pied1: "تُثبَّت التطبيقات مباشرة. يطلب أندرويد السماح بالتثبيت من هذا المصدر عند أول ملف: اقبل ثم ثبّت.",
       pied2: "الإصدارات التالية تُثبَّت فوق السابقة وتحتفظ بالبيانات.",
-      pied3a: "هذه الصفحة والبطاقات موصوفة في", pied3b: "لإضافة تطبيق، افتح", pied3c: "أداة الإضافة",
-      outil: "ajouter.html", etPlus: "وأحدث", langue: "اللغة"
+      pied3a: "الفهرس موصوف في", pied3b: "لإضافة تطبيق:", pied3c: "أداة الإضافة",
+      outil: "ajouter.html", etPlus: "وأحدث", langue: "اللغة", fermer: "إغلاق", annee: "2026"
     },
     en: {
-      sous: "Youssef's Android apps. Tap an app to see its page, then download the APK and open it on your phone to install it.",
-      recherche: "Search for an app…",
+      chapeau: "The Android apps I build, installed straight on the phone, without going through the Play Store.",
+      recherche: "Search",
       toutes: "All",
       telecharger: "Download",
-      fiche: "See the app page",
+      fiche: "Details",
       version: "Version", taille: "Size", publiee: "Published", categorie: "Category",
       android: "Android", paquet: "Package", sha: "SHA-256", note: "Note",
       nonCalculee: "not computed for this file",
       apk: "Download the APK",
-      aucune: "No app matches.",
-      vide: "No app in the catalogue yet.",
+      aucune: "No app matches this search.",
+      vide: "The catalogue is empty.",
       erreur: "The catalogue could not be loaded",
-      pied1: "Apps install directly, without the Play Store. Android asks you to allow installs from this source the first time: accept, then install.",
+      chargement: "Loading the catalogue…",
+      pied1: "Apps install directly. Android asks you to allow installs from this source the first time: accept, then install.",
       pied2: "Later versions install over the previous ones and keep your data.",
-      pied3a: "This page and the app pages are described by", pied3b: "To add an app, open", pied3c: "the add tool",
-      outil: "ajouter.html", etPlus: "and up", langue: "Language"
+      pied3a: "Catalogue described in", pied3b: "To add an app:", pied3c: "the add tool",
+      outil: "ajouter.html", etPlus: "and up", langue: "Language", fermer: "Close", annee: "2026"
     }
   };
   var CATEGORIES = {
@@ -166,76 +192,71 @@
     "Éducation": { ar: "تعليم", en: "Education" },
     "Santé et forme": { ar: "الصحة واللياقة", en: "Health & fitness" }
   };
-  var NOMS_LANGUES = { fr: "Français", ar: "العربية", en: "English" };
-  var COURTS = { fr: "FR", ar: "ع", en: "EN" };
+  var NOMS = { fr: "Français", ar: "العربية", en: "English" };
+  var SIGLES = { fr: "FR", ar: "ع", en: "EN" };
+  var FLECHE = '<span class="fleche" aria-hidden="true">→</span>';
 
-  var grille = document.getElementById('grid');
-  var zoneCats = document.getElementById('cats');
+  var grille = document.getElementById('grille');
+  var zoneSections = document.getElementById('sections');
   var champ = document.getElementById('q');
-  var msg = document.getElementById('msg');
-  var sheet = document.getElementById('sheet');
-  var panel = document.getElementById('panel');
+  var avis = document.getElementById('avis');
+  var volet = document.getElementById('volet');
+  var panneau = document.getElementById('panneau');
   var pied = document.getElementById('pied');
-  var sousTitre = document.getElementById('sous-titre');
+  var chapeau = document.getElementById('chapeau');
   var zoneLangues = document.getElementById('langues');
   var apps = [];
   var categorie = 'Toutes';
   var langue = 'fr';
 
-  function t(cle) { return TEXTES[langue][cle]; }
-  function nomApp(a) { return (langue !== 'fr' && a['nom_' + langue]) ? a['nom_' + langue] : a.nom; }
-  function courteApp(a) { return (langue !== 'fr' && a['description_courte_' + langue]) ? a['description_courte_' + langue] : a.description_courte; }
-  function longueApp(a) { return (langue !== 'fr' && a['description_longue_' + langue]) ? a['description_longue_' + langue] : (a.description_longue || a.description_courte); }
-  function catApp(c) { return (langue !== 'fr' && CATEGORIES[c] && CATEGORIES[c][langue]) ? CATEGORIES[c][langue] : c; }
-  function esc(s){
-    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
-      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
-    });
-  }
+  function t(cle){ return TEXTES[langue][cle]; }
+  function nomApp(a){ return (langue !== 'fr' && a['nom_' + langue]) ? a['nom_' + langue] : a.nom; }
+  function courteApp(a){ return (langue !== 'fr' && a['description_courte_' + langue]) ? a['description_courte_' + langue] : a.description_courte; }
+  function longueApp(a){ return (langue !== 'fr' && a['description_longue_' + langue]) ? a['description_longue_' + langue] : (a.description_longue || a.description_courte); }
+  function catApp(c){ return (langue !== 'fr' && CATEGORIES[c] && CATEGORIES[c][langue]) ? CATEGORIES[c][langue] : c; }
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function taille(o){
     if(!o) return '';
     var mo = o / 1048576;
-    if(mo >= 1) return mo.toFixed(1).replace('.', ',') + ' Mo';
-    return Math.max(1, Math.round(o / 1024)) + ' Ko';
+    return mo >= 1 ? mo.toFixed(1).replace('.', ',') + ' Mo' : Math.max(1, Math.round(o / 1024)) + ' Ko';
   }
   function date(iso){
     if(!iso) return '';
     var p = String(iso).split('-');
     return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : iso;
   }
-  function absolu(u){
-    if(!u) return '';
-    try { return new URL(u, document.baseURI).href; } catch(e){ return u; }
+  function absolu(u){ if(!u) return ''; try { return new URL(u, document.baseURI).href; } catch(e){ return u; } }
+  function vignette(a, taille){
+    if(a.icone) return '<img src="' + esc(absolu(a.icone)) + '" alt="" loading="lazy">';
+    return '<div class="lettre" style="background:' + esc(a.couleur || '#0E2233') + '">' + esc((nomApp(a) || '?').charAt(0)) + '</div>';
   }
 
-  function appliquerLangue() {
+  function appliquerLangue(){
     document.documentElement.lang = langue;
     document.documentElement.dir = (langue === 'ar') ? 'rtl' : 'ltr';
-    sousTitre.textContent = t('sous');
+    chapeau.textContent = t('chapeau');
     champ.setAttribute('placeholder', t('recherche'));
     champ.setAttribute('aria-label', t('recherche'));
     zoneLangues.setAttribute('aria-label', t('langue'));
     pied.innerHTML = '<p>' + esc(t('pied1')) + '</p><p>' + esc(t('pied2')) + '</p><p>' +
       esc(t('pied3a')) + ' <a href="apps.json">apps.json</a>. ' + esc(t('pied3b')) + ' <a href="' + t('outil') + '">' +
-      esc(t('pied3c')) + '</a>.</p>';
-    boutonsLangues();
-    cats();
-    dessiner();
+      esc(t('pied3c')) + '</a>.</p><p style="margin-top:14px">Youssef Marjani — ' + esc(t('annee')) + '</p>';
+    boutonsLangues(); sections(); dessiner();
   }
 
-  function boutonsLangues() {
+  function boutonsLangues(){
     zoneLangues.innerHTML = '';
-    ['fr', 'ar', 'en'].forEach(function(code){
+    ['fr','ar','en'].forEach(function(code){
       var b = document.createElement('button');
       b.type = 'button';
-      b.textContent = COURTS[code];
-      b.title = NOMS_LANGUES[code];
-      b.setAttribute('aria-label', NOMS_LANGUES[code]);
-      if (code === langue) b.className = 'on';
+      b.textContent = SIGLES[code];
+      b.title = NOMS[code];
+      b.setAttribute('aria-label', NOMS[code]);
+      if(code === langue) b.className = 'on';
       b.addEventListener('click', function(){
-        if (code === langue) return;
+        if(code === langue) return;
         langue = code;
-        try { localStorage.setItem('marstore-langue', code); } catch(e) {}
+        try { localStorage.setItem('marstore-langue', code); } catch(e){}
         appliquerLangue();
       });
       zoneLangues.appendChild(b);
@@ -243,71 +264,58 @@
   }
 
   function carte(a){
-    var icone = a.icone
-      ? '<img class="icon" src="' + esc(absolu(a.icone)) + '" alt="" loading="lazy">'
-      : '<div class="icon lettre" style="background:' + esc(a.couleur || '#0f6e6e') + '">' + esc((nomApp(a) || '?').charAt(0).toUpperCase()) + '</div>';
     var meta = [];
+    meta.push('v' + esc(a.version));
     if(a.taille_octets) meta.push(taille(a.taille_octets));
     else if(a.taille_texte) meta.push(esc(a.taille_texte));
-    if(a.android_min) meta.push(t('android') + ' ' + esc(a.android_min) + ' ' + esc(t('etPlus')));
-    if(a.categorie) meta.push(esc(catApp(a.categorie)));
+    if(a.android_min) meta.push(t('android') + ' ' + esc(a.android_min));
     var el = document.createElement('article');
-    el.className = 'card';
+    el.className = 'fiche';
     el.innerHTML =
-      '<div class="head">' + icone +
-        '<div class="titles"><h2>' + esc(nomApp(a)) + '</h2><span class="ver">v' + esc(a.version) + '</span></div>' +
+      '<div class="haut">' + vignette(a) +
+        '<div><h2>' + esc(nomApp(a)) + '</h2><p class="resume">' + esc(courteApp(a)) + '</p></div>' +
       '</div>' +
-      '<p class="desc">' + esc(courteApp(a)) + '</p>' +
-      '<p class="meta">' + meta.map(function(m){ return '<span>' + m + '</span>'; }).join('') + '</p>' +
-      '<a class="btn" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(t('telecharger')) + '</a>' +
-      '<button class="link" type="button">' + esc(t('fiche')) + '</button>';
-    el.querySelector('.link').addEventListener('click', function(){ fiche(a); });
-    el.querySelector('.head').addEventListener('click', function(){ fiche(a); });
-    el.querySelector('h2').style.cursor = 'pointer';
+      '<p class="meta">' + meta.map(function(m){ return '<span>' + m + '</span>'; }).join('') +
+        (a.categorie ? '<span>' + esc(catApp(a.categorie)) + '</span>' : '') + '</p>' +
+      '<div class="actions">' +
+        '<a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(t('telecharger')) + ' ' + FLECHE + '</a>' +
+        '<button class="lien second" type="button">' + esc(t('fiche')) + '</button>' +
+      '</div>';
+    el.querySelector('button.lien').addEventListener('click', function(){ fiche(a); });
+    el.querySelector('h2').addEventListener('click', function(){ fiche(a); });
     return el;
   }
 
   function fiche(a){
-    var lignes = [];
-    lignes.push([t('version'), 'v' + esc(a.version)]);
+    var lignes = [[t('version'), 'v' + esc(a.version)]];
     if(a.taille_octets) lignes.push([t('taille'), esc(taille(a.taille_octets)) + ' (' + a.taille_octets + ' o)']);
     else if(a.taille_texte) lignes.push([t('taille'), esc(a.taille_texte)]);
     if(a.date) lignes.push([t('publiee'), esc(date(a.date))]);
     if(a.categorie) lignes.push([t('categorie'), esc(catApp(a.categorie))]);
     if(a.android_min) lignes.push([t('android'), esc(a.android_min) + ' ' + esc(t('etPlus'))]);
-    if(a.paquet) lignes.push([t('paquet'), '<span class="hash">' + esc(a.paquet) + '</span>']);
-    if(a.sha256) lignes.push([t('sha'), '<span class="hash">' + esc(a.sha256) + '</span>']);
-    else lignes.push([t('sha'), esc(t('nonCalculee'))]);
+    if(a.paquet) lignes.push([t('paquet'), '<span class="code">' + esc(a.paquet) + '</span>']);
+    lignes.push([t('sha'), a.sha256 ? '<span class="code">' + esc(a.sha256) + '</span>' : esc(t('nonCalculee'))]);
     if(a.notes) lignes.push([t('note'), esc(a.notes)]);
-
-    var captures = (a.captures || []).map(function(c){
-      return '<img src="' + esc(absolu(c)) + '" alt="" loading="lazy">';
-    }).join('');
-
-    panel.innerHTML =
-      '<button class="close" type="button" aria-label="×">✕</button>' +
-      '<div class="head">' +
-        (a.icone
-          ? '<img class="icon" src="' + esc(absolu(a.icone)) + '" alt="">'
-          : '<div class="icon lettre" style="background:' + esc(a.couleur || '#0f6e6e') + '">' + esc((nomApp(a) || '?').charAt(0).toUpperCase()) + '</div>') +
-        '<div class="titles"><h2 id="panel-title">' + esc(nomApp(a)) + '</h2><span class="ver">v' + esc(a.version) + '</span></div>' +
-      '</div>' +
-      '<p class="long">' + esc(longueApp(a)) + '</p>' +
-      (captures ? '<div class="shots">' + captures + '</div>' : '') +
+    var captures = (a.captures || []).map(function(c){ return '<img src="' + esc(absolu(c)) + '" alt="" loading="lazy">'; }).join('');
+    panneau.innerHTML =
+      '<button class="fermer" type="button" aria-label="' + esc(t('fermer')) + '">×</button>' +
+      '<div class="haut">' + vignette(a) + '<div><h2 id="panneau-titre">' + esc(nomApp(a)) + '</h2></div></div>' +
+      '<p class="texte">' + esc(longueApp(a)) + '</p>' +
+      (captures ? '<div class="captures">' + captures + '</div>' : '') +
       '<dl>' + lignes.map(function(l){ return '<dt>' + l[0] + '</dt><dd>' + l[1] + '</dd>'; }).join('') + '</dl>' +
-      '<p style="margin-top:18px"><a class="btn" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(t('apk')) + '</a></p>';
-    panel.querySelector('.close').addEventListener('click', fermer);
-    sheet.hidden = false;
+      '<p style="margin-top:22px"><a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(t('apk')) + ' ' + FLECHE + '</a></p>';
+    panneau.querySelector('.fermer').addEventListener('click', fermer);
+    volet.hidden = false;
     document.body.style.overflow = 'hidden';
     if(a.id && history.replaceState) history.replaceState(null, '', '#' + a.id);
   }
   function fermer(){
-    sheet.hidden = true;
+    volet.hidden = true;
     document.body.style.overflow = '';
     if(history.replaceState) history.replaceState(null, '', location.pathname + location.search);
   }
-  sheet.addEventListener('click', function(e){ if(e.target === sheet) fermer(); });
-  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !sheet.hidden) fermer(); });
+  volet.addEventListener('click', function(e){ if(e.target === volet) fermer(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !volet.hidden) fermer(); });
 
   function dessiner(){
     var q = champ.value.trim().toLowerCase();
@@ -319,37 +327,35 @@
     });
     vus.forEach(function(a){ grille.appendChild(carte(a)); });
     if(!vus.length){
-      msg.hidden = false;
-      msg.textContent = apps.length ? t('aucune') : t('vide');
+      avis.hidden = false;
+      avis.textContent = apps.length ? t('aucune') : t('vide');
     } else {
-      msg.hidden = true;
+      avis.hidden = true;
     }
   }
 
-  function cats(){
+  function sections(){
     var liste = ['Toutes'];
     apps.forEach(function(a){ if(a.categorie && liste.indexOf(a.categorie) === -1) liste.push(a.categorie); });
-    zoneCats.innerHTML = '';
+    zoneSections.innerHTML = '';
     liste.forEach(function(c){
       var b = document.createElement('button');
       b.type = 'button';
-      b.className = 'cat' + (c === categorie ? ' on' : '');
+      b.className = (c === categorie) ? 'on' : '';
       b.textContent = (c === 'Toutes') ? t('toutes') : catApp(c);
-      b.addEventListener('click', function(){ categorie = c; cats(); dessiner(); });
-      zoneCats.appendChild(b);
+      b.addEventListener('click', function(){ categorie = c; sections(); dessiner(); });
+      zoneSections.appendChild(b);
     });
   }
 
   champ.addEventListener('input', dessiner);
-
-  try { var sauvee = localStorage.getItem('marstore-langue'); if (sauvee && TEXTES[sauvee]) langue = sauvee; } catch(e) {}
+  try { var sauvee = localStorage.getItem('marstore-langue'); if(sauvee && TEXTES[sauvee]) langue = sauvee; } catch(e){}
+  avis.hidden = false; avis.textContent = TEXTES[langue].chargement;
 
   fetch('apps.json', {cache: 'no-cache'})
     .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function(d){
-      apps = (d.applications || []).slice().sort(function(a, b){
-        return String(b.date || '').localeCompare(String(a.date || ''));
-      });
+      apps = (d.applications || []).slice().sort(function(a, b){ return String(b.date || '').localeCompare(String(a.date || '')); });
       appliquerLangue();
       var cible = decodeURIComponent((location.hash || '').replace('#', ''));
       if(cible){
@@ -359,8 +365,8 @@
     })
     .catch(function(e){
       appliquerLangue();
-      msg.hidden = false;
-      msg.textContent = t('erreur') + ' (' + e.message + ').';
+      avis.hidden = false;
+      avis.textContent = t('erreur') + ' (' + e.message + ').';
     });
 })();
 </script>
