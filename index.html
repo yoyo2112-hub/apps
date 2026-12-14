@@ -13,7 +13,7 @@
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.5}
-  header{background:#0b3a47;color:#fff;padding:34px 20px 30px}
+  header{background:#0b3a47;color:#fff;padding:30px 20px 24px}
   .wrap{max-width:940px;margin:0 auto;padding:0 20px}
   header .wrap{padding:0}
   .entete{display:flex;align-items:center;gap:14px}
@@ -21,7 +21,10 @@
   .entete .textes{min-width:0}
   header h1{margin:0 0 6px;font-size:1.6rem;font-weight:650;letter-spacing:-0.01em}
   header p{margin:0;color:#c6dbe1;font-size:0.95rem}
-  main{padding:26px 0 10px}
+  .langues{display:flex;gap:6px;margin:14px 0 0}
+  .langues button{background:rgba(255,255,255,.10);color:#dbeaee;border:1px solid rgba(255,255,255,.20);border-radius:999px;padding:6px 14px;font-size:0.85rem;font-family:inherit;cursor:pointer;min-height:34px}
+  .langues button.on{background:#e8c987;border-color:#e8c987;color:#0b3a47;font-weight:650}
+  main{padding:24px 0 10px}
   .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
   .bar input{flex:1 1 220px;min-height:44px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-size:0.95rem;font-family:inherit}
   .bar input:focus{outline:2px solid var(--accent);outline-offset:1px}
@@ -41,7 +44,7 @@
   .meta span + span::before{content:"·";margin:0 7px;color:#b3bfca}
   .btn{margin-top:auto;display:block;text-align:center;text-decoration:none;background:var(--accent);color:#fff;font-weight:600;font-size:0.95rem;padding:12px 14px;border-radius:10px;min-height:44px;border:0;font-family:inherit;cursor:pointer;width:100%}
   .btn:active{background:#0c5a5a}
-  .link{background:none;border:0;color:var(--accent);font-size:0.85rem;padding:8px 0 0;cursor:pointer;font-family:inherit;text-align:left}
+  .link{background:none;border:0;color:var(--accent);font-size:0.85rem;padding:8px 0 0;cursor:pointer;font-family:inherit;text-align:start}
   .msg{margin:24px 0;color:var(--muted);font-size:0.95rem}
   footer{margin-top:28px;padding:20px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:0.83rem}
   footer p{margin:0 0 8px}
@@ -59,8 +62,17 @@
   .shots{display:flex;gap:10px;overflow-x:auto;margin:16px 0 0;padding-bottom:6px}
   .shots img{height:260px;border-radius:10px;border:1px solid var(--line)}
   .hash{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.76rem}
+  /* Sens de lecture arabe */
+  [dir="rtl"] .entete{flex-direction:row-reverse}
+  [dir="rtl"] header h1,[dir="rtl"] header p{text-align:right}
+  [dir="rtl"] .head{flex-direction:row-reverse}
+  [dir="rtl"] .card h2,[dir="rtl"] .desc,[dir="rtl"] .meta,[dir="rtl"] .msg,[dir="rtl"] .long{text-align:right}
+  [dir="rtl"] .bar input{text-align:right;direction:rtl}
+  [dir="rtl"] .panel .close{float:left}
+  [dir="rtl"] .panel dt{text-align:right}
+  [dir="rtl"] footer p{text-align:right}
   @media (min-width:560px){.sheet{align-items:center}.panel{border-radius:18px}}
-  @media (max-width:420px){header{padding:26px 18px 24px}header h1{font-size:1.35rem}.wrap{padding:0 18px}}
+  @media (max-width:420px){header{padding:24px 18px 20px}header h1{font-size:1.35rem}.wrap{padding:0 18px}}
 </style>
 </head>
 <body>
@@ -70,24 +82,21 @@
       <img src="logo-192.png" alt="Logo MarStore" width="54" height="54">
       <div class="textes">
         <h1>MarStore</h1>
-        <p>Applications Android de Youssef. Touchez une application pour voir sa fiche, puis téléchargez l'APK et ouvrez-le sur le téléphone pour l'installer.</p>
+        <p id="sous-titre"></p>
       </div>
     </div>
+    <div class="langues" id="langues" role="group" aria-label="Langue"></div>
   </div>
 </header>
 <main>
   <div class="wrap">
     <div class="bar">
-      <input id="q" type="search" placeholder="Rechercher une application…" aria-label="Rechercher une application">
+      <input id="q" type="search" aria-label="Rechercher">
       <div class="cats" id="cats"></div>
     </div>
     <div class="grid" id="grid"></div>
     <p class="msg" id="msg" hidden></p>
-    <footer>
-      <p>Les applications s'installent directement, sans passer par le Play Store. Android demande d'autoriser l'installation depuis cette source au premier APK : accepter, puis installer.</p>
-      <p>Les versions suivantes s'installent par-dessus les précédentes et gardent les données.</p>
-      <p>Cette page et les fiches sont décrites par <a href="apps.json">apps.json</a>. Pour ajouter une application, ouvrez <a href="ajouter.html">l'outil d'ajout</a>.</p>
-    </footer>
+    <footer id="pied"></footer>
   </div>
 </main>
 <div class="sheet" id="sheet" hidden>
@@ -95,15 +104,89 @@
 </div>
 <script>
 (function(){
+  var TEXTES = {
+    fr: {
+      sous: "Applications Android de Youssef. Touchez une application pour voir sa fiche, puis téléchargez l'APK et ouvrez-le sur le téléphone pour l'installer.",
+      recherche: "Rechercher une application…",
+      toutes: "Toutes",
+      telecharger: "Télécharger",
+      fiche: "Voir la fiche",
+      version: "Version", taille: "Taille", publiee: "Publiée le", categorie: "Catégorie",
+      android: "Android", paquet: "Paquet", sha: "SHA-256", note: "Note",
+      nonCalculee: "non calculée pour ce fichier",
+      apk: "Télécharger l'APK",
+      aucune: "Aucune application ne correspond.",
+      vide: "Aucune application dans le catalogue pour le moment.",
+      erreur: "Le catalogue n'a pas pu être chargé",
+      pied1: "Les applications s'installent directement, sans passer par le Play Store. Android demande d'autoriser l'installation depuis cette source au premier APK : accepter, puis installer.",
+      pied2: "Les versions suivantes s'installent par-dessus les précédentes et gardent les données.",
+      pied3a: "Cette page et les fiches sont décrites par", pied3b: "Pour ajouter une application, ouvrez", pied3c: "l'outil d'ajout",
+      outil: "ajouter.html", etPlus: "et plus", langue: "Langue"
+    },
+    ar: {
+      sous: "تطبيقات أندرويد الخاصة بيوسف. المس تطبيقاً لعرض بطاقته، ثم نزّل ملف APK وافتحه على الهاتف لتثبيته.",
+      recherche: "ابحث عن تطبيق…",
+      toutes: "الكل",
+      telecharger: "تنزيل",
+      fiche: "عرض البطاقة",
+      version: "الإصدار", taille: "الحجم", publiee: "تاريخ النشر", categorie: "الفئة",
+      android: "أندرويد", paquet: "اسم الحزمة", sha: "بصمة SHA-256", note: "ملاحظة",
+      nonCalculee: "غير محسوبة لهذا الملف",
+      apk: "تنزيل ملف APK",
+      aucune: "لا يوجد تطبيق مطابق.",
+      vide: "لا يوجد أي تطبيق في الفهرس حالياً.",
+      erreur: "تعذّر تحميل الفهرس",
+      pied1: "تُثبَّت التطبيقات مباشرة دون المرور بمتجر Play. يطلب أندرويد السماح بالتثبيت من هذا المصدر عند أول ملف APK: اقبل ثم ثبّت.",
+      pied2: "الإصدارات التالية تُثبَّت فوق السابقة وتحتفظ بالبيانات.",
+      pied3a: "هذه الصفحة والبطاقات موصوفة في", pied3b: "لإضافة تطبيق، افتح", pied3c: "أداة الإضافة",
+      outil: "ajouter.html", etPlus: "وأحدث", langue: "اللغة"
+    },
+    en: {
+      sous: "Youssef's Android apps. Tap an app to see its page, then download the APK and open it on your phone to install it.",
+      recherche: "Search for an app…",
+      toutes: "All",
+      telecharger: "Download",
+      fiche: "See the app page",
+      version: "Version", taille: "Size", publiee: "Published", categorie: "Category",
+      android: "Android", paquet: "Package", sha: "SHA-256", note: "Note",
+      nonCalculee: "not computed for this file",
+      apk: "Download the APK",
+      aucune: "No app matches.",
+      vide: "No app in the catalogue yet.",
+      erreur: "The catalogue could not be loaded",
+      pied1: "Apps install directly, without the Play Store. Android asks you to allow installs from this source the first time: accept, then install.",
+      pied2: "Later versions install over the previous ones and keep your data.",
+      pied3a: "This page and the app pages are described by", pied3b: "To add an app, open", pied3c: "the add tool",
+      outil: "ajouter.html", etPlus: "and up", langue: "Language"
+    }
+  };
+  var CATEGORIES = {
+    "Coran": { ar: "القرآن", en: "Quran" },
+    "Utilitaires": { ar: "أدوات", en: "Utilities" },
+    "Éducation": { ar: "تعليم", en: "Education" },
+    "Santé et forme": { ar: "الصحة واللياقة", en: "Health & fitness" }
+  };
+  var NOMS_LANGUES = { fr: "Français", ar: "العربية", en: "English" };
+  var COURTS = { fr: "FR", ar: "ع", en: "EN" };
+
   var grille = document.getElementById('grid');
   var zoneCats = document.getElementById('cats');
   var champ = document.getElementById('q');
   var msg = document.getElementById('msg');
   var sheet = document.getElementById('sheet');
   var panel = document.getElementById('panel');
+  var pied = document.getElementById('pied');
+  var sousTitre = document.getElementById('sous-titre');
+  var zoneLangues = document.getElementById('langues');
   var apps = [];
   var categorie = 'Toutes';
+  var langue = 'fr';
 
+  function t(cle) { return TEXTES[langue][cle]; }
+  function nomApp(a) { return (langue !== 'fr' && a['nom_' + langue]) ? a['nom_' + langue] : a.nom; }
+  function courteApp(a) { return (langue !== 'fr' && a['description_courte_' + langue]) ? a['description_courte_' + langue] : a.description_courte; }
+  function longueApp(a) { return (langue !== 'fr' && a['description_longue_' + langue]) ? a['description_longue_' + langue] : (a.description_longue || a.description_courte); }
+  function catApp(c) { return (langue !== 'fr' && CATEGORIES[c] && CATEGORIES[c][langue]) ? CATEGORIES[c][langue] : c; }
   function esc(s){
     return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
       return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
@@ -125,25 +208,59 @@
     try { return new URL(u, document.baseURI).href; } catch(e){ return u; }
   }
 
+  function appliquerLangue() {
+    document.documentElement.lang = langue;
+    document.documentElement.dir = (langue === 'ar') ? 'rtl' : 'ltr';
+    sousTitre.textContent = t('sous');
+    champ.setAttribute('placeholder', t('recherche'));
+    champ.setAttribute('aria-label', t('recherche'));
+    zoneLangues.setAttribute('aria-label', t('langue'));
+    pied.innerHTML = '<p>' + esc(t('pied1')) + '</p><p>' + esc(t('pied2')) + '</p><p>' +
+      esc(t('pied3a')) + ' <a href="apps.json">apps.json</a>. ' + esc(t('pied3b')) + ' <a href="' + t('outil') + '">' +
+      esc(t('pied3c')) + '</a>.</p>';
+    boutonsLangues();
+    cats();
+    dessiner();
+  }
+
+  function boutonsLangues() {
+    zoneLangues.innerHTML = '';
+    ['fr', 'ar', 'en'].forEach(function(code){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = COURTS[code];
+      b.title = NOMS_LANGUES[code];
+      b.setAttribute('aria-label', NOMS_LANGUES[code]);
+      if (code === langue) b.className = 'on';
+      b.addEventListener('click', function(){
+        if (code === langue) return;
+        langue = code;
+        try { localStorage.setItem('marstore-langue', code); } catch(e) {}
+        appliquerLangue();
+      });
+      zoneLangues.appendChild(b);
+    });
+  }
+
   function carte(a){
     var icone = a.icone
       ? '<img class="icon" src="' + esc(absolu(a.icone)) + '" alt="" loading="lazy">'
-      : '<div class="icon lettre" style="background:' + esc(a.couleur || '#0f6e6e') + '">' + esc((a.nom || '?').charAt(0).toUpperCase()) + '</div>';
+      : '<div class="icon lettre" style="background:' + esc(a.couleur || '#0f6e6e') + '">' + esc((nomApp(a) || '?').charAt(0).toUpperCase()) + '</div>';
     var meta = [];
     if(a.taille_octets) meta.push(taille(a.taille_octets));
     else if(a.taille_texte) meta.push(esc(a.taille_texte));
-    if(a.android_min) meta.push('Android ' + esc(a.android_min) + ' et plus');
-    if(a.categorie) meta.push(esc(a.categorie));
+    if(a.android_min) meta.push(t('android') + ' ' + esc(a.android_min) + ' ' + esc(t('etPlus')));
+    if(a.categorie) meta.push(esc(catApp(a.categorie)));
     var el = document.createElement('article');
     el.className = 'card';
     el.innerHTML =
       '<div class="head">' + icone +
-        '<div class="titles"><h2>' + esc(a.nom) + '</h2><span class="ver">v' + esc(a.version) + '</span></div>' +
+        '<div class="titles"><h2>' + esc(nomApp(a)) + '</h2><span class="ver">v' + esc(a.version) + '</span></div>' +
       '</div>' +
-      '<p class="desc">' + esc(a.description_courte) + '</p>' +
+      '<p class="desc">' + esc(courteApp(a)) + '</p>' +
       '<p class="meta">' + meta.map(function(m){ return '<span>' + m + '</span>'; }).join('') + '</p>' +
-      '<a class="btn" href="' + esc(absolu(a.apk)) + '" rel="noopener">Télécharger</a>' +
-      '<button class="link" type="button">Voir la fiche</button>';
+      '<a class="btn" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(t('telecharger')) + '</a>' +
+      '<button class="link" type="button">' + esc(t('fiche')) + '</button>';
     el.querySelector('.link').addEventListener('click', function(){ fiche(a); });
     el.querySelector('.head').addEventListener('click', function(){ fiche(a); });
     el.querySelector('h2').style.cursor = 'pointer';
@@ -152,33 +269,33 @@
 
   function fiche(a){
     var lignes = [];
-    lignes.push(['Version', 'v' + esc(a.version)]);
-    if(a.taille_octets) lignes.push(['Taille', esc(taille(a.taille_octets)) + ' (' + a.taille_octets + ' octets)']);
-    else if(a.taille_texte) lignes.push(['Taille', esc(a.taille_texte)]);
-    if(a.date) lignes.push(['Publiée le', esc(date(a.date))]);
-    if(a.categorie) lignes.push(['Catégorie', esc(a.categorie)]);
-    if(a.android_min) lignes.push(['Android', esc(a.android_min) + ' et plus']);
-    if(a.paquet) lignes.push(['Paquet', '<span class="hash">' + esc(a.paquet) + '</span>']);
-    if(a.sha256) lignes.push(['SHA-256', '<span class="hash">' + esc(a.sha256) + '</span>']);
-    else lignes.push(['SHA-256', 'non calculée pour ce fichier']);
-    if(a.notes) lignes.push(['Note', esc(a.notes)]);
+    lignes.push([t('version'), 'v' + esc(a.version)]);
+    if(a.taille_octets) lignes.push([t('taille'), esc(taille(a.taille_octets)) + ' (' + a.taille_octets + ' o)']);
+    else if(a.taille_texte) lignes.push([t('taille'), esc(a.taille_texte)]);
+    if(a.date) lignes.push([t('publiee'), esc(date(a.date))]);
+    if(a.categorie) lignes.push([t('categorie'), esc(catApp(a.categorie))]);
+    if(a.android_min) lignes.push([t('android'), esc(a.android_min) + ' ' + esc(t('etPlus'))]);
+    if(a.paquet) lignes.push([t('paquet'), '<span class="hash">' + esc(a.paquet) + '</span>']);
+    if(a.sha256) lignes.push([t('sha'), '<span class="hash">' + esc(a.sha256) + '</span>']);
+    else lignes.push([t('sha'), esc(t('nonCalculee'))]);
+    if(a.notes) lignes.push([t('note'), esc(a.notes)]);
 
     var captures = (a.captures || []).map(function(c){
-      return '<img src="' + esc(absolu(c)) + '" alt="Capture d\'écran de ' + esc(a.nom) + '" loading="lazy">';
+      return '<img src="' + esc(absolu(c)) + '" alt="" loading="lazy">';
     }).join('');
 
     panel.innerHTML =
-      '<button class="close" type="button" aria-label="Fermer">✕</button>' +
+      '<button class="close" type="button" aria-label="×">✕</button>' +
       '<div class="head">' +
         (a.icone
           ? '<img class="icon" src="' + esc(absolu(a.icone)) + '" alt="">'
-          : '<div class="icon lettre" style="background:' + esc(a.couleur || '#0f6e6e') + '">' + esc((a.nom || '?').charAt(0).toUpperCase()) + '</div>') +
-        '<div class="titles"><h2 id="panel-title">' + esc(a.nom) + '</h2><span class="ver">v' + esc(a.version) + '</span></div>' +
+          : '<div class="icon lettre" style="background:' + esc(a.couleur || '#0f6e6e') + '">' + esc((nomApp(a) || '?').charAt(0).toUpperCase()) + '</div>') +
+        '<div class="titles"><h2 id="panel-title">' + esc(nomApp(a)) + '</h2><span class="ver">v' + esc(a.version) + '</span></div>' +
       '</div>' +
-      '<p class="long">' + esc(a.description_longue || a.description_courte) + '</p>' +
+      '<p class="long">' + esc(longueApp(a)) + '</p>' +
       (captures ? '<div class="shots">' + captures + '</div>' : '') +
       '<dl>' + lignes.map(function(l){ return '<dt>' + l[0] + '</dt><dd>' + l[1] + '</dd>'; }).join('') + '</dl>' +
-      '<p style="margin-top:18px"><a class="btn" href="' + esc(absolu(a.apk)) + '" rel="noopener">Télécharger l\'APK</a></p>';
+      '<p style="margin-top:18px"><a class="btn" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(t('apk')) + '</a></p>';
     panel.querySelector('.close').addEventListener('click', fermer);
     sheet.hidden = false;
     document.body.style.overflow = 'hidden';
@@ -197,13 +314,13 @@
     grille.innerHTML = '';
     var vus = apps.filter(function(a){
       var okCat = categorie === 'Toutes' || a.categorie === categorie;
-      var texte = [a.nom, a.description_courte, a.description_longue, a.categorie].join(' ').toLowerCase();
+      var texte = [nomApp(a), courteApp(a), longueApp(a), catApp(a.categorie)].join(' ').toLowerCase();
       return okCat && (!q || texte.indexOf(q) !== -1);
     });
     vus.forEach(function(a){ grille.appendChild(carte(a)); });
     if(!vus.length){
       msg.hidden = false;
-      msg.textContent = apps.length ? 'Aucune application ne correspond.' : 'Aucune application dans le catalogue pour le moment.';
+      msg.textContent = apps.length ? t('aucune') : t('vide');
     } else {
       msg.hidden = true;
     }
@@ -217,7 +334,7 @@
       var b = document.createElement('button');
       b.type = 'button';
       b.className = 'cat' + (c === categorie ? ' on' : '');
-      b.textContent = c;
+      b.textContent = (c === 'Toutes') ? t('toutes') : catApp(c);
       b.addEventListener('click', function(){ categorie = c; cats(); dessiner(); });
       zoneCats.appendChild(b);
     });
@@ -225,14 +342,15 @@
 
   champ.addEventListener('input', dessiner);
 
+  try { var sauvee = localStorage.getItem('marstore-langue'); if (sauvee && TEXTES[sauvee]) langue = sauvee; } catch(e) {}
+
   fetch('apps.json', {cache: 'no-cache'})
     .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function(d){
       apps = (d.applications || []).slice().sort(function(a, b){
         return String(b.date || '').localeCompare(String(a.date || ''));
       });
-      cats();
-      dessiner();
+      appliquerLangue();
       var cible = decodeURIComponent((location.hash || '').replace('#', ''));
       if(cible){
         var ouvre = apps.filter(function(a){ return a.id === cible; })[0];
@@ -240,8 +358,9 @@
       }
     })
     .catch(function(e){
+      appliquerLangue();
       msg.hidden = false;
-      msg.textContent = 'Le catalogue n\'a pas pu être chargé (' + e.message + ').';
+      msg.textContent = t('erreur') + ' (' + e.message + ').';
     });
 })();
 </script>
