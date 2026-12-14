@@ -1,4 +1,4 @@
-# Applications de Youssef — catalogue
+# Marjani AppStore — catalogue
 
 Ce dépôt contient deux choses :
 
@@ -37,6 +37,7 @@ La page du catalogue se met à jour à la publication suivante de GitHub Pages (
   "description_courte": "Une phrase, affichée sur la carte.",
   "description_longue": "Le texte de la fiche complète.",
   "icone": "icone-telechargeur.png",
+  "couleur": "#1f6f8b",
   "captures": ["captures/telechargeur-1.png"],
   "apk": "https://github.com/yoyo2112-hub/telechargeur/releases/download/v1.6/telechargeur.apk",
   "mode_telechargement": "direct",
@@ -60,7 +61,7 @@ La page du catalogue se met à jour à la publication suivante de GitHub Pages (
 | `categorie` | non | Utilisée par les filtres de la page. |
 | `description_courte` | oui | Une phrase, affichée sur la carte. |
 | `description_longue` | non | Texte de la fiche complète. |
-| `icone` | non | Chemin dans le dépôt (`icone-…`) ou adresse complète. |
+|  `icone` | non | Chemin dans le dépôt (`icone-…`) ou adresse complète. |
 | `captures` | non | Liste d'images de captures d'écran. Vide accepté. |
 | `apk` | oui | Adresse de téléchargement de l'APK. |
 | `mode_telechargement` | non | `direct` pour un fichier servi tel quel, `navigateur` quand le lien mène à une page (gofile, Drive…) : le client ouvre alors le navigateur. |
