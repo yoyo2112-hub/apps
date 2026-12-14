@@ -45,7 +45,8 @@
       "android_min": "7.0",
       "android_min_api": 24,
       "notes": "Version pour téléviseur ou boîtier Android TV.",
-      "couleur": "#1b6b8a"
+      "couleur": "#1b6b8a",
+      "icone": "icone-islam.png"
     },
     {
       "id": "telechargeur",
@@ -66,7 +67,8 @@
       "android_min": "7.0",
       "android_min_api": 24,
       "notes": "Le poids vient de ffmpeg embarqué.",
-      "couleur": "#1f6f8b"
+      "couleur": "#1f6f8b",
+      "icone": "icone-telechargeur-512.png"
     },
     {
       "id": "centre-de-cours",
@@ -83,7 +85,8 @@
       "sha256": null,
       "date": "2026-12-12",
       "notes": "Fichier hébergé sur un autre serveur. Empreinte SHA-256 pas encore calculée.",
-      "couleur": "#2f7d5b"
+      "couleur": "#2f7d5b",
+      "icone": "icone-centre-de-cours-512.png"
     },
     {
       "id": "muscu",
@@ -99,7 +102,8 @@
       "sha256": null,
       "date": "2026-12-12",
       "notes": "Fichier hébergé sur un autre serveur. Empreinte SHA-256 pas encore calculée.",
-      "couleur": "#b4553a"
+      "couleur": "#b4553a",
+      "icone": "icone-muscu-512.png"
     }
   ]
 }
