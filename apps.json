@@ -11,9 +11,10 @@
       "version": "1.33",
       "version_code": 35,
       "paquet": "com.youssef.islam",
+      "icone": "icone-islam.png",
       "categorie": "Coran",
-      "description_courte": "Le Coran verset par verset, avec la lecture audio et les horaires de prière du Maroc.",
-      "description_longue": "Le Coran affiché verset par verset, avec la lecture audio et les horaires de prière du Maroc. Tout fonctionne sur le téléphone : les textes et l'audio sont embarqués, l'application n'a pas besoin de compte.",
+      "description_courte": "Le Coran complet en arabe, avec 14 récitateurs, le téléchargement des sourates pour l'écoute hors ligne, les horaires de prière et la direction de la qibla.",
+      "description_longue": "Application de lecture et d'écoute du Coran, en arabe et en français. Le texte complet est inclus dans l'application et se lit sourate par sourate ; 14 récitateurs sont proposés, en streaming ou après téléchargement pour l'écoute sans internet, avec lecture en arrière-plan et commandes depuis l'écran verrouillé. Elle réunit aussi les horaires de prière calculés sur le téléphone selon la méthode du ministère marocain des Habous, les notifications de prière, la direction de la qibla, trois recueils de hadiths et les adhkar du quotidien. Aucune donnée personnelle n'est collectée : les réglages, les signets et les téléchargements restent sur le téléphone, et seuls les fichiers audio sont récupérés depuis internet.",
       "captures": [],
       "apk": "https://github.com/yoyo2112-hub/islam/releases/download/v1.33/1-islam-v1.33.apk",
       "mode_telechargement": "direct",
@@ -22,7 +23,8 @@
       "date": "2026-12-13",
       "android_min": "7.0",
       "android_min_api": 24,
-      "couleur": "#0f6e6e"
+      "couleur": "#0f6e6e",
+      "notes": "Compatible Android Auto : correctif vérifié sur la version 1.31, repris dans les versions suivantes."
     },
     {
       "id": "islam-tv",
