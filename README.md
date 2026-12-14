@@ -1,4 +1,4 @@
-# Marjani AppStore — catalogue
+# MarStore — catalogue
 
 Ce dépôt contient deux choses :
 
