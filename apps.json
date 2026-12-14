@@ -6,8 +6,8 @@
   "applications": [
     {
       "id": "islam",
-      "nom": "Islam",
-      "nom_origine": "القرآن الكريم",
+      "nom": "القرآن الكريم للهاتف",
+      "nom_origine": "Islam — Coran pour le téléphone",
       "version": "1.33",
       "version_code": 35,
       "paquet": "com.youssef.islam",
@@ -48,27 +48,6 @@
       "couleur": "#1b6b8a"
     },
     {
-      "id": "muqri-warsh",
-      "nom": "Muqri Warsh",
-      "nom_origine": "مُقرئ ورش",
-      "version": "1.0.0",
-      "version_code": 1,
-      "paquet": "dev.yusuf.muqriwarsh",
-      "categorie": "Coran",
-      "description_courte": "Un professeur de récitation du Coran dans l'application : il écoute, se tait quand c'est juste et reprend en cas d'erreur.",
-      "description_longue": "Un professeur de récitation du Coran dans l'application, sur la lecture Warsh : il écoute, se tait quand c'est juste et reprend en cas d'erreur. Une clé Gemini gratuite est demandée au premier lancement ; elle reste sur le téléphone.",
-      "captures": [],
-      "apk": "https://github.com/yoyo2112-hub/muqri-warsh/releases/download/v1.0.0/muqriwarsh-1.0.0.apk",
-      "mode_telechargement": "direct",
-      "taille_octets": 12609060,
-      "sha256": "2f86e34304e095b8f4e2d102232aa3bd6fbec81e9e6f07c85bc504a62389bc5a",
-      "date": "2026-12-13",
-      "android_min": "7.0",
-      "android_min_api": 24,
-      "notes": "Une clé Gemini gratuite est demandée au premier lancement ; elle reste sur le téléphone.",
-      "couleur": "#6b4f8a"
-    },
-    {
       "id": "telechargeur",
       "nom": "Téléchargeur universel",
       "nom_origine": "Downloader",
@@ -88,24 +67,6 @@
       "android_min_api": 24,
       "notes": "Le poids vient de ffmpeg embarqué.",
       "couleur": "#1f6f8b"
-    },
-    {
-      "id": "touches",
-      "nom": "Touches",
-      "version": "2.2.0",
-      "categorie": "Musique",
-      "description_courte": "Le clavier musical oriental : instruments acoustiques enregistrés, rythmes arabes et maqams.",
-      "description_longue": "Le clavier musical oriental : instruments acoustiques enregistrés, rythmes arabes et maqams. Fonctionne hors ligne et ne demande aucune permission.",
-      "captures": [],
-      "apk": "https://gofile.io/d/P9RLqYys",
-      "mode_telechargement": "navigateur",
-      "taille_texte": "30,7 Mo",
-      "sha256": null,
-      "date": "2026-12-13",
-      "android_min": "8.0",
-      "android_min_api": 26,
-      "notes": "Fichier hébergé sur un autre serveur (au-delà de la limite de 25 Mo par fichier ici). Sur la page, prenez touches-2.2.0.apk. Empreinte SHA-256 pas encore calculée : le fichier sera vérifié quand il sera réhébergé sur GitHub.",
-      "couleur": "#7b4b94"
     },
     {
       "id": "centre-de-cours",
