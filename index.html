@@ -171,8 +171,13 @@
     panel.querySelector('.close').addEventListener('click', fermer);
     sheet.hidden = false;
     document.body.style.overflow = 'hidden';
+    if(a.id && history.replaceState) history.replaceState(null, '', '#' + a.id);
   }
-  function fermer(){ sheet.hidden = true; document.body.style.overflow = ''; }
+  function fermer(){
+    sheet.hidden = true;
+    document.body.style.overflow = '';
+    if(history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+  }
   sheet.addEventListener('click', function(e){ if(e.target === sheet) fermer(); });
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !sheet.hidden) fermer(); });
 
@@ -217,6 +222,11 @@
       });
       cats();
       dessiner();
+      var cible = decodeURIComponent((location.hash || '').replace('#', ''));
+      if(cible){
+        var ouvre = apps.filter(function(a){ return a.id === cible; })[0];
+        if(ouvre) fiche(ouvre);
+      }
     })
     .catch(function(e){
       msg.hidden = false;
