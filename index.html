@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marjani AppStore</title>
 <meta name="description" content="Catalogue et téléchargement des applications Android de Youssef.">
+<link rel="icon" type="image/png" sizes="32x32" href="logo-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="logo-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="logo-192.png">
 <style>
   :root{--bg:#f4f6f8;--card:#fff;--ink:#16202a;--muted:#5d6b7a;--line:#e2e8ee;--accent:#0f6e6e}
   *{box-sizing:border-box}
@@ -13,6 +16,9 @@
   header{background:#0b3a47;color:#fff;padding:34px 20px 30px}
   .wrap{max-width:940px;margin:0 auto;padding:0 20px}
   header .wrap{padding:0}
+  .entete{display:flex;align-items:center;gap:14px}
+  .entete img{width:54px;height:54px;border-radius:13px;flex:0 0 auto;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.22)}
+  .entete .textes{min-width:0}
   header h1{margin:0 0 6px;font-size:1.6rem;font-weight:650;letter-spacing:-0.01em}
   header p{margin:0;color:#c6dbe1;font-size:0.95rem}
   main{padding:26px 0 10px}
@@ -60,8 +66,13 @@
 <body>
 <header>
   <div class="wrap">
-    <h1>Marjani AppStore</h1>
-    <p>Applications Android de Youssef. Touchez une application pour voir sa fiche, puis téléchargez l'APK et ouvrez-le sur le téléphone pour l'installer.</p>
+    <div class="entete">
+      <img src="logo-192.png" alt="Logo Marjani AppStore" width="54" height="54">
+      <div class="textes">
+        <h1>Marjani AppStore</h1>
+        <p>Applications Android de Youssef. Touchez une application pour voir sa fiche, puis téléchargez l'APK et ouvrez-le sur le téléphone pour l'installer.</p>
+      </div>
+    </div>
   </div>
 </header>
 <main>
