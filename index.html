@@ -295,7 +295,6 @@
     if(a.categorie) lignes.push([t('categorie'), esc(catApp(a.categorie))]);
     if(a.android_min) lignes.push([t('android'), esc(a.android_min) + ' ' + esc(t('etPlus'))]);
     if(a.paquet) lignes.push([t('paquet'), '<span class="code">' + esc(a.paquet) + '</span>']);
-    lignes.push([t('sha'), a.sha256 ? '<span class="code">' + esc(a.sha256) + '</span>' : esc(t('nonCalculee'))]);
     if(a.notes) lignes.push([t('note'), esc(a.notes)]);
     var captures = (a.captures || []).map(function(c){ return '<img src="' + esc(absolu(c)) + '" alt="" loading="lazy">'; }).join('');
     panneau.innerHTML =
