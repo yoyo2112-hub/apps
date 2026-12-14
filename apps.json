@@ -144,6 +144,33 @@
       "paquet": "com.muscu.app",
       "android_min": "7.0",
       "android_min_api": 24
+    },
+    {
+      "id": "cadran-studio",
+      "nom": "Cadran Studio",
+      "nom_origine": "Cadran Studio",
+      "version": "1.2",
+      "version_code": 3,
+      "paquet": "ma.youssef.cadrans",
+      "icone": "icone-cadran-512.png",
+      "categorie": "Montre",
+      "description_courte": "Composez un cadran et envoyez-le sur la montre.",
+      "description_longue": "Un atelier de cadrans pour Galaxy Watch : 102 modèles rangés en quatorze familles, un aperçu grandeur réelle, des favoris, un tirage au hasard quand vous hésitez, et l'envoi du cadran terminé directement sur la montre. Gratuit, sans publicité, sans compte, et rien ne quitte le téléphone.",
+      "description_courte_ar": "صمّم واجهة ساعة وأرسلها إلى الساعة.",
+      "description_courte_en": "Design a watch face and send it to the watch.",
+      "description_longue_ar": "ورشة لواجهات الساعة من أجل Galaxy Watch: ١٠٢ نموذجاً في أربع عشرة عائلة، ومعاينة بالحجم الحقيقي، ومفضّلة، واختيار عشوائي عند التردد، وإرسال الواجهة الجاهزة إلى الساعة مباشرة. مجاناً، بلا إعلانات ولا حساب، ولا شيء يخرج من الهاتف.",
+      "description_longue_en": "A watch-face workshop for Galaxy Watch: 102 designs in fourteen families, a full-size preview, favourites, a random pick when you hesitate, and the finished face sent straight to the watch. Free, no ads, no account, and nothing leaves the phone.",
+      "apk": "https://github.com/yoyo2112-hub/apps/releases/download/cadran-studio-v1.2/cadran-studio-v1.2-c8ef6b84.apk",
+      "mode_telechargement": "direct",
+      "taille_octets": 4539594,
+      "sha256": "c8ef6b84cebe5572b59c3894f355159b94a3327610c9a4e0b27f044b00b3b27f",
+      "date": "2026-12-14",
+      "android_min": "7.0",
+      "android_min_api": 24,
+      "couleur": "#0E2233",
+      "notes": "La première fois, activez le débogage sans fil sur la montre et saisissez son adresse, son port et le code à six chiffres. Ensuite, un appui suffit.",
+      "notes_ar": "في المرة الأولى، شغّل تصحيح الأخطاء اللاسلكي على الساعة وأدخل عنوانها ومنفذها والرمز المكوّن من ستة أرقام. بعد ذلك تكفي ضغطة واحدة.",
+      "notes_en": "The first time, turn on wireless debugging on the watch and enter its address, port and six-digit code. After that, one tap is enough."
     }
   ]
 }
