@@ -28,8 +28,8 @@
     },
     {
       "id": "islam-tv",
-      "nom": "Islam TV",
-      "nom_origine": "القرآن TV",
+      "nom": "القرآن الكريم للتلفاز",
+      "nom_origine": "Islam TV — Coran pour la télévision",
       "version": "1.3",
       "version_code": 6,
       "paquet": "com.youssef.islamtv",
