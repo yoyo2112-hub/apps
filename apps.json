@@ -171,6 +171,37 @@
       "notes": "La première fois, activez le débogage sans fil sur la montre et saisissez son adresse, son port et le code à six chiffres. Ensuite, un appui suffit.",
       "notes_ar": "في المرة الأولى، شغّل تصحيح الأخطاء اللاسلكي على الساعة وأدخل عنوانها ومنفذها والرمز المكوّن من ستة أرقام. بعد ذلك تكفي ضغطة واحدة.",
       "notes_en": "The first time, turn on wireless debugging on the watch and enter its address, port and six-digit code. After that, one tap is enough."
+    },
+    {
+      "id": "mes-cameras",
+      "nom": "Mes Caméras",
+      "nom_origine": "Mes Caméras",
+      "plateforme": "windows",
+      "version": "1.0.0",
+      "version_code": 0,
+      "paquet": "",
+      "icone": "icone-mes-cameras-512.png",
+      "categorie": "Windows",
+      "description_courte": "Vos caméras et vos enregistreurs sur le réseau local, en direct.",
+      "description_longue": "Un logiciel Windows pour retrouver les caméras et les enregistreurs branchés sur votre réseau local, les ouvrir en direct et prendre une image. Il reconnaît les appareils ONVIF et les marques courantes, lit le flux RTSP avec ffmpeg embarqué, et parle français, arabe et anglais. Il ne fait pas encore d'enregistrement vidéo, ne relit pas les enregistrements du DVR et ne détecte pas les mouvements : pour ça, il faut passer par l'application du fabricant. Les caméras doivent être sur le même réseau local que le PC. Le programme n'est pas signé : Windows affichera un avertissement au premier lancement, il faut choisir « Informations complémentaires » puis « Exécuter quand même ». Il n'a pas encore été lancé sur un vrai poste Windows : la structure du paquet, la licence et le direct RTSP sont vérifiés ; le premier lancement et l'affichage restent à confirmer sur votre machine.",
+      "description_courte_ar": "كاميراتك ومسجّلاتك على الشبكة المحلية، مباشرة.",
+      "description_courte_en": "Your cameras and recorders on the local network, live.",
+      "description_longue_ar": "برنامج لنظام Windows يعثر على الكاميرات والمسجّلات الموصولة بشبكتك المحلية، ويفتحها مباشرة ويلتقط صورة. يتعرّف على أجهزة ONVIF والعلامات الشائعة، ويقرأ بث RTSP عبر ffmpeg المضمَّن، ويتحدث بالفرنسية والعربية والإنجليزية. لا يسجّل الفيديو بعد، ولا يعيد تشغيل تسجيلات المسجّل، ولا يكشف الحركة: لذلك يلزم تطبيق الشركة المصنّعة. ويجب أن تكون الكاميرات على الشبكة المحلية نفسها التي عليها الحاسوب. البرنامج غير موقَّع: سيعرض Windows تحذيراً عند أول تشغيل، اختر «معلومات إضافية» ثم «تشغيل على أي حال». ولم يُشغَّل بعد على حاسوب Windows حقيقي: المُتحقَّق منه هو بنية الحزمة والترخيص والبث المباشر RTSP، ويبقى التشغيل الأول والعرض للتأكيد على جهازك.",
+      "description_longue_en": "A Windows program that finds the cameras and recorders plugged into your local network, opens them live and grabs a still image. It recognises ONVIF devices and common brands, reads RTSP with ffmpeg built in, and speaks French, Arabic and English. It does not record video yet, does not play back the recorder's recordings and does not detect motion: for that, use the manufacturer's app. The cameras must be on the same local network as the PC. The program is not signed: Windows will show a warning on first launch, choose More info then Run anyway. It has not yet been run on a real Windows machine: the package structure, the licence and the RTSP stream are verified; the first launch and the display still have to be confirmed on your computer.",
+      "apk": "https://github.com/yoyo2112-hub/mes-cameras/releases/download/v1.0.0/MesCameras-Windows-1.0.zip",
+      "mode_telechargement": "direct",
+      "taille_octets": 217482790,
+      "sha256": "4f9f8bf7e0a3b3116b6ed3e46d0fc497deb09f5b3d4d1ba9abcf398c6bdcd812",
+      "date": "2026-12-15",
+      "android_min": "",
+      "android_min_api": 0,
+      "systeme": "Windows 10 ou Windows 11, 64 bits uniquement",
+      "couleur": "#0E2233",
+      "notes": "Le programme demande une activation liée au PC, avec un code à demander à l'éditeur. Sans activation, il fonctionne quatorze jours en entier, puis passe en lecture seule.",
+      "notes_ar": "يطلب البرنامج تفعيلاً مرتبطاً بالحاسوب، برمز يُطلب من الناشر. بدون تفعيل يعمل بكامل وظائفه أربعة عشر يوماً، ثم ينتقل إلى وضع القراءة فقط.",
+      "notes_en": "The program asks for an activation tied to the PC, with a code to request from the publisher. Without activation it runs in full for fourteen days, then switches to read-only.",
+      "nom_ar": "كاميراتي",
+      "nom_en": "Mes Caméras"
     }
   ]
 }
