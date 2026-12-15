@@ -54,6 +54,7 @@
   .fiche .meta{margin:14px 0 0;color:var(--discret);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:flex;flex-wrap:wrap;align-items:baseline;row-gap:5px}
   .fiche .meta span{white-space:nowrap}
   .fiche .meta span:not(:last-child)::after{content:"·";margin:0 7px;color:var(--trait)}
+  .fiche .avertissement{margin:14px 0 0;padding-left:10px;border-left:2px solid var(--or);font-size:.82rem;line-height:1.45;color:var(--encre-doux)}
   .actions{margin:16px 0 0;display:flex;gap:22px;align-items:center}
   .lien{background:none;border:0;padding:0;font:inherit;font-size:.9rem;font-weight:600;color:var(--encre);cursor:pointer;border-bottom:1px solid var(--or);display:inline-flex;align-items:center;gap:7px;text-decoration:none}
   .lien:hover{color:var(--or)}
@@ -218,6 +219,7 @@
   function t(cle){ return TEXTES[langue][cle]; }
   function nomApp(a){ return (langue !== 'fr' && a['nom_' + langue]) ? a['nom_' + langue] : a.nom; }
   function courteApp(a){ return (langue !== 'fr' && a['description_courte_' + langue]) ? a['description_courte_' + langue] : a.description_courte; }
+  function avertApp(a){ return (langue !== 'fr' && a['avertissement_' + langue]) ? a['avertissement_' + langue] : a.avertissement; }
   function noteApp(a){ return (langue !== 'fr' && a['notes_' + langue]) ? a['notes_' + langue] : a.notes; }
   function longueApp(a){ return (langue !== 'fr' && a['description_longue_' + langue]) ? a['description_longue_' + langue] : (a.description_longue || a.description_courte); }
   function catApp(c){ return (langue !== 'fr' && CATEGORIES[c] && CATEGORIES[c][langue]) ? CATEGORIES[c][langue] : c; }
@@ -286,6 +288,7 @@
       '</div>' +
       '<p class="meta">' + meta.map(function(m){ return '<span>' + m + '</span>'; }).join('') +
         (a.categorie ? '<span>' + esc(catApp(a.categorie)) + '</span>' : '') + '</p>' +
+      (avertApp(a) ? '<p class="avertissement">' + esc(avertApp(a)) + '</p>' : '') +
       '<div class="actions">' +
         '<a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('telecharger')) + ' ' + FLECHE + '</a>' +
         '<button class="lien second" type="button">' + esc(t('fiche')) + '</button>' +
