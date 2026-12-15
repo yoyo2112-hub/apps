@@ -2,7 +2,7 @@
   "format": "mon-store/1",
   "titre": "MarStore",
   "sous_titre": "Applications Android et programmes Windows de Youssef. Touchez une entrée pour voir sa fiche, puis téléchargez le fichier.",
-  "mis_a_jour": "2026-12-14",
+  "mis_a_jour": "2026-12-15",
   "applications": [
     {
       "id": "islam",
@@ -254,6 +254,31 @@
       "android_min": "8.0",
       "android_min_api": 26,
       "couleur": "#0E2233"
+    },
+    {
+      "id": "animaux-ar",
+      "nom": "Animaux AR",
+      "nom_origine": "Animaux AR",
+      "plateforme": "android",
+      "version": "1.2",
+      "version_code": 3,
+      "paquet": "ma.youssef.animauxar",
+      "icone": "2-animaux-ar-icon-512-16122c44.png",
+      "categorie": "Jeux enfants",
+      "description_courte": "Posez un animal sur la tête des personnes que vous filmez : jusqu'à cinq visages suivis en même temps.",
+      "description_longue": "Posez un animal sur la tête des personnes que vous filmez : jusqu'à cinq visages suivis en même temps, un animal différent par personne, douze animaux dessinés à la main et une photo enregistrée dans la galerie. Tout se passe sur le téléphone, sans compte, sans publicité et sans aucune connexion : l'application n'a même pas l'autorisation d'accéder au réseau. Elle demande une seule autorisation, la caméra.",
+      "description_courte_ar": "ضع حيواناً على رأس الأشخاص الذين تصوّرهم: حتى خمسة وجوه في الوقت نفسه.",
+      "description_longue_ar": "ضع حيواناً على رأس الأشخاص الذين تصوّرهم: حتى خمسة وجوه تُتابَع في الوقت نفسه، ولكل شخص حيوان مختلف، واثنا عشر حيواناً مرسوماً يدوياً، وصورة تُحفظ في المعرض. كل شيء يجري على الهاتف، بلا حساب ولا إعلانات ولا أي اتصال: التطبيق لا يملك حتى إذن الوصول إلى الشبكة. ولا يطلب إلا إذناً واحداً هو الكاميرا.",
+      "description_courte_en": "Put an animal on the head of the people you film: up to five faces tracked at once.",
+      "description_longue_en": "Put an animal on the head of the people you film: up to five faces tracked at the same time, a different animal for each person, twelve hand-drawn animals and a photo saved to the gallery. Everything happens on the phone, with no account, no ads and no connection at all: the app is not even allowed to reach the network. It asks for a single permission, the camera.",
+      "apk": "https://yoyo2112-hub.github.io/apps/1-AnimauxAR-1.2-4bbf175d.apk",
+      "mode_telechargement": "direct",
+      "taille_octets": 15136011,
+      "sha256": "d99b75dc1e7b554d1550aeefa537665ea48f0e9e1a76ff6fa4bea5d2f20f9f24",
+      "date": "2026-12-15",
+      "android_min": "10",
+      "android_min_api": 29,
+      "couleur": "#7A5A1E"
     }
   ]
 }
