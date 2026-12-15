@@ -229,7 +229,9 @@
       "date": "2026-12-15",
       "android_min": "7.0",
       "android_min_api": 24,
-      "couleur": "#0E2233"
+      "couleur": "#0E2233",
+      "nom_ar": "كاميراتي (أندرويد)",
+      "nom_en": "My Cameras (Android)"
     }
   ]
 }
