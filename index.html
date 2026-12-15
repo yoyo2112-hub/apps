@@ -48,6 +48,7 @@
   .fiche .haut{display:flex;gap:16px;align-items:flex-start}
   .fiche .haut img,.fiche .haut .lettre{width:56px;height:56px;border-radius:13px;flex:0 0 auto;object-fit:cover;box-shadow:0 0 0 1px rgba(14,34,51,.12)}
   .fiche .haut .lettre{display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:1.5rem}
+  .fiche h2 .plateforme{font-family:var(--sans);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--or);border:1px solid var(--or);border-radius:2px;padding:2px 5px;margin-left:9px;vertical-align:2px}
   .fiche h2{font-family:var(--serif);font-weight:650;font-size:1.18rem;line-height:1.25;margin:0 0 4px;color:var(--encre);cursor:pointer}
   .fiche .resume{margin:0;color:var(--encre-doux);font-size:.94rem;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:pretty}
   .fiche .meta{margin:14px 0 0;color:var(--discret);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:flex;flex-wrap:wrap;align-items:baseline;row-gap:5px}
@@ -135,7 +136,8 @@
       telecharger: "Télécharger",
       fiche: "La fiche",
       version: "Version", taille: "Taille", publiee: "Publiée le", categorie: "Catégorie",
-      android: "Android", paquet: "Paquet", sha: "SHA-256", note: "Note",
+      android: "Android", paquet: "Paquet", note: "Note", systeme: "Système",
+      telechargerWindows: "Télécharger pour Windows", badgeWindows: "Windows",
       nonCalculee: "non calculée pour ce fichier",
       apk: "Télécharger l'APK",
       aucune: "Aucune application ne correspond à cette recherche.",
@@ -154,7 +156,8 @@
       telecharger: "تنزيل",
       fiche: "البطاقة",
       version: "الإصدار", taille: "الحجم", publiee: "تاريخ النشر", categorie: "الفئة",
-      android: "أندرويد", paquet: "اسم الحزمة", sha: "بصمة SHA-256", note: "ملاحظة",
+      android: "أندرويد", paquet: "اسم الحزمة", note: "ملاحظة", systeme: "النظام",
+      telechargerWindows: "تنزيل لويندوز", badgeWindows: "ويندوز",
       nonCalculee: "غير محسوبة لهذا الملف",
       apk: "تنزيل ملف APK",
       aucune: "لا يوجد تطبيق يطابق هذا البحث.",
@@ -173,7 +176,8 @@
       telecharger: "Download",
       fiche: "Details",
       version: "Version", taille: "Size", publiee: "Published", categorie: "Category",
-      android: "Android", paquet: "Package", sha: "SHA-256", note: "Note",
+      android: "Android", paquet: "Package", note: "Note", systeme: "System",
+      telechargerWindows: "Download for Windows", badgeWindows: "Windows",
       nonCalculee: "not computed for this file",
       apk: "Download the APK",
       aucune: "No app matches this search.",
@@ -191,7 +195,8 @@
     "Utilitaires": { ar: "أدوات", en: "Utilities" },
     "Éducation": { ar: "تعليم", en: "Education" },
     "Santé et forme": { ar: "الصحة واللياقة", en: "Health & fitness" },
-    "Montre": { ar: "الساعة", en: "Watch" }
+    "Montre": { ar: "الساعة", en: "Watch" },
+    "Windows": { ar: "ويندوز", en: "Windows" }
   };
   var NOMS = { fr: "Français", ar: "العربية", en: "English" };
   var SIGLES = { fr: "FR", ar: "ع", en: "EN" };
@@ -276,12 +281,13 @@
     el.className = 'fiche';
     el.innerHTML =
       '<div class="haut">' + vignette(a) +
-        '<div><h2>' + esc(nomApp(a)) + '</h2><p class="resume">' + esc(courteApp(a)) + '</p></div>' +
+        '<div><h2>' + esc(nomApp(a)) + (a.plateforme === 'windows' ? '<span class="plateforme">' + esc(t('badgeWindows')) + '</span>' : '') + '</h2>'
+          + '<p class="resume">' + esc(courteApp(a)) + '</p></div>' +
       '</div>' +
       '<p class="meta">' + meta.map(function(m){ return '<span>' + m + '</span>'; }).join('') +
         (a.categorie ? '<span>' + esc(catApp(a.categorie)) + '</span>' : '') + '</p>' +
       '<div class="actions">' +
-        '<a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(t('telecharger')) + ' ' + FLECHE + '</a>' +
+        '<a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('telecharger')) + ' ' + FLECHE + '</a>' +
         '<button class="lien second" type="button">' + esc(t('fiche')) + '</button>' +
       '</div>';
     el.querySelector('button.lien').addEventListener('click', function(){ fiche(a); });
@@ -295,7 +301,8 @@
     else if(a.taille_texte) lignes.push([t('taille'), esc(a.taille_texte)]);
     if(a.date) lignes.push([t('publiee'), esc(date(a.date))]);
     if(a.categorie) lignes.push([t('categorie'), esc(catApp(a.categorie))]);
-    if(a.android_min) lignes.push([t('android'), esc(a.android_min) + ' ' + esc(t('etPlus'))]);
+    if(a.plateforme === 'windows') { if(a.systeme) lignes.push([t('systeme'), esc(a.systeme)]); }
+    else if(a.android_min) lignes.push([t('android'), esc(a.android_min) + ' ' + esc(t('etPlus'))]);
     if(a.paquet) lignes.push([t('paquet'), '<span class="code">' + esc(a.paquet) + '</span>']);
     if(noteApp(a)) lignes.push([t('note'), esc(noteApp(a))]);
     var captures = (a.captures || []).map(function(c){ return '<img src="' + esc(absolu(c)) + '" alt="" loading="lazy">'; }).join('');
@@ -305,7 +312,7 @@
       '<p class="texte">' + esc(longueApp(a)) + '</p>' +
       (captures ? '<div class="captures">' + captures + '</div>' : '') +
       '<dl>' + lignes.map(function(l){ return '<dt>' + l[0] + '</dt><dd>' + l[1] + '</dd>'; }).join('') + '</dl>' +
-      '<p style="margin-top:22px"><a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(t('apk')) + ' ' + FLECHE + '</a></p>';
+      '<p style="margin-top:22px"><a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('apk')) + ' ' + FLECHE + '</a></p>';
     panneau.querySelector('.fermer').addEventListener('click', fermer);
     volet.hidden = false;
     document.body.style.overflow = 'hidden';
