@@ -137,7 +137,7 @@
       telecharger: "Télécharger",
       fiche: "La fiche",
       version: "Version", taille: "Taille", publiee: "Publiée le", categorie: "Catégorie",
-      android: "Android", paquet: "Paquet", note: "Note", systeme: "Système",
+      android: "Android", paquet: "Paquet", note: "Note", systeme: "Système", configuration: "Configuration requise",
       telechargerWindows: "Télécharger pour Windows", badgeWindows: "Windows",
       nonCalculee: "non calculée pour ce fichier",
       apk: "Télécharger l'APK",
@@ -157,7 +157,7 @@
       telecharger: "تنزيل",
       fiche: "البطاقة",
       version: "الإصدار", taille: "الحجم", publiee: "تاريخ النشر", categorie: "الفئة",
-      android: "أندرويد", paquet: "اسم الحزمة", note: "ملاحظة", systeme: "النظام",
+      android: "أندرويد", paquet: "اسم الحزمة", note: "ملاحظة", systeme: "النظام", configuration: "التهيئة المطلوبة",
       telechargerWindows: "تنزيل لويندوز", badgeWindows: "ويندوز",
       nonCalculee: "غير محسوبة لهذا الملف",
       apk: "تنزيل ملف APK",
@@ -177,7 +177,7 @@
       telecharger: "Download",
       fiche: "Details",
       version: "Version", taille: "Size", publiee: "Published", categorie: "Category",
-      android: "Android", paquet: "Package", note: "Note", systeme: "System",
+      android: "Android", paquet: "Package", note: "Note", systeme: "System", configuration: "Requirements",
       telechargerWindows: "Download for Windows", badgeWindows: "Windows",
       nonCalculee: "not computed for this file",
       apk: "Download the APK",
@@ -222,6 +222,7 @@
   function courteApp(a){ return (langue !== 'fr' && a['description_courte_' + langue]) ? a['description_courte_' + langue] : a.description_courte; }
   function avertApp(a){ return (langue !== 'fr' && a['avertissement_' + langue]) ? a['avertissement_' + langue] : a.avertissement; }
   function noteApp(a){ return (langue !== 'fr' && a['notes_' + langue]) ? a['notes_' + langue] : a.notes; }
+  function confApp(a){ return (langue !== 'fr' && a['configuration_' + langue]) ? a['configuration_' + langue] : a.configuration; }
   function longueApp(a){ return (langue !== 'fr' && a['description_longue_' + langue]) ? a['description_longue_' + langue] : (a.description_longue || a.description_courte); }
   function catApp(c){ return (langue !== 'fr' && CATEGORIES[c] && CATEGORIES[c][langue]) ? CATEGORIES[c][langue] : c; }
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
@@ -307,6 +308,7 @@
     if(a.categorie) lignes.push([t('categorie'), esc(catApp(a.categorie))]);
     if(a.plateforme === 'windows') { if(a.systeme) lignes.push([t('systeme'), esc(a.systeme)]); }
     else if(a.android_min) lignes.push([t('android'), esc(a.android_min) + ' ' + esc(t('etPlus'))]);
+    if(confApp(a)) lignes.push([t('configuration'), esc(confApp(a))]);
     if(a.paquet) lignes.push([t('paquet'), '<span class="code">' + esc(a.paquet) + '</span>']);
     if(noteApp(a)) lignes.push([t('note'), esc(noteApp(a))]);
     var captures = (a.captures || []).map(function(c){ return '<img src="' + esc(absolu(c)) + '" alt="" loading="lazy">'; }).join('');
