@@ -285,6 +285,36 @@
       "configuration_ar": "أندرويد 10 أو أحدث، وكاميرا، ومعالج arm64. لا حاجة إلى ARCore ولا إلى أي وحدة واقع معزز: التعرّف على الوجوه يجري على الهاتف.",
       "configuration_en": "Android 10 or later, a camera and an arm64 processor. No ARCore or augmented-reality module needed: face detection runs on the phone.",
       "couleur": "#7A5A1E"
+    },
+    {
+      "id": "masques-animaux",
+      "nom": "Masques Animaux",
+      "nom_origine": "Masques Animaux",
+      "nom_ar": "أقنعة الحيوانات",
+      "nom_en": "Animal Masks",
+      "plateforme": "android",
+      "version": "1.2",
+      "version_code": 3,
+      "paquet": "ma.youssef.masquesanimaux",
+      "icone": "2-masques-animaux-icon-512-panda-37976dac.png",
+      "categorie": "Jeux enfants",
+      "description_courte": "Posez un masque d'animal sur le visage des personnes que vous filmez : il suit la tête et s'incline avec elle.",
+      "description_longue": "Posez un masque d'animal sur le visage des personnes que vous filmez : il suit la tête quand elle bouge et s'incline avec elle, jusqu'à cinq personnes, douze têtes au choix, et la photo s'enregistre dans la galerie. La transparence du masque se règle pour laisser deviner le vrai visage ; en revanche il ne reproduit pas les expressions, la bouche ne bouge pas. Tout se passe sur le téléphone, sans compte, sans publicité et sans connexion : l'application n'a pas l'autorisation d'accéder au réseau et ne demande que la caméra.",
+      "description_courte_ar": "ضع قناع حيوان على وجه من تصوّرهم: يتبع الرأس ويميل معه.",
+      "description_longue_ar": "ضع قناع حيوان على وجه الأشخاص الذين تصوّرهم: يتبع الرأس حين يتحرك ويميل معه، حتى خمسة أشخاص، واثنا عشر رأساً للاختيار، والصورة تُحفظ في المعرض. وشفافية القناع قابلة للضبط ليظهر الوجه الحقيقي من خلاله؛ لكنه لا يحاكي التعابير، فالفم لا يتحرك. كل شيء يجري على الهاتف، بلا حساب ولا إعلانات ولا اتصال: التطبيق لا يملك إذن الوصول إلى الشبكة ولا يطلب إلا الكاميرا.",
+      "description_courte_en": "Put an animal mask on the face of the people you film: it follows the head and tilts with it.",
+      "description_longue_en": "Put an animal mask on the face of the people you film: it follows the head when it moves and tilts with it, up to five people, twelve heads to choose from, and the photo is saved to the gallery. The mask's transparency can be adjusted so the real face shows through; it does not mimic expressions, the mouth does not move. Everything happens on the phone, with no account, no ads and no connection: the app is not allowed to reach the network and asks only for the camera.",
+      "apk": "https://yoyo2112-hub.github.io/apps/1-MasquesAnimaux-1.2-760a5a4d.apk",
+      "mode_telechargement": "direct",
+      "taille_octets": 15136531,
+      "sha256": "90eebd111e04caae1fd0ecc9982fab6e0c088a750b671c21db7e387d051a5a3b",
+      "date": "2026-12-15",
+      "android_min": "10",
+      "android_min_api": 29,
+      "couleur": "#2A2622",
+      "configuration": "Android 10 ou plus, un appareil photo et un processeur arm64. Pas besoin d'ARCore : les masques se posent sur les visages détectés sur le téléphone.",
+      "configuration_ar": "أندرويد 10 أو أحدث، وكاميرا، ومعالج arm64. لا حاجة إلى ARCore: تُوضع الأقنعة على الوجوه المكتشفة على الهاتف.",
+      "configuration_en": "Android 10 or later, a camera and an arm64 processor. No ARCore needed: masks are placed on faces detected on the phone."
     }
   ]
 }
