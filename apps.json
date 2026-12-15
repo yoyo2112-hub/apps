@@ -253,6 +253,9 @@
       "date": "2026-12-15",
       "android_min": "8.0",
       "android_min_api": 26,
+      "configuration": "Android 8.0 ou plus, un appareil photo, OpenGL ES 3.0 et un processeur arm64. ARCore est déclaré facultatif : l'installation ne l'exige pas.",
+      "configuration_ar": "أندرويد 8.0 أو أحدث، وكاميرا، وOpenGL ES 3.0، ومعالج arm64. تطبيق ARCore اختياري: التثبيت لا يشترطه.",
+      "configuration_en": "Android 8.0 or later, a camera, OpenGL ES 3.0 and an arm64 processor. ARCore is optional: installing the app does not require it.",
       "couleur": "#0E2233"
     },
     {
@@ -278,6 +281,9 @@
       "date": "2026-12-15",
       "android_min": "10",
       "android_min_api": 29,
+      "configuration": "Android 10 ou plus, un appareil photo et un processeur arm64. Pas besoin d'ARCore ni d'aucun module de réalité augmentée : la détection des visages se fait sur le téléphone.",
+      "configuration_ar": "أندرويد 10 أو أحدث، وكاميرا، ومعالج arm64. لا حاجة إلى ARCore ولا إلى أي وحدة واقع معزز: التعرّف على الوجوه يجري على الهاتف.",
+      "configuration_en": "Android 10 or later, a camera and an arm64 processor. No ARCore or augmented-reality module needed: face detection runs on the phone.",
       "couleur": "#7A5A1E"
     }
   ]
