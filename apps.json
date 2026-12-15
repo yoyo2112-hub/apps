@@ -197,11 +197,39 @@
       "android_min_api": 0,
       "systeme": "Windows 10 ou Windows 11, 64 bits uniquement",
       "couleur": "#0E2233",
-      "notes": "Le programme demande une activation liée au PC, avec un code à demander à l'éditeur. Sans activation, il fonctionne quatorze jours en entier, puis passe en lecture seule.",
-      "notes_ar": "يطلب البرنامج تفعيلاً مرتبطاً بالحاسوب، برمز يُطلب من الناشر. بدون تفعيل يعمل بكامل وظائفه أربعة عشر يوماً، ثم ينتقل إلى وضع القراءة فقط.",
-      "notes_en": "The program asks for an activation tied to the PC, with a code to request from the publisher. Without activation it runs in full for fourteen days, then switches to read-only.",
+      "notes": "Le programme demande une clé d'activation : au premier lancement, il affiche un code d'appareil, vous l'envoyez à l'éditeur, qui vous renvoie la clé. Sans clé, l'essai est complet pendant quatorze jours, puis le programme passe en lecture seule.",
+      "notes_ar": "يطلب البرنامج مفتاح تفعيل: عند أول تشغيل يعرض رمز الجهاز، ترسله إلى الناشر فيعيد إليك المفتاح. وبدون المفتاح تكون التجربة كاملة أربعة عشر يوماً، ثم ينتقل البرنامج إلى وضع القراءة فقط.",
+      "notes_en": "The program asks for an activation key: on first launch it shows a device code, you send it to the publisher, who sends the key back. Without a key the trial runs in full for fourteen days, then the program switches to read-only.",
       "nom_ar": "كاميراتي",
-      "nom_en": "Mes Caméras"
+      "nom_en": "Mes Caméras",
+      "avertissement": "Clé d'activation à demander à l'éditeur : code d'appareil au premier lancement.",
+      "avertissement_ar": "مفتاح التفعيل يُطلب من الناشر: يظهر رمز الجهاز عند أول تشغيل.",
+      "avertissement_en": "Activation key to request from the publisher: a device code appears on first launch."
+    },
+    {
+      "id": "mes-cameras-android",
+      "nom": "Mes Caméras (Android)",
+      "nom_origine": "Mes Caméras (Android)",
+      "plateforme": "android",
+      "version": "1.0",
+      "version_code": 1,
+      "paquet": "ma.youssef.surveillance",
+      "icone": "icone-mes-cameras-512.png",
+      "categorie": "Utilitaires",
+      "description_courte": "Vos caméras du réseau local, en direct, sur le téléphone.",
+      "description_longue": "Une application Android qui retrouve les caméras branchées sur votre réseau local et les ouvre en direct. Elle reconnaît les appareils ONVIF et les marques courantes, lit le flux RTSP et le MJPEG, garde les identifiants chiffrés sur le téléphone, et affiche une caméra à la fois. Elle n'enregistre pas, ne détecte pas les mouvements et ne relit pas les enregistrements du DVR : pour ça, il faut l'application du fabricant. Le trafic non chiffré est accepté, parce que beaucoup d'enregistreurs ne parlent qu'en http sur le réseau local. C'est la première version : elle n'a pas encore tourné sur un téléphone, l'essai de Youssef sera le premier vrai lancement.",
+      "description_courte_ar": "كاميراتك على الشبكة المحلية، مباشرة على الهاتف.",
+      "description_courte_en": "Your cameras on the local network, live on the phone.",
+      "description_longue_ar": "تطبيق أندرويد يعثر على الكاميرات الموصولة بشبكتك المحلية ويفتحها مباشرة. يتعرّف على أجهزة ONVIF والعلامات الشائعة، ويقرأ بث RTSP وMJPEG، ويحفظ بيانات الدخول مشفَّرة على الهاتف، ويعرض كاميرا واحدة في كل مرة. لا يسجّل، ولا يكشف الحركة، ولا يعيد تشغيل تسجيلات المسجّل: لذلك يلزم تطبيق الشركة المصنّعة. ويُقبل النقل غير المشفَّر لأن كثيراً من المسجّلات لا تتحدث إلا عبر http على الشبكة المحلية. هذه أول نسخة: لم تعمل بعد على هاتف، وتجربة يوسف ستكون أول تشغيل حقيقي.",
+      "description_longue_en": "An Android app that finds the cameras plugged into your local network and opens them live. It recognises ONVIF devices and common brands, reads RTSP and MJPEG streams, keeps the credentials encrypted on the phone, and shows one camera at a time. It does not record, does not detect motion and does not play back the recorder's recordings: for that, use the manufacturer's app. Unencrypted traffic is allowed, because many recorders only speak http on the local network. This is the first version: it has not run on a phone yet, Youssef's test will be the first real launch.",
+      "apk": "https://github.com/yoyo2112-hub/apps/releases/download/mes-cameras-android-v1.0/mes-cameras-android-v1.0-ae5db99b.apk",
+      "mode_telechargement": "direct",
+      "taille_octets": 67020,
+      "sha256": "ae5db99b861a0027ad0ac1fd55064f61c49af1af7b73d1d78842fb87395c4363",
+      "date": "2026-12-15",
+      "android_min": "7.0",
+      "android_min_api": 24,
+      "couleur": "#0E2233"
     }
   ]
 }
