@@ -401,6 +401,37 @@
  "configuration_ar": "أندرويد 7.0 أو أحدث، واتصال بالإنترنت لفتح الوثائق. لا كاميرا، ولا حساب، ولا إعلانات: الإذن الوحيد المطلوب هو الوصول إلى الإنترنت.",
  "configuration_en": "Android 7.0 or later, and internet to open the documents. No camera, no account, no ads: the only permission asked for is internet access.",
  "couleur": "#0E2233"
+ },
+ {
+ "id": "remo-tv",
+ "nom": "Remo TV",
+ "nom_origine": "Remo TV",
+ "plateforme": "android",
+ "version": "9.1",
+ "version_code": 12,
+ "paquet": "app.remotv",
+ "icone": "remotv-icone-512-cedf4464.png",
+ "categorie": "Utilitaires",
+ "description_courte": "Télécommande pour Android TV depuis le téléphone : pavé directionnel, OK, retour, accueil, volume et clavier.",
+ "description_courte_ar": "جهاز تحكم لأندرويد تي في من الهاتف: لوحة الاتجاهات، OK، رجوع، الرئيسية، الصوت، ولوحة الكتابة.",
+ "description_courte_en": "A remote for Android TV from the phone: directional pad, OK, back, home, volume and keyboard.",
+ "description_longue": "Télécommande pour Android TV et boîtiers Google TV : depuis le téléphone, le pavé directionnel, la touche OK, retour, accueil, le volume, lecture/pause et la saisie de texte. Côté télévision, il faut une Android TV ou un boîtier Google TV sur le même Wi-Fi ; l'appairage se fait une fois, avec un code à six caractères affiché sur la télé. Le miroir de l'écran est présent dans l'application mais n'a pas encore été confirmé sur une télévision : il n'est donc pas annoncé comme vérifié ici. Aucune caméra, aucun accès au stockage : l'application ne demande que le réseau local.",
+ "description_longue_ar": "جهاز تحكم لأندرويد تي في وأجهزة Google TV: من الهاتف، لوحة الاتجاهات، زر OK، رجوع، الرئيسية، الصوت، التشغيل والإيقاف، وإدخال النص. على جهة التلفاز يلزم تلفاز أندرويد أو جهاز Google TV على نفس شبكة Wi-Fi؛ والاقتران يتم مرة واحدة برمز من ستة أحرف يظهر على التلفاز. ميزة نقل الشاشة موجودة في التطبيق لكنها لم تُؤكَّد بعد على تلفاز، لذلك لا تُقدَّم هنا كمُتحقَّق منها. لا كاميرا ولا وصول إلى التخزين: التطبيق لا يطلب سوى الشبكة المحلية.",
+ "description_longue_en": "A remote for Android TV and Google TV boxes: from the phone, the directional pad, OK, back, home, volume, play/pause and text entry. On the TV side you need an Android TV or a Google TV box on the same Wi-Fi; pairing is done once, with a six-character code shown on the TV. Screen mirroring is present in the app but has not yet been confirmed on a TV, so it is not announced as verified here. No camera, no storage access: the app asks only for the local network.",
+ "avertissement": "Signée avec une clé différente de la 9.0 : désinstallez l'ancienne version avant d'installer celle-ci, puis refaites l'appairage avec la télé.",
+ "avertissement_ar": "موقَّعة بمفتاح مختلف عن الإصدار 9.0: أزل الإصدار القديم قبل تثبيت هذا، ثم أعد الاقتران مع التلفاز.",
+ "avertissement_en": "Signed with a different key than 9.0: uninstall the old version before installing this one, then pair with the TV again.",
+ "apk": "https://yoyo2112-hub.github.io/apps/remotv-9.1-596c7d66.apk",
+ "mode_telechargement": "direct",
+ "taille_octets": 82396,
+ "sha256": "8e5c3580d5495e465ff7b2fb82953b730b449ca5aa969096fba8baa3c368c9aa",
+ "date": "2026-12-16",
+ "android_min": "8.0",
+ "android_min_api": 26,
+ "configuration": "Android 8.0 ou plus sur le téléphone, et une Android TV ou un boîtier Google TV sur le même Wi-Fi. Accès au réseau local uniquement : internet, état du réseau, Wi-Fi et multicast ; aucune caméra, aucun stockage.",
+ "configuration_ar": "أندرويد 8.0 أو أحدث على الهاتف، وتلفاز أندرويد أو جهاز Google TV على نفس شبكة Wi-Fi. الوصول إلى الشبكة المحلية فقط: الإنترنت وحالة الشبكة وWi-Fi والبث المتعدد؛ لا كاميرا ولا تخزين.",
+ "configuration_en": "Android 8.0 or later on the phone, and an Android TV or Google TV box on the same Wi-Fi. Local network access only: internet, network state, Wi-Fi and multicast; no camera, no storage.",
+ "couleur": "#0E2233"
  }
  ]
 }
