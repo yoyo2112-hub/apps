@@ -216,6 +216,7 @@
   var apps = [];
   var categorie = 'Toutes';
   var langue = 'fr';
+  var ficheOuverte = null;   // la fiche affichée, pour la redessiner si la langue change
 
   function t(cle){ return TEXTES[langue][cle]; }
   function nomApp(a){ return (langue !== 'fr' && a['nom_' + langue]) ? a['nom_' + langue] : a.nom; }
@@ -253,6 +254,7 @@
       esc(t('pied3a')) + ' <a href="apps.json">apps.json</a>. ' + esc(t('pied3b')) + ' <a href="' + t('outil') + '">' +
       esc(t('pied3c')) + '</a>.</p><p style="margin-top:14px">Youssef Marjani — ' + esc(t('annee')) + '</p>';
     boutonsLangues(); sections(); dessiner();
+    if(ficheOuverte) fiche(ficheOuverte);   // une fiche ouverte doit suivre la langue choisie
   }
 
   function boutonsLangues(){
@@ -301,6 +303,7 @@
   }
 
   function fiche(a){
+    ficheOuverte = a;
     var lignes = [[t('version'), 'v' + esc(a.version)]];
     if(a.taille_octets) lignes.push([t('taille'), esc(taille(a.taille_octets)) + ' (' + a.taille_octets + ' o)']);
     else if(a.taille_texte) lignes.push([t('taille'), esc(a.taille_texte)]);
@@ -325,6 +328,7 @@
     if(a.id && history.replaceState) history.replaceState(null, '', '#' + a.id);
   }
   function fermer(){
+    ficheOuverte = null;
     volet.hidden = true;
     document.body.style.overflow = '';
     if(history.replaceState) history.replaceState(null, '', location.pathname + location.search);
