@@ -2,7 +2,7 @@
  "format": "mon-store/1",
  "titre": "MarStore",
  "sous_titre": "Applications Android et programmes Windows de Youssef. Touchez une entrée pour voir sa fiche, puis téléchargez le fichier.",
- "mis_a_jour": "2026-12-15",
+ "mis_a_jour": "2026-12-16",
  "applications": [
  {
  "id": "islam",
@@ -343,6 +343,34 @@
  "configuration": "Android 7.0 ou plus, et internet pour lire le catalogue. Aucune caméra, aucun code natif : elle s'installe sur les processeurs 32 et 64 bits. La notification de mise à jour est proposée une fois ; refusée, le store reste complet.",
  "configuration_ar": "أندرويد 7.0 أو أحدث، واتصال بالإنترنت لقراءة الفهرس. لا كاميرا ولا شيفرة أصلية: تُثبَّت على معالجات 32 و64 بت. إشعار التحديث يُقترح مرة واحدة؛ وإن رُفض يبقى المتجر كاملاً.",
  "configuration_en": "Android 7.0 or later, and internet to read the catalogue. No camera, no native code: it installs on 32- and 64-bit processors. The update notification is offered once; if declined, the store stays complete."
+ },
+ {
+ "id": "mon-budget",
+ "nom": "Mon Budget",
+ "nom_origine": "Mon Budget — budget mensuel hors ligne",
+ "plateforme": "android",
+ "version": "1.4.2",
+ "version_code": 8,
+ "paquet": "com.zakaria.budget",
+ "icone": "4-icone-mon-budget-512.png",
+ "categorie": "Finance",
+ "description_courte": "Votre budget du mois : dépenses, charges fixes, crédits et épargne, hors ligne.",
+ "description_courte_ar": "ميزانية شهرك: المصاريف والأعباء الثابتة والأقساط والادخار، دون اتصال.",
+ "description_courte_en": "Your month's budget: expenses, bills, instalments and savings, offline.",
+ "description_longue": "Application de budget mensuel qui fonctionne entièrement sur le téléphone, sans compte ni connexion. Sept onglets. Mois : le total du mois, ce qu'il reste sur le revenu, et les dépenses variables de chaque catégorie comparées à un plafond. Dépenses : la liste groupée par jour, avec la photo du ticket. Charges : le loyer, l'internet, le téléphone, avec leur jour d'échéance et la possibilité d'en suspendre une. Crédits : la mensualité, le nombre d'échéances, le reste à payer et la date de fin, calculés automatiquement. Épargne : un objectif mensuel et les versements, comptés à part du total. Stats : les six derniers mois en barres et la répartition du mois par catégorie. Réglages : la devise (MAD, EUR ou USD), le revenu mensuel, l'export JSON et CSV, un diagnostic et l'effacement des données. Le montant d'un ticket peut être lu sur sa photo : la reconnaissance de texte tourne sur le téléphone, l'application propose les montants qu'elle a trouvés et vous choisissez. Trois widgets d'écran d'accueil ouvrent directement la saisie d'une dépense. Ce qu'elle ne fait pas : pas de synchronisation entre appareils, pas de connexion bancaire, pas de conversion entre devises (changer la devise change l'affichage, pas les montants déjà saisis), pas de rapport PDF, et la sauvegarde JSON ne peut pas être réimportée. Les données sont en clair sur le téléphone, et la sauvegarde automatique d'Android peut les copier dans le cloud du compte Google : désactivez-la pour cette application si le budget ne doit pas quitter l'appareil. L'interface est en français. Développée par Zakaria Annour.",
+ "description_longue_ar": "تطبيق ميزانية شهرية يعمل كاملاً على الهاتف، دون حساب ودون اتصال. سبعة أقسام. الشهر: مجموع الشهر، وما يتبقى من الدخل، والمصاريف المتغيّرة لكل فئة مقابل سقف محدَّد. المصاريف: قائمة مجمّعة حسب اليوم مع صورة التذكرة. الأعباء: الكراء والإنترنت والهاتف، مع يوم الاستحقاق وإمكانية تعليق أحدها. الأقساط: القسط الشهري وعدد الأقساط والمتبقي وتاريخ النهاية، محسوبة تلقائياً. الادخار: هدف شهري والإيداعات، محسوبة خارج المجموع. الإحصاءات: آخر ستة أشهر بأعمدة وتوزيع الشهر حسب الفئة. الإعدادات: العملة (درهم أو يورو أو دولار)، والدخل الشهري، وتصدير JSON وCSV، وتشخيص، ومحو البيانات. ويمكن قراءة مبلغ التذكرة من صورتها: التعرّف على النص يجري على الهاتف، ويقترح التطبيق المبالغ التي وجدها وتختار أنت. وثلاثة أدوات على الشاشة الرئيسية تفتح تسجيل مصروف مباشرة. وما لا يفعله: لا مزامنة بين الأجهزة، ولا اتصال بالبنك، ولا تحويل بين العملات (تغيير العملة يغيّر العرض لا المبالغ المسجّلة)، ولا تقرير PDF، والنسخة الاحتياطية JSON لا يمكن استيرادها. البيانات غير مشفّرة على الهاتف، وقد تنسخها النسخة الاحتياطية التلقائية لأندرويد إلى سحابة حسابك في Google: أوقفها لهذا التطبيق إن كانت الميزانية لا يجب أن تخرج من الجهاز. والواجهة بالفرنسية. من تطوير زكرياء النور.",
+ "description_longue_en": "A monthly budget app that runs entirely on the phone, with no account and no connection. Seven tabs. Month: the month's total, what is left of the income, and each category's variable spending against a limit. Expenses: the list grouped by day, with the receipt photo. Bills: rent, internet, phone, with their due day and the option to pause one. Instalments: the monthly payment, the number of payments, what is left and the end date, worked out automatically. Savings: a monthly goal and the deposits, kept out of the total. Stats: the last six months as bars and the month's split by category. Settings: the currency (MAD, EUR or USD), the monthly income, JSON and CSV export, a diagnostic and erasing the data. A receipt's amount can be read from its photo: text recognition runs on the phone, the app offers the amounts it found and you choose. Three home-screen widgets open the new-expense form directly. What it does not do: no syncing between devices, no bank connection, no currency conversion (changing the currency changes the display, not amounts already entered), no PDF report, and the JSON backup cannot be imported back. The data is unencrypted on the phone, and Android's automatic backup may copy it to the Google account's cloud: turn it off for this app if the budget must not leave the device. The interface is in French. Developed by Zakaria Annour.",
+ "apk": "https://yoyo2112-hub.github.io/apps/4-mon-budget-1.4.2-a22cebb6.apk",
+ "mode_telechargement": "direct",
+ "taille_octets": 12516896,
+ "sha256": "a22cebb6e0787309c1d1a966143610755314926a8a8643c796d56473e1a930b1",
+ "date": "2026-12-16",
+ "android_min": "7.0",
+ "android_min_api": 24,
+ "configuration": "Android 7.0 ou plus, processeur arm64 ou arm 32 bits. L'appareil photo n'est pas obligatoire : sans lui, le scan de ticket est indisponible. Aucune connexion internet n'est nécessaire.",
+ "configuration_ar": "أندرويد 7.0 أو أحدث، ومعالج arm64 أو arm 32 بت. الكاميرا غير إلزامية: بدونها يتعذّر مسح التذكرة. ولا حاجة إلى اتصال بالإنترنت.",
+ "configuration_en": "Android 7.0 or later, arm64 or 32-bit arm processor. A camera is not required: without one, receipt scanning is unavailable. No internet connection is needed.",
+ "couleur": "#0E2233"
  }
  ]
 }
