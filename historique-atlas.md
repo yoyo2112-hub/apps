@@ -3,6 +3,11 @@
 Fichier de travail, tenu par l'agent du store. Il ne fait pas partie de la page publique du catalogue.
 La fiche publique ne garde que les nouveautés de la version en cours.
 
+## 0.9.1 — 17 décembre 2026
+- Correction de l'affichage des panneaux sur téléphone : les boutons du bas du menu sortaient de l'écran.
+- Marges des zones sûres respectées, défilement quand le contenu dépasse.
+- 326 021 octets, versionCode 10, sha256 8296e37b65bcf28023b1e75d55ff5f517a4a6611cb70bb692f469b640d9756b6.
+
 ## 0.9 — 17 décembre 2026
 - Profil persistant séparé de la partie : crédits, victoires, meilleur temps, meilleures vagues.
 - Boutique : trois déblocages permanents (tourelle de départ, forage profond, blindés renforcés).
