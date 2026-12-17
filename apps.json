@@ -434,7 +434,7 @@
     {
       "android_min": "7.0",
       "android_min_api": 24,
-      "apk": "https://yoyo2112-hub.github.io/apps/OperationAtlas-0.9-49f8eae2.apk",
+      "apk": "https://yoyo2112-hub.github.io/apps/OperationAtlas-0.9.1-8296e37b.apk",
       "categorie": "Jeux",
       "configuration": "Android 7.0 ou plus. Aucune permission demandée, aucun compte : le jeu fonctionne entièrement hors ligne.",
       "configuration_ar": "أندرويد 7.0 أو أحدث. لا أذونات ولا حساب: اللعبة تعمل كاملة دون اتصال.",
@@ -444,9 +444,9 @@
       "description_courte": "Jeu de stratégie militaire 3D en temps réel, hors ligne, sans permission ni compte.",
       "description_courte_ar": "لعبة استراتيجية عسكرية ثلاثية الأبعاد في الوقت الحقيقي، دون اتصال، بلا أذونات ولا حساب.",
       "description_courte_en": "A real-time 3D military strategy game, offline, with no permissions and no account.",
-      "description_longue": "Opération Atlas est un jeu de stratégie militaire contemporain, en 3D et en temps réel. On construit sa base sur un terrain en relief, on gère quatre ressources, on recrute des fusiliers et des blindés, et on défend le quartier général contre des vagues ennemies de plus en plus dures : la partie est perdue si le QG tombe, gagnée après huit vagues repoussées. Tout se joue hors ligne, sans compte, sans publicité et sans aucune permission demandée ; l'application ne fait que 318 Ko et demande Android 7.0 ou plus. C'est une version 0.9, en développement actif : elle n'est pas terminée, et d'autres versions suivront.\n\nNouveautés de la 0.9 : un profil persistant garde les crédits, les victoires, le meilleur temps et les meilleures vagues d'une partie à l'autre ; une boutique propose trois déblocages permanents (tourelle de départ, forage profond, blindés renforcés), payables par des codes prépayés qui fonctionnent hors ligne et sont vérifiés par signature ; le sol et la marche des unités ont été refaits.",
-      "description_longue_ar": "عملية أطلس لعبة استراتيجية عسكرية معاصرة، ثلاثية الأبعاد وفي الوقت الحقيقي. تبني قاعدتك على تضاريس مرتفعة، وتدير أربعة موارد، وتجنّد المشاة والمدرعات، وتدافع عن المقر العام ضد موجات عدو تتزايد صعوبتها: تُخسر الجولة إذا سقط المقر، وتُكسَب بعد صدّ ثماني موجات. تُلعب كاملة دون اتصال، بلا حساب ولا إعلانات ولا أي إذن مطلوب؛ وحجم التطبيق 318 كيلوبايت فقط، ويحتاج أندرويد 7.0 أو أحدث. وهذا الإصدار 0.9 قيد التطوير النشط: لم يكتمل بعد، وستتبعه إصدارات أخرى.\n\nجديد الإصدار 0.9: ملف شخصي دائم يحفظ الرصيد والانتصارات وأفضل وقت وأفضل الموجات من جولة إلى أخرى؛ ومتجر يقدّم ثلاثة فتحات دائمة (برج البداية، والحفر العميق، والمدرعات المعزّزة) تُدفع بأكواد مدفوعة مسبقاً تعمل دون اتصال ويُتحقق منها بتوقيع رقمي؛ وأُعيد تصميم الأرضية وحركة الوحدات.",
-      "description_longue_en": "Opération Atlas is a contemporary military strategy game, in 3D and in real time. You build a base on hilly terrain, manage four resources, recruit riflemen and armour, and defend the headquarters against enemy waves that get harder each time: the game is lost if the HQ falls, and won once eight waves have been held. It plays entirely offline, with no account, no ads and no permission asked for; the app is only 318 KB and needs Android 7.0 or later. This is version 0.9, in active development: it is not finished, and further versions will follow.\n\nNew in 0.9: a persistent profile keeps credits, wins, best time and best waves from one game to the next; a shop offers three permanent unlocks (starting turret, deep drilling, reinforced armour), paid for with prepaid codes that work offline and are checked with a signature; the ground and the way units walk have been redone.",
+      "description_longue": "Opération Atlas est un jeu de stratégie militaire contemporain, en 3D et en temps réel. On construit sa base sur un terrain en relief, on gère quatre ressources, on recrute des fusiliers et des blindés, et on défend le quartier général contre des vagues ennemies de plus en plus dures : la partie est perdue si le QG tombe, gagnée après huit vagues repoussées. Tout se joue hors ligne, sans compte, sans publicité et sans aucune permission demandée ; l'application ne fait que 318 Ko et demande Android 7.0 ou plus. C'est une version 0.9.1, en développement actif : elle n'est pas terminée, et d'autres versions suivront.\n\nNouveautés de la 0.9.1 : correction de l'affichage des panneaux sur les téléphones, dont les boutons du bas du menu qui sortaient de l'écran ; les marges des zones sûres sont respectées et le contenu défile quand il dépasse.",
+      "description_longue_ar": "عملية أطلس لعبة استراتيجية عسكرية معاصرة، ثلاثية الأبعاد وفي الوقت الحقيقي. تبني قاعدتك على تضاريس مرتفعة، وتدير أربعة موارد، وتجنّد المشاة والمدرعات، وتدافع عن المقر العام ضد موجات عدو تتزايد صعوبتها: تُخسر الجولة إذا سقط المقر، وتُكسَب بعد صدّ ثماني موجات. تُلعب كاملة دون اتصال، بلا حساب ولا إعلانات ولا أي إذن مطلوب؛ وحجم التطبيق 318 كيلوبايت فقط، ويحتاج أندرويد 7.0 أو أحدث. وهذا الإصدار 0.9.1 قيد التطوير النشط: لم يكتمل بعد، وستتبعه إصدارات أخرى.\n\nجديد الإصدار 0.9.1: تصحيح عرض اللوحات على الهواتف، ومنها أزرار أسفل القائمة التي كانت تخرج عن الشاشة؛ والآن تُراعى هوامش المناطق الآمنة ويُمرَّر المحتوى عند تجاوزه.",
+      "description_longue_en": "Opération Atlas is a contemporary military strategy game, in 3D and in real time. You build a base on hilly terrain, manage four resources, recruit riflemen and armour, and defend the headquarters against enemy waves that get harder each time: the game is lost if the HQ falls, and won once eight waves have been held. It plays entirely offline, with no account, no ads and no permission asked for; the app is only 318 KB and needs Android 7.0 or later. This is version 0.9.1, in active development: it is not finished, and further versions will follow.\n\nNew in 0.9.1: fixed how panels display on phones, including the menu's bottom buttons that were off screen; safe-area margins are now respected and content scrolls when it overflows.",
       "icone": "icone-operation-atlas.png",
       "id": "operation-atlas",
       "mode_telechargement": "direct",
@@ -454,10 +454,10 @@
       "nom_origine": "Opération Atlas",
       "paquet": "com.instinct.operationatlas",
       "plateforme": "android",
-      "sha256": "49f8eae2fe3972a77b5ab1c9fd798f312231c328887a7f4b42eda8071944bde0",
+      "sha256": "8296e37b65bcf28023b1e75d55ff5f517a4a6611cb70bb692f469b640d9756b6",
       "taille_octets": 326021,
-      "version": "0.9",
-      "version_code": 9
+      "version": "0.9.1",
+      "version_code": 10
     }
   ],
   "format": "mon-store/1",
