@@ -1,0 +1,24 @@
+# Opération Atlas — historique des versions
+
+Fichier de travail, tenu par l'agent du store. Il ne fait pas partie de la page publique du catalogue.
+La fiche publique ne garde que les nouveautés de la version en cours.
+
+## 0.9 — 17 décembre 2026
+- Profil persistant séparé de la partie : crédits, victoires, meilleur temps, meilleures vagues.
+- Boutique : trois déblocages permanents (tourelle de départ, forage profond, blindés renforcés).
+- Codes prépayés utilisables hors ligne, vérifiés par signature cryptographique.
+- Sol et marche des unités refaits.
+- 326 021 octets, versionCode 9, sha256 49f8eae2fe3972a77b5ab1c9fd798f312231c328887a7f4b42eda8071944bde0.
+
+## 0.8 — 17 décembre 2026
+- Passe graphique : sol multi-matières, eau animée avec reflets, ciel et soleil, ombres douces.
+- Bâtiments détaillés selon leur type : parabole, cheminées, cuves, drapeau, radar.
+- Réglage Bas dans le menu.
+- Nouvelle icône (1024x1024).
+- 321 925 octets, versionCode 8, sha256 69784fb494a01e6092a163b945dc588b28183e54e7ce87b203466281b42d7d17.
+
+## 0.7 — 17 décembre 2026
+- Première publication : jeu de stratégie militaire 3D en temps réel, hors ligne, sans permission ni compte.
+- Base sur terrain en relief, quatre ressources, fusiliers et blindés, vagues ennemies.
+- Défaite si le QG tombe, victoire après huit vagues repoussées.
+- 374 752 octets, versionCode 7, sha256 ed5f13fb8980520cb62f8af3d6ae3e1762e1e1c97f29578a2c345bbf8bd3ac05.
