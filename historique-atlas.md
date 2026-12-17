@@ -3,7 +3,12 @@
 Fichier de travail, tenu par l'agent du store. Il ne fait pas partie de la page publique du catalogue.
 La fiche publique ne garde que les nouveautés de la version en cours.
 
-## 1.0 — 17 décembre 2026
+## 1.0.1 — 17 décembre 2026
+- Réglage qualité Bas / Auto / Élevé : il règle le nombre de soldats animés (4 jusqu'à 38 m, 12 jusqu'à 62 m, 20 jusqu'à 90 m) au lieu d'une valeur fixe.
+- Mort au sol vérifiée à l'image.
+- 1 104 261 octets, versionCode 12, sha256 3c1824cf5689510a4ceaf56adafe51917630d3b105d9aa7d1187e41f076dd1b2.
+
+## 1.0 — 17 décembre 2026 (retirée avant publication, remplacée par la 1.0.1)
 - Personnages 3D animés à la place des silhouettes en blocs, dans les deux camps (repos, marche, tir, mort).
 - Joueur en vert olive, ennemi en brun sable.
 - Modèle Quaternius, Universal Animation Library, CC0 (domaine public).
