@@ -3,6 +3,12 @@
 Fichier de travail, tenu par l'agent du store. Il ne fait pas partie de la page publique du catalogue.
 La fiche publique ne garde que les nouveautés de la version en cours.
 
+## 1.0 — 17 décembre 2026
+- Personnages 3D animés à la place des silhouettes en blocs, dans les deux camps (repos, marche, tir, mort).
+- Joueur en vert olive, ennemi en brun sable.
+- Modèle Quaternius, Universal Animation Library, CC0 (domaine public).
+- 1 104 261 octets, versionCode 11, sha256 24caded6ae8d4f11531662a5a7443d42295d3d5762254fd9d9891b5461ff28b4.
+
 ## 0.9.1 — 17 décembre 2026
 - Correction de l'affichage des panneaux sur téléphone : les boutons du bas du menu sortaient de l'écran.
 - Marges des zones sûres respectées, défilement quand le contenu dépasse.
