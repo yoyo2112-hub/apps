@@ -373,7 +373,7 @@
     {
       "android_min": "7.0",
       "android_min_api": 24,
-      "apk": "https://yoyo2112-hub.github.io/apps/Dourous-1.9-098f2191.apk",
+      "apk": "https://yoyo2112-hub.github.io/apps/Dourous-2.0-f6f2655e.apk",
       "categorie": "Éducation",
       "configuration": "Android 7.0 ou plus, et internet pour ouvrir les documents. Aucune caméra, aucun compte, aucune publicité : la seule permission demandée est l'accès à internet.",
       "configuration_ar": "أندرويد 7.0 أو أحدث، واتصال بالإنترنت لفتح الوثائق. لا كاميرا، ولا حساب، ولا إعلانات: الإذن الوحيد المطلوب هو الوصول إلى الإنترنت.",
@@ -383,9 +383,9 @@
       "description_courte": "Cours, cahiers d'exercices, évaluations et vidéos des six niveaux du primaire marocain, chaque document avec son site source.",
       "description_courte_ar": "دروس وكراسات تمارين وتقييمات وفيديوهات للمستويات الستة من التعليم الابتدائي المغربي، مع موقع كل وثيقة.",
       "description_courte_en": "Lessons, exercise books, assessments and videos for the six levels of Moroccan primary school, each document with its source site.",
-      "description_longue": "Application indépendante, sans aucun lien avec le ministère de l'Éducation nationale. Elle rassemble, pour les six niveaux du primaire marocain, des cours, des cahiers d'exercices, des évaluations et des vidéos, rangés par niveau et par matière ; chaque document porte le site d'où il vient et la date à laquelle il a été vérifié, et s'ouvre dans l'application elle-même. 1046 documents au total : 615 cours, 114 cahiers d'exercices, 223 évaluations et 94 vidéos. Ce qui manque est écrit plutôt que comblé : l'éducation islamique a maintenant des cahiers d'exercices aux niveaux 1, 3, 4, 5 et 6, il en manque encore au niveau 2 ; l'activité scientifique en a aux niveaux 2, 5 et 6. Les cases restent vides avec leur explication. La seule permission demandée est l'accès à internet.",
-      "description_longue_ar": "تطبيق مستقل، لا علاقة له بوزارة التربية الوطنية. يجمع للمستويات الستة من التعليم الابتدائي المغربي دروساً وكراسات تمارين وتقييمات وفيديوهات، مرتبة حسب المستوى والمادة؛ وتحمل كل وثيقة اسم الموقع الذي جاءت منه وتاريخ التحقق منها، وتُفتح داخل التطبيق نفسه. المجموع 1046 وثيقة: 615 درساً و114 كراس تمارين و223 تقييماً و94 فيديو. وما ينقص يُكتب بدل أن يُملأ: التربية الإسلامية صار لها كراسات تمارين في المستويات 1 و3 و4 و5 و6، ولا يزال ينقصها المستوى 2؛ والنشاط العلمي له كراسات في المستويات 2 و5 و6. وتبقى الخانات فارغة مع تفسيرها. الإذن الوحيد المطلوب هو الوصول إلى الإنترنت.",
-      "description_longue_en": "An independent app, with no link to the Ministry of National Education. For the six levels of Moroccan primary school it gathers lessons, exercise books, assessments and videos, sorted by level and subject; every document carries the site it comes from and the date it was checked, and opens inside the app itself. 1046 documents in total: 615 lessons, 114 exercise books, 223 assessments and 94 videos. What is missing is stated rather than filled in: Islamic education now has exercise books at levels 1, 3, 4, 5 and 6, and still lacks level 2; science activity has them at levels 2, 5 and 6. The slots stay empty with their explanation. The only permission asked for is internet access.",
+      "description_longue": "Application indépendante, sans aucun lien avec le ministère de l'Éducation nationale. Elle rassemble, pour le primaire et le collège marocains, des cours, des cahiers d'exercices, des évaluations et des vidéos, rangés par cycle, par niveau et par matière ; chaque document porte le site d'où il vient et la date à laquelle il a été vérifié, et s'ouvre dans l'application elle-même. Un sélecteur en haut de l'écran passe du Primaire au Collège et au Lycée. L'onglet Lycée est présent mais vide : il affiche « Bientôt disponible ». La seule permission demandée est l'accès à internet.\n\nNouveautés de la 2.0 : un sélecteur Primaire / Collège / Lycée en haut de l'écran ; la première année du collège, entièrement nouvelle, avec 932 documents vérifiés sur neuf matières (maths 380, physique-chimie 253, arabe 78, histoire-géo 64, éducation islamique 43, français 32, SVT 32, anglais 26, informatique 24) ; le primaire est inchangé, avec ses 1046 documents.",
+      "description_longue_ar": "تطبيق مستقل، لا علاقة له بوزارة التربية الوطنية. يجمع، للتعليم الابتدائي والإعدادي المغربي، دروساً وكراسات تمارين وتقييمات وفيديوهات، مرتبة حسب السلك والمستوى والمادة؛ وتحمل كل وثيقة اسم الموقع الذي جاءت منه وتاريخ التحقق منها، وتُفتح داخل التطبيق نفسه. ومُحدِّد في أعلى الشاشة ينقل من الابتدائي إلى الإعدادي إلى الثانوي. وخانة الثانوي موجودة لكنها فارغة: تعرض «قريباً». والإذن الوحيد المطلوب هو الوصول إلى الإنترنت.\n\nجديد الإصدار 2.0: مُحدِّد الابتدائي / الإعدادي / الثانوي في أعلى الشاشة؛ والسنة الأولى إعدادي، جديدة بالكامل، بـ932 وثيقة متحقَّقاً منها في تسع مواد (الرياضيات 380، الفيزياء والكيمياء 253، العربية 78، التاريخ والجغرافيا 64، التربية الإسلامية 43، الفرنسية 32، علوم الحياة والأرض 32، الإنجليزية 26، المعلوميات 24)؛ والابتدائي دون تغيير، بـ1046 وثيقة.",
+      "description_longue_en": "An independent app, with no link to the Ministry of National Education. For Moroccan primary and lower-secondary school it gathers lessons, exercise books, assessments and videos, sorted by cycle, level and subject; every document carries the site it comes from and the date it was checked, and opens inside the app itself. A selector at the top of the screen moves between Primary, Lower secondary and Upper secondary. The Upper secondary tab exists but is empty: it shows “Coming soon”. The only permission asked for is internet access.\n\nNew in 2.0: a Primary / Lower secondary / Upper secondary selector at the top of the screen; the first year of lower secondary, entirely new, with 932 verified documents across nine subjects (maths 380, physics and chemistry 253, Arabic 78, history and geography 64, Islamic education 43, French 32, life and earth sciences 32, English 26, computing 24); primary school is unchanged, with its 1046 documents.",
       "icone": "2-dourous-icon.png",
       "id": "dourous",
       "mode_telechargement": "direct",
@@ -395,10 +395,10 @@
       "nom_origine": "دروس",
       "paquet": "ma.youssef.dourous",
       "plateforme": "android",
-      "sha256": "098f21915053d0cf24b7367d0a9842ffab9939780e5a05758c3d17652afe0226",
-      "taille_octets": 1759622,
-      "version": "1.9",
-      "version_code": 10
+      "sha256": "f6f2655ec957f6525f45a5eeb0f2a25da4bbd20236396aa301d929bddccf7624",
+      "taille_octets": 1800582,
+      "version": "2.0",
+      "version_code": 11
     },
     {
       "android_min": "8.0",
