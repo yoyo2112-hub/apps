@@ -317,7 +317,7 @@
     {
       "android_min": "7.0",
       "android_min_api": 24,
-      "apk": "https://yoyo2112-hub.github.io/apps/1-marstore-1.27.apk",
+      "apk": "https://apps-youssef.pages.dev/1-marstore-1.28.apk",
       "categorie": "Utilitaires",
       "configuration": "Android 7.0 ou plus, et internet pour lire le catalogue. Aucune caméra, aucun code natif : elle s'installe sur les processeurs 32 et 64 bits. La notification de mise à jour est proposée une fois ; refusée, le store reste complet.",
       "configuration_ar": "أندرويد 7.0 أو أحدث، واتصال بالإنترنت لقراءة الفهرس. لا كاميرا ولا شيفرة أصلية: تُثبَّت على معالجات 32 و64 بت. إشعار التحديث يُقترح مرة واحدة؛ وإن رُفض يبقى المتجر كاملاً.",
@@ -327,7 +327,7 @@
       "description_courte": "Le magasin d'applications : catalogue, fiches, téléchargement et installation, avec les mises à jour.",
       "description_courte_ar": "متجر التطبيقات: الفهرس، والبطاقات، والتنزيل والتثبيت، مع التحديثات.",
       "description_courte_en": "The app store: catalogue, details, download and install, updates included.",
-      "description_longue": "Le magasin d'applications installé sur le téléphone : il lit le catalogue en ligne, montre les fiches, télécharge les APK avec la barre de progression, vérifie la taille et l'empreinte du fichier reçu, puis passe la main au programme d'installation Android. Il suit l'installation jusqu'au bout et reprend seul la mise à jour après l'autorisation du système. Il vérifie les mises à jour une fois par jour en arrière-plan et prévient par une notification qui nomme les applications concernées. Il garde le dernier catalogue enregistré quand il n'y a pas de réseau, et parle français, arabe et anglais. Rien ne s'installe sans que vous touchiez le bouton, puis sans la confirmation d'Android.\n\nNouveautés de la 1.27 : chaque ligne concernée affiche la version installée et la version proposée (« v9 → v10 ») ; un bouton « Tout mettre à jour » enchaîne les applications une par une ; la notification de mise à jour est plafonnée à une par 24 heures et donne jusqu'à trois noms ; un bandeau propose d'autoriser les notifications quand elles sont coupées, et une ligne explique la veille batterie de Samsung avec un accès direct au réglage.",
+      "description_longue": "Le magasin d'applications installé sur le téléphone : il lit le catalogue en ligne, montre les fiches, télécharge les APK avec la barre de progression, vérifie la taille et l'empreinte du fichier reçu, puis passe la main au programme d'installation Android. Il suit l'installation jusqu'au bout et reprend seul la mise à jour après l'autorisation du système. Il vérifie les mises à jour une fois par jour en arrière-plan et prévient par une notification qui nomme les applications concernées. Il garde le dernier catalogue enregistré quand il n'y a pas de réseau, et parle français, arabe et anglais. Rien ne s'installe sans que vous touchiez le bouton, puis sans la confirmation d'Android.\n\nNouveautés de la 1.28 : MarStore surveille aussi ses propres mises à jour et prévient quand une nouvelle version du magasin existe, sur un canal de notification séparé de celui des applications, pour qu'une nouvelle version du magasin ne se confonde pas avec les mises à jour d'applications. Tout le reste de la 1.27 est conservé : la version installée et la version proposée sur chaque ligne, le bouton « Tout mettre à jour », la notification plafonnée à une par 24 heures avec trois noms, le bandeau pour autoriser les notifications et l'aide sur la veille batterie de Samsung.",
       "description_longue_ar": "المتجر المثبَّت على الهاتف: يقرأ الفهرس على الإنترنت، ويعرض البطاقات، وينزّل ملفات APK مع شريط التقدّم، ويتحقق من الحجم والبصمة بعد التنزيل، ثم يسلّم الأمر إلى برنامج التثبيت في أندرويد. ويتابع التثبيت إلى آخره، ويستأنف التحديث وحده بعد إذن النظام. ويتحقق من التحديثات مرة واحدة يومياً في الخلفية، وينبّه بإشعار يسمّي التطبيقات المعنية. ويحتفظ بآخر فهرس محفوظ عند انقطاع الاتصال، ويتحدث بالفرنسية والعربية والإنجليزية. ولا يُثبَّت شيء دون أن تلمس الزر، ثم دون تأكيد أندرويد.\n\nجديد الإصدار 1.27: كل سطر معني يعرض الإصدار المثبَّت والإصدار المقترح («v9 ← v10»)؛ وزر «تحديث الكل» يحدّث التطبيقات واحداً بعد آخر؛ وإشعار التحديث محدود بواحد كل 24 ساعة ويذكر حتى ثلاثة أسماء؛ وشريط يقترح السماح بالإشعارات عندما تكون موقوفة، وسطر يشرح توفير طاقة البطارية في سامسونغ مع وصول مباشر إلى الإعداد.",
       "description_longue_en": "The store installed on the phone: it reads the online catalogue, shows each app's details, downloads the APKs with a progress bar, checks the size and fingerprint of the file it received, then hands over to the Android installer. It follows the install through to the end and resumes the update on its own once the system permission is granted. It checks for updates once a day in the background and warns with a notification that names the apps concerned. It keeps the last saved catalogue when there is no network, and speaks French, Arabic and English. Nothing installs without your tap on the button, and then Android's own confirmation.\n\nNew in 1.27: each affected row shows the installed version and the offered one (“v9 → v10”); an “Update all” button chains the apps one after another; the update notification is capped at one per 24 hours and names up to three apps; a banner offers to allow notifications when they are off, and a line explains Samsung's battery sleep with a direct link to the setting.",
       "icone": "logo-192.png",
@@ -337,10 +337,10 @@
       "nom_origine": "MarStore",
       "paquet": "ma.marjani.appstore",
       "plateforme": "android",
-      "sha256": "ad7e2e04059a52f8e2c0937571d6103a19147f4357fd7a86638aa9a8a1925b6d",
-      "taille_octets": 788989,
-      "version": "1.27",
-      "version_code": 28
+      "sha256": "5aa013d98cd09bcbab5d910efaa9b3fa1716420dd7d0fcc3d14c016237541f7c",
+      "taille_octets": 793154,
+      "version": "1.28",
+      "version_code": 29
     },
     {
       "android_min": "7.0",
