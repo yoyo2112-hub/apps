@@ -434,7 +434,7 @@
     {
       "android_min": "7.0",
       "android_min_api": 24,
-      "apk": "https://yoyo2112-hub.github.io/apps/OperationAtlas-0.8-69784fb4.apk",
+      "apk": "https://yoyo2112-hub.github.io/apps/OperationAtlas-0.9-49f8eae2.apk",
       "categorie": "Jeux",
       "configuration": "Android 7.0 ou plus. Aucune permission demandée, aucun compte : le jeu fonctionne entièrement hors ligne.",
       "configuration_ar": "أندرويد 7.0 أو أحدث. لا أذونات ولا حساب: اللعبة تعمل كاملة دون اتصال.",
@@ -444,9 +444,9 @@
       "description_courte": "Jeu de stratégie militaire 3D en temps réel, hors ligne, sans permission ni compte.",
       "description_courte_ar": "لعبة استراتيجية عسكرية ثلاثية الأبعاد في الوقت الحقيقي، دون اتصال، بلا أذونات ولا حساب.",
       "description_courte_en": "A real-time 3D military strategy game, offline, with no permissions and no account.",
-      "description_longue": "Jeu de stratégie militaire contemporain en 3D, en temps réel, qui se joue entièrement hors ligne : ni compte, ni publicité, ni permission demandée. Le joueur construit sa base sur un terrain en relief, gère quatre ressources, recrute des fusiliers et des blindés, et défend contre des vagues ennemies de plus en plus dures. La partie est perdue si le quartier général tombe, gagnée après huit vagues repoussées. L'application ne fait que 314 Ko. C'est une version 0.8, en développement actif : elle n'est pas terminée, et d'autres versions suivront. La 0.8 apporte une passe graphique : sol multi-matières, eau animée avec reflets, ciel et soleil, ombres douces, bâtiments détaillés selon leur type (parabole, cheminées, cuves, drapeau, radar), et un réglage Bas dans le menu pour les téléphones plus modestes.",
-      "description_longue_ar": "لعبة استراتيجية عسكرية معاصرة ثلاثية الأبعاد وفي الوقت الحقيقي، تُلعب كاملة دون اتصال: لا حساب، ولا إعلانات، ولا أي إذن مطلوب. يبني اللاعب قاعدته على تضاريس مرتفعة، ويدير أربعة موارد، ويجنّد المشاة والمدرعات، ويدافع ضد موجات عدو تتزايد صعوبتها. تُخسر الجولة إذا سقط المقر العام، وتُكسَب بعد صدّ ثماني موجات. وحجم التطبيق 314 كيلوبايت فقط. وهذا الإصدار 0.8 قيد التطوير النشط: لم يكتمل بعد، وستتبعه إصدارات أخرى. ويأتي الإصدار 0.8 بتحسين الرسوميات: أرضية متعددة المواد، وماء متحرك بانعكاسات، وسماء وشمس، وظلال ناعمة، ومبانٍ مفصّلة حسب نوعها (طبق استقبال، مداخن، صهاريج، علم، رادار)، وإعداد «منخفض» في القائمة للهواتف الأضعف.",
-      "description_longue_en": "A contemporary military strategy game in 3D, in real time, played entirely offline: no account, no ads, no permission asked for. The player builds a base on hilly terrain, manages four resources, recruits riflemen and armour, and defends against enemy waves that get harder each time. The game is lost if the headquarters falls, and won once eight waves have been held. The app is only 314 KB. This is version 0.8, in active development: it is not finished, and further versions will follow. 0.8 brings a graphics pass: multi-material ground, animated water with reflections, sky and sun, soft shadows, buildings detailed by type (satellite dish, chimneys, tanks, flag, radar), and a Low setting in the menu for more modest phones.",
+      "description_longue": "Jeu de stratégie militaire contemporain en 3D, en temps réel, qui se joue entièrement hors ligne : ni compte, ni publicité, ni permission demandée. Le joueur construit sa base sur un terrain en relief, gère quatre ressources, recrute des fusiliers et des blindés, et défend contre des vagues ennemies de plus en plus dures. La partie est perdue si le quartier général tombe, gagnée après huit vagues repoussées. L'application ne fait que 318 Ko. C'est une version 0.9, en développement actif : elle n'est pas terminée, et d'autres versions suivront. La 0.8 apporte une passe graphique : sol multi-matières, eau animée avec reflets, ciel et soleil, ombres douces, bâtiments détaillés selon leur type (parabole, cheminées, cuves, drapeau, radar), et un réglage Bas dans le menu pour les téléphones plus modestes. La 0.9 ajoute un profil persistant, séparé de la partie en cours : crédits, victoires, meilleur temps et meilleures vagues y sont conservés. Une boutique propose trois déblocages permanents : tourelle de départ, forage profond et blindés renforcés. Des codes prépayés, utilisables hors ligne, sont vérifiés par signature cryptographique. Le sol et la marche des unités ont aussi été refaits.",
+      "description_longue_ar": "لعبة استراتيجية عسكرية معاصرة ثلاثية الأبعاد وفي الوقت الحقيقي، تُلعب كاملة دون اتصال: لا حساب، ولا إعلانات، ولا أي إذن مطلوب. يبني اللاعب قاعدته على تضاريس مرتفعة، ويدير أربعة موارد، ويجنّد المشاة والمدرعات، ويدافع ضد موجات عدو تتزايد صعوبتها. تُخسر الجولة إذا سقط المقر العام، وتُكسَب بعد صدّ ثماني موجات. وحجم التطبيق 318 كيلوبايت فقط. وهذا الإصدار 0.9 قيد التطوير النشط: لم يكتمل بعد، وستتبعه إصدارات أخرى. ويأتي الإصدار 0.8 بتحسين الرسوميات: أرضية متعددة المواد، وماء متحرك بانعكاسات، وسماء وشمس، وظلال ناعمة، ومبانٍ مفصّلة حسب نوعها (طبق استقبال، مداخن، صهاريج، علم، رادار)، وإعداد «منخفض» في القائمة للهواتف الأضعف. ويضيف الإصدار 0.9 ملفاً شخصياً دائماً منفصلاً عن الجولة الجارية: الرصيد والانتصارات وأفضل وقت وأفضل الموجات. ومتجر يقدّم ثلاثة فتحات دائمة: برج البداية، والحفر العميق، والمدرعات المعزّزة. وأكواد مدفوعة مسبقاً تُستعمل دون اتصال ويُتحقق منها بتوقيع رقمي. كما أُعيد تصميم الأرضية وحركة الوحدات.",
+      "description_longue_en": "A contemporary military strategy game in 3D, in real time, played entirely offline: no account, no ads, no permission asked for. The player builds a base on hilly terrain, manages four resources, recruits riflemen and armour, and defends against enemy waves that get harder each time. The game is lost if the headquarters falls, and won once eight waves have been held. The app is only 318 KB. This is version 0.9, in active development: it is not finished, and further versions will follow. 0.8 brings a graphics pass: multi-material ground, animated water with reflections, sky and sun, soft shadows, buildings detailed by type (satellite dish, chimneys, tanks, flag, radar), and a Low setting in the menu for more modest phones. 0.9 adds a persistent profile kept apart from the current game: credits, wins, best time and best waves. A shop offers three permanent unlocks: starting turret, deep drilling and reinforced armour. Prepaid codes work offline and are checked with a cryptographic signature. The ground and the way units walk have also been redone.",
       "icone": "icone-operation-atlas.png",
       "id": "operation-atlas",
       "mode_telechargement": "direct",
@@ -454,14 +454,14 @@
       "nom_origine": "Opération Atlas",
       "paquet": "com.instinct.operationatlas",
       "plateforme": "android",
-      "sha256": "69784fb494a01e6092a163b945dc588b28183e54e7ce87b203466281b42d7d17",
-      "taille_octets": 321925,
-      "version": "0.8",
-      "version_code": 8
+      "sha256": "49f8eae2fe3972a77b5ab1c9fd798f312231c328887a7f4b42eda8071944bde0",
+      "taille_octets": 326021,
+      "version": "0.9",
+      "version_code": 9
     }
   ],
   "format": "mon-store/1",
   "mis_a_jour": "2026-12-16",
   "sous_titre": "Applications Android et programmes Windows de Youssef. Touchez une entrée pour voir sa fiche, puis téléchargez le fichier.",
   "titre": "MarStore"
-}
+    }
