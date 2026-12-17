@@ -3,6 +3,16 @@
 Fichier de travail, tenu par l'agent du store. Il ne fait pas partie de la page publique du catalogue.
 La fiche publique ne garde que les nouveautés de la version en cours.
 
+## 1.0.3 — 17 décembre 2026
+- Veille de version : à l'ouverture, l'application vérifie au maximum une fois par jour, dans le catalogue (https://yoyo2112-hub.github.io/apps/apps.json), s'il existe une version plus récente, et poste une notification. Rien ne s'installe sans l'accord de l'utilisateur.
+- Deux autorisations déclarées en plus : INTERNET (pour cette vérification) et POST_NOTIFICATIONS (pour la notification).
+- Jeu inchangé : les trois fichiers d'assets (app.js, index.html, style.css) sont identiques à la 1.0.2, empreinte pour empreinte ; le seul fichier nouveau est res/drawable/ic_maj.xml.
+- 1 112 522 octets, versionCode 14, sha256 6e1b74117ceec5b96ed55bc3723746eef3cda6f6b587bab722e388a6f6b189f7.
+
+## 1.0.2 — 17 décembre 2026
+- Écran « Aide & commandes », ouvert depuis le menu : objectif du jeu, origine des crédits, recrutement, sélection des soldats, sens des compteurs EFFECTIF et COMMAND., gestes de caméra.
+- 1 104 261 octets, versionCode 13, sha256 a70f81a7bdae750d39db6eda6efd9e24dfe5c0a331afab299af170b489524f9f.
+
 ## 1.0.1 — 17 décembre 2026
 - Réglage qualité Bas / Auto / Élevé : il règle le nombre de soldats animés (4 jusqu'à 38 m, 12 jusqu'à 62 m, 20 jusqu'à 90 m) au lieu d'une valeur fixe.
 - Mort au sol vérifiée à l'image.
