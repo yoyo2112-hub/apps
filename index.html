@@ -68,6 +68,10 @@
   .contact p{margin:0 0 6px}
   .contact a{color:var(--encre);text-decoration:none;border-bottom:1px solid var(--or)}
   .contact a:hover{color:var(--or)}
+  .entete-contact{margin:0;padding:2px 0 10px;font-size:.86rem;line-height:1.5;color:var(--encre-doux)}
+  .entete-contact p{margin:0}
+  .entete-contact a{color:var(--encre);text-decoration:none;border-bottom:1px solid var(--or);white-space:nowrap}
+  .entete-contact a:hover{color:var(--or)}
   .lien.attente{color:var(--discret);font-weight:500;border-bottom:1px dashed var(--trait);cursor:default}
   .lien.attente:hover{color:var(--discret)}
   .lien.second{color:var(--discret);font-weight:500;border-bottom-color:var(--trait)}
@@ -120,6 +124,7 @@
     </div>
     <div class="langues" id="langues" role="group" aria-label="Langue"></div>
   </div>
+  <div class="wrap entete-contact" id="contact-entete"></div>
 </header>
 <main>
   <div class="wrap">
@@ -228,6 +233,7 @@
   var pied = document.getElementById('pied');
   var chapeau = document.getElementById('chapeau');
   var zoneLangues = document.getElementById('langues');
+  var contactEntete = document.getElementById('contact-entete');
   var apps = [];
   var categorie = 'Toutes';
   var langue = 'fr';
@@ -269,9 +275,11 @@
     champ.setAttribute('placeholder', t('recherche'));
     champ.setAttribute('aria-label', t('recherche'));
     zoneLangues.setAttribute('aria-label', t('langue'));
+    contactEntete.innerHTML = '<p>' + esc(t('contactTexte')) + ' '
+      + '<a href="mailto:marstore.marjaninfo@gmail.com">marstore.marjaninfo@gmail.com</a></p>';
     pied.innerHTML = '<p>' + esc(t('pied1')) + '</p><p>' + esc(t('pied2')) + '</p><p>' +
       esc(t('pied3a')) + ' <a href="apps.json">apps.json</a>. ' + esc(t('pied3b')) + ' <a href="' + t('outil') + '">' +
-      esc(t('pied3c')) + '</a>.</p>' + blocContact() + '<p style="margin-top:14px">Youssef Marjani — ' + esc(t('annee')) + '</p>';
+      esc(t('pied3c')) + '</a>.</p>' + '<p style="margin-top:14px">Youssef Marjani — ' + esc(t('annee')) + '</p>';
     boutonsLangues(); sections(); dessiner();
     if(ficheOuverte) fiche(ficheOuverte);   // une fiche ouverte doit suivre la langue choisie
   }
