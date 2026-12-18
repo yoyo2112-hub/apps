@@ -63,6 +63,10 @@
   .lien:hover .fleche{transform:translateX(3px)}
   [dir="rtl"] .lien:hover .fleche{transform:translateX(-3px)}
   [dir="rtl"] .lien .fleche{transform:scaleX(-1)}
+  .contact{margin:22px 0 0;padding-top:14px;border-top:1px solid var(--trait);font-size:.86rem;line-height:1.6;color:var(--encre-doux)}
+  .contact p{margin:0 0 6px}
+  .contact a{color:var(--encre);text-decoration:none;border-bottom:1px solid var(--or)}
+  .contact a:hover{color:var(--or)}
   .lien.attente{color:var(--discret);font-weight:500;border-bottom:1px dashed var(--trait);cursor:default}
   .lien.attente:hover{color:var(--discret)}
   .lien.second{color:var(--discret);font-weight:500;border-bottom-color:var(--trait)}
@@ -152,7 +156,8 @@
       pied2: "Les versions suivantes s'installent par-dessus les précédentes et gardent les données.",
       pied3a: "Catalogue décrit dans", pied3b: "Pour ajouter une application :", pied3c: "l'outil d'ajout",
       outil: "ajouter.html", etPlus: "et plus", langue: "Langue", fermer: "Fermer", annee: "2026",
-      bientot: "Bientôt disponible", badgeBeta: "Bêta"
+      bientot: "Bientôt disponible", badgeBeta: "Bêta",
+      contactTexte: "Pour signaler un bug ou demander une application, écrivez-moi."
     },
     ar: {
       chapeau: "تطبيقات وبرامج أبنيها بنفسي، تُثبَّت مباشرة على الهاتف أو على الحاسوب دون المرور بمتجر Play.",
@@ -173,7 +178,8 @@
       pied2: "الإصدارات التالية تُثبَّت فوق السابقة وتحتفظ بالبيانات.",
       pied3a: "الفهرس موصوف في", pied3b: "لإضافة تطبيق:", pied3c: "أداة الإضافة",
       outil: "ajouter.html", etPlus: "وأحدث", langue: "اللغة", fermer: "إغلاق", annee: "2026",
-      bientot: "قريباً", badgeBeta: "تجريبي"
+      bientot: "قريباً", badgeBeta: "تجريبي",
+      contactTexte: "للإبلاغ عن خطأ أو طلب تطبيق، راسلني."
     },
     en: {
       chapeau: "The apps I build, installed straight on the phone or the PC, without going through the Play Store.",
@@ -194,7 +200,8 @@
       pied2: "Later versions install over the previous ones and keep your data.",
       pied3a: "Catalogue described in", pied3b: "To add an app:", pied3c: "the add tool",
       outil: "ajouter.html", etPlus: "and up", langue: "Language", fermer: "Close", annee: "2026",
-      bientot: "Coming soon", badgeBeta: "Beta"
+      bientot: "Coming soon", badgeBeta: "Beta",
+      contactTexte: "To report a bug or ask for an app, write to me."
     }
   };
   var CATEGORIES = {
@@ -250,6 +257,10 @@
     return '<div class="lettre" style="background:' + esc(a.couleur || '#0E2233') + '">' + esc((nomApp(a) || '?').charAt(0)) + '</div>';
   }
 
+  function blocContact(){
+    return '<div class="contact"><p>' + esc(t('contactTexte')) + '</p><p>'
+      + '<a href="mailto:marstore.marjaninfo@gmail.com">marstore.marjaninfo@gmail.com</a></p></div>';
+  }
   function appliquerLangue(){
     document.documentElement.lang = langue;
     document.documentElement.dir = (langue === 'ar') ? 'rtl' : 'ltr';
@@ -259,7 +270,7 @@
     zoneLangues.setAttribute('aria-label', t('langue'));
     pied.innerHTML = '<p>' + esc(t('pied1')) + '</p><p>' + esc(t('pied2')) + '</p><p>' +
       esc(t('pied3a')) + ' <a href="apps.json">apps.json</a>. ' + esc(t('pied3b')) + ' <a href="' + t('outil') + '">' +
-      esc(t('pied3c')) + '</a>.</p><p style="margin-top:14px">Youssef Marjani — ' + esc(t('annee')) + '</p>';
+      esc(t('pied3c')) + '</a>.</p>' + blocContact() + '<p style="margin-top:14px">Youssef Marjani — ' + esc(t('annee')) + '</p>';
     boutonsLangues(); sections(); dessiner();
     if(ficheOuverte) fiche(ficheOuverte);   // une fiche ouverte doit suivre la langue choisie
   }
@@ -328,7 +339,7 @@
       '<p class="texte">' + esc(longueApp(a)) + '</p>' +
       (avertApp(a) ? '<p class="avert">' + esc(avertApp(a)) + '</p>' : '') +
       (captures ? '<div class="captures">' + captures + '</div>' : '') +
-      '<dl>' + lignes.map(function(l){ return '<dt>' + l[0] + '</dt><dd>' + l[1] + '</dd>'; }).join('') + '</dl>' +
+      '<dl>' + lignes.map(function(l){ return '<dt>' + l[0] + '</dt><dd>' + l[1] + '</dd>'; }).join('') + '</dl>' + blocContact() +
       '<p style="margin-top:22px">' + (a.apk ? '<a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('apk')) + ' ' + FLECHE + '</a>' : '<span class="lien attente">' + esc(t('bientot')) + '</span>') + '</p>';
     panneau.querySelector('.fermer').addEventListener('click', fermer);
     volet.hidden = false;
