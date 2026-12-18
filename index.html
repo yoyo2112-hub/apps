@@ -63,6 +63,8 @@
   .lien:hover .fleche{transform:translateX(3px)}
   [dir="rtl"] .lien:hover .fleche{transform:translateX(-3px)}
   [dir="rtl"] .lien .fleche{transform:scaleX(-1)}
+  .lien.attente{color:var(--discret);font-weight:500;border-bottom:1px dashed var(--trait);cursor:default}
+  .lien.attente:hover{color:var(--discret)}
   .lien.second{color:var(--discret);font-weight:500;border-bottom-color:var(--trait)}
   .lien.second:hover{color:var(--encre)}
   .avis{margin:34px 0;color:var(--discret);font-size:.95rem}
@@ -149,7 +151,8 @@
       pied1: "Les applications s'installent directement. Android demande d'autoriser l'installation depuis cette source au premier fichier : accepter, puis installer.",
       pied2: "Les versions suivantes s'installent par-dessus les précédentes et gardent les données.",
       pied3a: "Catalogue décrit dans", pied3b: "Pour ajouter une application :", pied3c: "l'outil d'ajout",
-      outil: "ajouter.html", etPlus: "et plus", langue: "Langue", fermer: "Fermer", annee: "2026"
+      outil: "ajouter.html", etPlus: "et plus", langue: "Langue", fermer: "Fermer", annee: "2026",
+      bientot: "Bientôt disponible", badgeBeta: "Bêta"
     },
     ar: {
       chapeau: "تطبيقات وبرامج أبنيها بنفسي، تُثبَّت مباشرة على الهاتف أو على الحاسوب دون المرور بمتجر Play.",
@@ -169,7 +172,8 @@
       pied1: "تُثبَّت التطبيقات مباشرة. يطلب أندرويد السماح بالتثبيت من هذا المصدر عند أول ملف: اقبل ثم ثبّت.",
       pied2: "الإصدارات التالية تُثبَّت فوق السابقة وتحتفظ بالبيانات.",
       pied3a: "الفهرس موصوف في", pied3b: "لإضافة تطبيق:", pied3c: "أداة الإضافة",
-      outil: "ajouter.html", etPlus: "وأحدث", langue: "اللغة", fermer: "إغلاق", annee: "2026"
+      outil: "ajouter.html", etPlus: "وأحدث", langue: "اللغة", fermer: "إغلاق", annee: "2026",
+      bientot: "قريباً", badgeBeta: "تجريبي"
     },
     en: {
       chapeau: "The apps I build, installed straight on the phone or the PC, without going through the Play Store.",
@@ -189,7 +193,8 @@
       pied1: "Apps install directly. Android asks you to allow installs from this source the first time: accept, then install.",
       pied2: "Later versions install over the previous ones and keep your data.",
       pied3a: "Catalogue described in", pied3b: "To add an app:", pied3c: "the add tool",
-      outil: "ajouter.html", etPlus: "and up", langue: "Language", fermer: "Close", annee: "2026"
+      outil: "ajouter.html", etPlus: "and up", langue: "Language", fermer: "Close", annee: "2026",
+      bientot: "Coming soon", badgeBeta: "Beta"
     }
   };
   var CATEGORIES = {
@@ -289,14 +294,14 @@
     el.className = 'fiche';
     el.innerHTML =
       '<div class="haut">' + vignette(a) +
-        '<div><h2>' + esc(nomApp(a)) + (a.plateforme === 'windows' ? '<span class="plateforme">' + esc(t('badgeWindows')) + '</span>' : '') + '</h2>'
+        '<div><h2>' + esc(nomApp(a)) + (a.plateforme === 'windows' ? '<span class="plateforme">' + esc(t('badgeWindows')) + '</span>' : '') + (a.beta ? '<span class="plateforme">' + esc(t('badgeBeta')) + '</span>' : '') + '</h2>'
           + '<p class="resume">' + esc(courteApp(a)) + '</p></div>' +
       '</div>' +
       '<p class="meta">' + meta.map(function(m){ return '<span>' + m + '</span>'; }).join('') +
         (a.categorie ? '<span>' + esc(catApp(a.categorie)) + '</span>' : '') + '</p>' +
       (avertApp(a) ? '<p class="avertissement">' + esc(avertApp(a)) + '</p>' : '') +
       '<div class="actions">' +
-        '<a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('telecharger')) + ' ' + FLECHE + '</a>' +
+        (a.apk ? '<a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('telecharger')) + ' ' + FLECHE + '</a>' : '<span class="lien attente">' + esc(t('bientot')) + '</span>') +
         '<button class="lien second" type="button">' + esc(t('fiche')) + '</button>' +
       '</div>';
     el.querySelector('button.lien').addEventListener('click', function(){ fiche(a); });
@@ -319,12 +324,12 @@
     var captures = (a.captures || []).map(function(c){ return '<img src="' + esc(absolu(c)) + '" alt="" loading="lazy">'; }).join('');
     panneau.innerHTML =
       '<button class="fermer" type="button" aria-label="' + esc(t('fermer')) + '">×</button>' +
-      '<div class="haut">' + vignette(a) + '<div><h2 id="panneau-titre">' + esc(nomApp(a)) + '</h2></div></div>' +
+      '<div class="haut">' + vignette(a) + '<div><h2 id="panneau-titre">' + esc(nomApp(a)) + (a.beta ? '<span class="plateforme">' + esc(t('badgeBeta')) + '</span>' : '') + '</h2></div></div>' +
       '<p class="texte">' + esc(longueApp(a)) + '</p>' +
       (avertApp(a) ? '<p class="avert">' + esc(avertApp(a)) + '</p>' : '') +
       (captures ? '<div class="captures">' + captures + '</div>' : '') +
       '<dl>' + lignes.map(function(l){ return '<dt>' + l[0] + '</dt><dd>' + l[1] + '</dd>'; }).join('') + '</dl>' +
-      '<p style="margin-top:22px"><a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('apk')) + ' ' + FLECHE + '</a></p>';
+      '<p style="margin-top:22px">' + (a.apk ? '<a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('apk')) + ' ' + FLECHE + '</a>' : '<span class="lien attente">' + esc(t('bientot')) + '</span>') + '</p>';
     panneau.querySelector('.fermer').addEventListener('click', fermer);
     volet.hidden = false;
     document.body.style.overflow = 'hidden';
