@@ -8,7 +8,10 @@ Toute application publiée sur le store porte, **en haut de son écran d'accueil
 
 - phrase : « Pour signaler un bug ou demander une application, écrivez-moi. » / « للإبلاغ عن خطأ أو طلب تطبيق، راسلني. » / « To report a bug or ask for an app, write to me. »
 - adresse : marstore.marjaninfo@gmail.com, cliquable en `mailto:`
-- place : sous le titre, visible dès l'ouverture, avant la liste ; dans le défilement, pas en pied de page fixe
+- place : en haut, visible dès l'ouverture, dans le défilement, jamais en pied de page fixe.
+  - si l'écran d'accueil a des onglets : la ligne passe AU-DESSUS des onglets, sous le titre
+  - s'il n'y a pas d'onglets : la ligne passe en tête du contenu, sous le titre
+  (précisé le 18 décembre : Dourous l'a au-dessus des onglets, Centre de cours en tête du contenu ; ne pas recompiler pour uniformiser)
 - en arabe : sens de lecture inversé (RTL), adresse alignée à droite, lien toujours cliquable
 - discrète mais lisible : petite taille, couleur douce, pas une bannière
 
