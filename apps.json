@@ -317,7 +317,7 @@
     {
       "android_min": "7.0",
       "android_min_api": 24,
-      "apk": "https://yoyo2112-hub.github.io/apps/1-marstore-1.29.apk",
+      "apk": "https://yoyo2112-hub.github.io/apps/1-marstore-1.30.apk",
       "categorie": "Utilitaires",
       "configuration": "Android 7.0 ou plus, et internet pour lire le catalogue. Aucune caméra, aucun code natif : elle s'installe sur les processeurs 32 et 64 bits. La notification de mise à jour est proposée une fois ; refusée, le store reste complet.",
       "configuration_ar": "أندرويد 7.0 أو أحدث، واتصال بالإنترنت لقراءة الفهرس. لا كاميرا ولا شيفرة أصلية: تُثبَّت على معالجات 32 و64 بت. إشعار التحديث يُقترح مرة واحدة؛ وإن رُفض يبقى المتجر كاملاً.",
@@ -327,9 +327,9 @@
       "description_courte": "Le magasin d'applications : catalogue, fiches, téléchargement et installation, avec les mises à jour.",
       "description_courte_ar": "متجر التطبيقات: الفهرس، والبطاقات، والتنزيل والتثبيت، مع التحديثات.",
       "description_courte_en": "The app store: catalogue, details, download and install, updates included.",
-      "description_longue": "Le magasin d'applications installé sur le téléphone : il lit le catalogue en ligne, montre les fiches, télécharge les APK avec la barre de progression, vérifie la taille et l'empreinte du fichier reçu, puis passe la main au programme d'installation Android. Il suit l'installation jusqu'au bout et reprend seul la mise à jour après l'autorisation du système. Il vérifie les mises à jour une fois par jour en arrière-plan et prévient par une notification qui nomme les applications concernées. Il garde le dernier catalogue enregistré quand il n'y a pas de réseau, et parle français, arabe et anglais. Rien ne s'installe sans que vous touchiez le bouton, puis sans la confirmation d'Android.\n\nNouveautés de la 1.29 : le bandeau sur la veille batterie ouvre maintenant la page batterie de MarStore elle-même, et non plus la liste de toutes les applications. Il disparaît tout seul quand le téléphone a déjà cessé d'endormir le magasin, et revient si l'exception n'a pas été accordée. Le chemin manuel est écrit sous le texte : Paramètres > Applications > MarStore > Batterie > Sans restrictions.",
-      "description_longue_ar": "المتجر المثبَّت على الهاتف: يقرأ الفهرس على الإنترنت، ويعرض البطاقات، وينزّل ملفات APK مع شريط التقدّم، ويتحقق من الحجم والبصمة بعد التنزيل، ثم يسلّم الأمر إلى برنامج التثبيت في أندرويد. ويتابع التثبيت إلى آخره، ويستأنف التحديث وحده بعد إذن النظام. ويتحقق من التحديثات مرة واحدة يومياً في الخلفية، وينبّه بإشعار يسمّي التطبيقات المعنية. ويحتفظ بآخر فهرس محفوظ عند انقطاع الاتصال، ويتحدث بالفرنسية والعربية والإنجليزية. ولا يُثبَّت شيء دون أن تلمس الزر، ثم دون تأكيد أندرويد.\n\nجديد الإصدار 1.29: شريط توفير الطاقة يفتح الآن صفحة بطارية MarStore نفسها، لا قائمة كل التطبيقات. ويختفي وحده عندما يتوقف الهاتف عن إيقاف المتجر، ويعود إن لم يُمنح الاستثناء. والمسار اليدوي مكتوب تحت النص: الإعدادات > التطبيقات > MarStore > البطارية > بلا قيود.",
-      "description_longue_en": "The store installed on the phone: it reads the online catalogue, shows each app's details, downloads the APKs with a progress bar, checks the size and fingerprint of the file it received, then hands over to the Android installer. It follows the install through to the end and resumes the update on its own once the system permission is granted. It checks for updates once a day in the background and warns with a notification that names the apps concerned. It keeps the last saved catalogue when there is no network, and speaks French, Arabic and English. Nothing installs without your tap on the button, and then Android's own confirmation.\n\nNew in 1.29: the battery banner now opens MarStore's own battery page instead of the list of all apps. It disappears on its own once the phone no longer sleeps the store, and comes back if the exemption was not granted. The manual path is written under the text: Settings > Apps > MarStore > Battery > Unrestricted.",
+      "description_longue": "Le magasin d'applications installé sur le téléphone : il lit le catalogue en ligne, montre les fiches, télécharge les APK avec la barre de progression, vérifie la taille et l'empreinte du fichier reçu, puis passe la main au programme d'installation Android. Il suit l'installation jusqu'au bout et reprend seul la mise à jour après l'autorisation du système. Il vérifie les mises à jour une fois par jour en arrière-plan et prévient par une notification qui nomme les applications concernées. Il garde le dernier catalogue enregistré quand il n'y a pas de réseau, et parle français, arabe et anglais. Rien ne s'installe sans que vous touchiez le bouton, puis sans la confirmation d'Android.\n\nNouveautés de la 1.30 : une ligne de contact discrète, en bas de la liste des applications, pour signaler un bug ou demander une application. L'adresse marstore.marjaninfo@gmail.com est cliquable et ouvre votre application de messagerie. Elle s'affiche en français, en arabe et en anglais.",
+      "description_longue_ar": "المتجر المثبَّت على الهاتف: يقرأ الفهرس على الإنترنت، ويعرض البطاقات، وينزّل ملفات APK مع شريط التقدّم، ويتحقق من الحجم والبصمة بعد التنزيل، ثم يسلّم الأمر إلى برنامج التثبيت في أندرويد. ويتابع التثبيت إلى آخره، ويستأنف التحديث وحده بعد إذن النظام. ويتحقق من التحديثات مرة واحدة يومياً في الخلفية، وينبّه بإشعار يسمّي التطبيقات المعنية. ويحتفظ بآخر فهرس محفوظ عند انقطاع الاتصال، ويتحدث بالفرنسية والعربية والإنجليزية. ولا يُثبَّت شيء دون أن تلمس الزر، ثم دون تأكيد أندرويد.\n\nجديد الإصدار 1.29: شريط توفير الطاقة يفتح الآن صفحة بطارية MarStore نفسها، لا قائمة كل التطبيقات. ويختفي وحده عندما يتوقف الهاتف عن إيقاف المتجر، ويعود إن لم يُمنح الاستثناء. والمسار اليدوي مكتوب تحت النص: الإعدادات > التطبيقات > MarStore > البطارية > بلا قيود.\n\nجديد الإصدار 1.30: سطر تواصل بسيط في أسفل قائمة التطبيقات، للإبلاغ عن خطأ أو طلب تطبيق. العنوان marstore.marjaninfo@gmail.com قابل للنقر ويفتح تطبيق البريد لديك. ويظهر بالفرنسية والعربية والإنجليزية.",
+      "description_longue_en": "The store installed on the phone: it reads the online catalogue, shows each app's details, downloads the APKs with a progress bar, checks the size and fingerprint of the file it received, then hands over to the Android installer. It follows the install through to the end and resumes the update on its own once the system permission is granted. It checks for updates once a day in the background and warns with a notification that names the apps concerned. It keeps the last saved catalogue when there is no network, and speaks French, Arabic and English. Nothing installs without your tap on the button, and then Android's own confirmation.\n\nNew in 1.29: the battery banner now opens MarStore's own battery page instead of the list of all apps. It disappears on its own once the phone no longer sleeps the store, and comes back if the exemption was not granted. The manual path is written under the text: Settings > Apps > MarStore > Battery > Unrestricted.\n\nNew in 1.30: a discreet contact line at the bottom of the app list, to report a bug or ask for an app. The address marstore.marjaninfo@gmail.com is tappable and opens your email app. It shows in French, Arabic and English.",
       "icone": "logo-192.png",
       "id": "marstore",
       "mode_telechargement": "direct",
@@ -337,10 +337,10 @@
       "nom_origine": "MarStore",
       "paquet": "ma.marjani.appstore",
       "plateforme": "android",
-      "sha256": "df61e97ebd844d7e2323865eb2752b8d6bd77f9c84bbffde21dbd361de816a4a",
+      "sha256": "d43b315e9662f28e8cfa32f52426a1075e415d09e92d2e7ed98287e39266f31a",
       "taille_octets": 793154,
-      "version": "1.29",
-      "version_code": 30
+      "version": "1.30",
+      "version_code": 31
     },
     {
       "android_min": "7.0",
@@ -476,6 +476,7 @@
       "description_longue": "Course3D est un jeu de course 3D arcade. En mode Course, on affronte trois rivaux sur trois tours chronométrés ; en mode libre, on roule sans contrainte pour prendre la voiture en main. Quatre voitures sont proposées, les dégâts se voient sur la carrosserie, le joystick est proportionnel (plus on pousse, plus on tourne) et la qualité graphique se règle. Le jeu se joue en paysage, entièrement hors ligne, sans publicité et sans achat intégré. Il pèse 23,5 Mo (24 682 402 octets) et demande Android 5.0 ou plus. Cette version est en 64 bits : elle nécessite un téléphone Android 64 bits, c'est-à-dire tous les modèles récents.\n\nNouveautés de la 2.2 : l'icône de lanceur définitive remplace celle de Godot, sur le téléphone comme sur la page. Aucune ligne de jeu n'a changé.",
       "description_longue_ar": "Course3D لعبة سباق ثلاثية الأبعاد بأسلوب الأركيد. في نمط السباق تواجه ثلاثة منافسين على ثلاثة أشواط موقوتة؛ وفي النمط الحر تقود دون قيد لتتعوّد على السيارة. أربع سيارات متاحة، والأضرار تظهر على الهيكل، والمقود تناسبي (كلما زاد الدفع زاد الانحراف) وجودة الرسوميات قابلة للضبط. تُلعب اللعبة بالعرض، دون اتصال بالكامل، بلا إعلانات وبلا شراء داخل التطبيق. ويزن 23,5 ميغابايت (24 682 402 بايت) ويحتاج أندرويد 5.0 أو أحدث. هذا الإصدار 64 بت: يتطلّب هاتفاً بأندرويد 64 بت، أي كل الطرازات الحديثة.\n\nجديد الإصدار 2.2: الأيقونة النهائية تحلّ محلّ أيقونة Godot، على الهاتف وعلى الصفحة. ولم يتغيّر أي سطر من اللعبة.",
       "description_longue_en": "Course3D is an arcade 3D racing game. In Race mode you take on three rivals over three timed laps; in free mode you drive without constraints to get a feel for the car. Four cars are available, damage shows on the bodywork, the joystick is proportional (the further you push, the more you turn) and the graphics quality can be adjusted. The game plays in landscape, entirely offline, with no ads and no in-app purchases. It weighs 23.5 MB (24,682,402 bytes) and needs Android 5.0 or later. This build is 64-bit: it needs a 64-bit Android phone, meaning every recent model.\n\nNew in 2.2: the final launcher icon replaces Godot's, on the phone and on the page. No game code changed.",
+      "icone": "icone-course3d.png",
       "id": "course3d",
       "mode_telechargement": "direct",
       "nom": "Course3D",
@@ -487,8 +488,7 @@
       "sha256": "b0d8050332694e7dc1e3a4d53388cbd211a18a6e1088dae52c3835645f0476fc",
       "taille_octets": 24682402,
       "version": "2.2",
-      "version_code": 15,
-      "icone": "icone-course3d.png"
+      "version_code": 15
     }
   ],
   "format": "mon-store/1",
