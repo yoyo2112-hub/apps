@@ -34,3 +34,4 @@ Le bloc contact est dans l'en-tête du site, sous le titre et avant la barre de 
 ## 4. Où vit le module de veille
 
 Le module de mise à jour (paquet `ma.youssef.maj`, qui prévient l'utilisateur quand le `version_code` du catalogue dépasse celui installé) est déposé dans ce dépôt, dossier `module-veille-version/` : la notice d'intégration, le script de vérification et le zip du code source. Une application qui doit le recevoir le prend là, sans dépendre de personne.
+
