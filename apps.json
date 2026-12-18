@@ -373,13 +373,13 @@
     {
       "android_min": "7.0",
       "android_min_api": 24,
-      "apk": "https://yoyo2112-hub.github.io/apps/Dourous-5.5-a3d3e653.apk",
+      "apk": "https://yoyo2112-hub.github.io/apps/Dourous-5.6-85d8d9fd.apk",
       "categorie": "Éducation",
       "configuration": "Android 7.0 ou plus, et internet pour ouvrir les documents. Aucune caméra, aucun compte, aucune publicité. Deux autorisations seulement : l'accès à internet, et l'affichage de notifications pour prévenir d'une nouvelle version.",
       "configuration_ar": "أندرويد 7.0 أو أحدث، واتصال بالإنترنت لفتح الوثائق. لا كاميرا، ولا حساب، ولا إعلانات. إذنان فقط: الوصول إلى الإنترنت، وإظهار الإشعارات للتنبيه إلى إصدار جديد.",
       "configuration_en": "Android 7.0 or later, and internet to open the documents. No camera, no account, no ads. Two permissions only: internet access, and showing notifications to tell you about a new version.",
       "couleur": "#0E2233",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "description_courte": "Cours, cahiers d'exercices, évaluations et vidéos du primaire au lycée, chaque document avec son site source.",
       "description_courte_ar": "دروس وكراسات تمارين وتقييمات وفيديوهات من الابتدائي إلى الثانوي، مع موقع كل وثيقة.",
       "description_courte_en": "Lessons, exercise books, assessments and videos from primary school to upper secondary, each document with its source site.",
@@ -397,8 +397,8 @@
       "plateforme": "android",
       "sha256": "1f9ed47e800577f51b1172d6d24e024b6a4304e514ac446986d5d48f2fd0696d",
       "taille_octets": 2079179,
-      "version": "5.5",
-      "version_code": 20
+      "version": "5.6",
+      "version_code": 21
     },
     {
       "android_min": "8.0",
