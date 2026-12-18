@@ -26,5 +26,7 @@ Le bloc contact est dans l'en-tête du site, sous le titre et avant la barre de 
 - même certificat de signature que la version précédente
 - versionCode qui monte toujours, versionName cohérent
 - aucune autre modification que celle demandée
+- le `version_code` du catalogue est mis à jour à chaque publication : sans lui, la notification de mise à jour
+  ne part jamais (le module de veille compare le `version_code` du catalogue au versionCode installé)
 - une capture d'écran avant de livrer
 - l'APK vérifié après publication : retéléchargement, taille et empreinte SHA-256 comparées au fichier construit
