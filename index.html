@@ -321,7 +321,7 @@
         (a.categorie ? '<span>' + esc(catApp(a.categorie)) + '</span>' : '') + '</p>' +
       (avertApp(a) ? '<p class="avertissement">' + esc(avertApp(a)) + '</p>' : '') +
       '<div class="actions">' +
-        (a.apk ? '<a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('telecharger')) + ' ' + FLECHE + '</a>' : '<span class="lien attente">' + esc(t('bientot')) + '</span>') +
+        (a.apk ? '<a class="lien" href="' + esc('https://apps-youssef.pages.dev/dl/' + encodeURIComponent(a.id)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('telecharger')) + ' ' + FLECHE + '</a>' : '<span class="lien attente">' + esc(t('bientot')) + '</span>') +
         '<button class="lien second" type="button">' + esc(t('fiche')) + '</button>' +
       '</div>';
     el.querySelector('button.lien').addEventListener('click', function(){ fiche(a); });
@@ -349,7 +349,7 @@
       (avertApp(a) ? '<p class="avert">' + esc(avertApp(a)) + '</p>' : '') +
       (captures ? '<div class="captures">' + captures + '</div>' : '') +
       '<dl>' + lignes.map(function(l){ return '<dt>' + l[0] + '</dt><dd>' + l[1] + '</dd>'; }).join('') + '</dl>' + blocContact() +
-      '<p style="margin-top:22px">' + (a.apk ? '<a class="lien" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('apk')) + ' ' + FLECHE + '</a>' : '<span class="lien attente">' + esc(t('bientot')) + '</span>') + '</p>';
+      '<p style="margin-top:22px">' + (a.apk ? '<a class="lien" href="' + esc('https://apps-youssef.pages.dev/dl/' + encodeURIComponent(a.id)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('apk')) + ' ' + FLECHE + '</a>' : '<span class="lien attente">' + esc(t('bientot')) + '</span>') + '</p>';
     panneau.querySelector('.fermer').addEventListener('click', fermer);
     volet.hidden = false;
     document.body.style.overflow = 'hidden';
