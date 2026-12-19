@@ -436,5 +436,51 @@
   }, true);
 })();
 </script>
+
+<script id="affichage-compteur">
+/* Le chiffre vient du miroir. S'il ne repond pas en deux secondes, la fiche reste telle quelle,
+   sans chiffre et sans rien casser. Ce sont des clics, pas des installations. */
+(function(){
+  var L = {fr:['clic sur Télécharger','clics sur Télécharger'],
+           ar:['نقرة على زر التحميل','نقرات على زر التحميل'],
+           en:['click on Download','clicks on Download']};
+  var donnees = null;
+  function langue(){
+    try { return (localStorage.getItem('langue') || document.documentElement.lang || 'fr').slice(0,2); } catch(e){ return 'fr'; }
+  }
+  function peindre(){
+    if(!donnees) return;
+    var lg = langue(); if(!L[lg]) lg = 'fr';
+    document.querySelectorAll('article.fiche').forEach(function(el){
+      var a = el.querySelector('a[data-dl]');
+      if(!a) return;
+      var id = a.getAttribute('data-dl');
+      var c = donnees[id];
+      var zone = el.querySelector('p.compteur');
+      if(!c){ if(zone) zone.textContent=''; return; }
+      if(!zone){ zone = document.createElement('p'); zone.className='compteur'; el.appendChild(zone); }
+      zone.textContent = c.n + ' ' + L[lg][c.n > 1 ? 1 : 0];
+    });
+  }
+  function charger(){
+    if(/[?&]compteur=off/.test(location.search)) return;
+    var ctrl = null, minuteur = null;
+    try { ctrl = new AbortController(); } catch(e) { ctrl = null; }
+    if(ctrl) minuteur = setTimeout(function(){ try { ctrl.abort(); } catch(e){} }, 2000);
+    var opts = {cache:'no-store'};
+    if(ctrl) opts.signal = ctrl.signal;
+    fetch('https://apps-youssef.pages.dev/api/compteurs', opts)
+      .then(function(r){ return r.json(); })
+      .then(function(d){ if(minuteur) clearTimeout(minuteur); if(d && d.compteurs){ donnees = d.compteurs; peindre(); } })
+      .catch(function(){ if(minuteur) clearTimeout(minuteur); });
+  }
+  charger();
+  /* le changement de langue redessine les fiches : on remet le chiffre apres */
+  document.addEventListener('click', function(){ setTimeout(peindre, 300); }, true);
+})();
+</script>
+<style id="compteur-style">
+  article.fiche p.compteur{margin:8px 0 0;font-size:12px;line-height:1.3;color:#7a7364;letter-spacing:.01em;white-space:nowrap}
+</style>
 </body>
 </html>
