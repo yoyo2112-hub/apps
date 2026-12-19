@@ -5,8 +5,8 @@
    "android_min_api": 24,
    "apk": "https://yoyo2112-hub.github.io/apps/MyBrowser-1.7.1-c9a9395f.apk",
    "captures": [
-    "capture-my-browser-1.png",
-    "capture-my-browser-2.png"
+    "https://yoyo2112-hub.github.io/apps/capture-my-browser-1.png",
+    "https://yoyo2112-hub.github.io/apps/capture-my-browser-2.png"
    ],
    "categorie": "Utilitaires",
    "configuration": "Android 7.0 ou plus. Permissions : accès internet, état du réseau, service de premier plan pour la lecture en arrière-plan, notifications et verrou de réveil. Pas d'accès au stockage, à la position ni aux contacts. Aucun compte, aucune publicité, aucun achat intégré.",
