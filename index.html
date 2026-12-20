@@ -402,7 +402,7 @@
   fetch('apps.json', {cache: 'no-cache'})
     .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function(d){
-      apps = (d.applications || []).slice().sort(function(a, b){ return String(b.date || '').localeCompare(String(a.date || '')); });
+      apps = (d.applications || []).slice().sort(function(a, b){ var oa = (a.ordre == null ? 999 : a.ordre), ob = (b.ordre == null ? 999 : b.ordre); if (oa !== ob) return oa - ob; return String(b.date || '').localeCompare(String(a.date || '')); });
       appliquerLangue();
       var cible = decodeURIComponent((location.hash || '').replace('#', ''));
       if(cible){
