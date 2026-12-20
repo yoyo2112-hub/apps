@@ -60,7 +60,7 @@
     {
       "android_min": "7.0",
       "android_min_api": 24,
-      "apk": "https://yoyo2112-hub.github.io/apps/router-manager-v1.2-82541559.apk",
+      "apk": "https://yoyo2112-hub.github.io/apps/router-manager-v1.3-13daf13b.apk",
       "categorie": "Utilitaires",
       "couleur": "#2C4257",
       "date": "2026-12-20",
@@ -78,11 +78,11 @@
       "nom_en": "Router Manager",
       "nom_origine": "Router Manager — gestionnaire de box fibre",
       "paquet": "com.youssef.routermanager",
-      "sha256": "82541559b9a47f43df33776fde849ae3de32b7e80f0263bd360ca56fa229117e",
+      "sha256": "13daf13b567a1828a688d700a66a85fc196882ef6ce3a565c29511a99b3df042",
       "taille_octets": 146477,
       "taille_texte": "143 Ko",
-      "version": "1.2",
-      "version_code": 3,
+      "version": "1.3",
+      "version_code": 4,
       "ordre": 3
     },
     {
