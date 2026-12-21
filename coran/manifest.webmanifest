@@ -1,0 +1,16 @@
+{
+  "name": "القرآن الكريم — Le Coran",
+  "short_name": "القرآن",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0E2233",
+  "theme_color": "#0E2233",
+  "description": "Lecture, écoute et téléchargement hors-ligne du Coran.",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
