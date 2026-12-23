@@ -396,9 +396,23 @@
     if(btnCopier){
       btnCopier.addEventListener('click', function(){
         var code = a.downloader_code;
-        var fini = function(){ btnCopier.textContent = t('tvCopie'); setTimeout(function(){ btnCopier.textContent = t('tvCopier'); }, 1800); };
-        if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(code).then(fini, fini); }
-        else { fini(); }
+        btnCopier.textContent = t('tvCopie');
+        setTimeout(function(){ btnCopier.textContent = t('tvCopier'); }, 1800);
+        var fini = function(){};
+        var secours = function(){
+          try {
+            var z = document.createElement('textarea');
+            z.value = code; z.setAttribute('readonly', ''); z.style.position = 'fixed'; z.style.opacity = '0';
+            document.body.appendChild(z); z.select();
+            document.execCommand('copy');
+            document.body.removeChild(z);
+          } catch(e){}
+          fini();
+        };
+        try {
+          if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(code).then(fini, secours); }
+          else { secours(); }
+        } catch(e){ secours(); }
       });
     }
     volet.hidden = false;
