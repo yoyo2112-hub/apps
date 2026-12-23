@@ -613,7 +613,7 @@
     {
       "android_min": "10",
       "android_min_api": 29,
-      "apk": "https://yoyo2112-hub.github.io/apps/mic-pro-1.6.1-b89a163c.apk",
+      "apk": "https://yoyo2112-hub.github.io/apps/mic-pro-1.6.2-129a855c.apk",
       "captures": [
         "capture-mic-pro-1-enregistrement.png",
         "capture-mic-pro-2-en-cours.png",
@@ -638,11 +638,11 @@
       "nom_en": "Mic Pro",
       "nom_origine": "Mic Pro — enregistreur vocal",
       "paquet": "ma.youssef.studiovoix",
-      "sha256": "b89a163c9b9069de490da146e99b69510d60c99a45aaccd342eea86811ef9f39",
+      "sha256": "129a855ca3b106c84b3a386704b9fddb9468e0fe1a8353e131522d91601611e8",
       "taille_octets": 182364,
       "taille_texte": "178 Ko",
-      "version": "1.6.1",
-      "version_code": 14
+      "version": "1.6.2",
+      "version_code": 15
     }
   ],
   "format": "mon-store/1",
