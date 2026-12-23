@@ -20,12 +20,12 @@
       "nom_ar": "القرآن الكريم للهاتف",
       "nom_en": "Quran — phone",
       "nom_origine": "Islam — Coran pour le téléphone",
+      "ordre": 1,
       "paquet": "com.youssef.islam",
       "sha256": "1549650084df7dfd07eeb3281bb7b3b8b2f6ccc81a47d37271a41793aac8c8be",
       "taille_octets": 5003702,
       "version": "1.50",
-      "version_code": 52,
-      "ordre": 1
+      "version_code": 52
     },
     {
       "android_min": "7.0",
@@ -51,12 +51,12 @@
       "notes": "Version pour téléviseur ou boîtier Android TV.",
       "notes_ar": "نسخة للتلفاز أو لجهاز Android TV.",
       "notes_en": "Version for a TV or an Android TV box.",
+      "ordre": 2,
       "paquet": "com.youssef.islamtv",
       "sha256": "3be95f6c707d6b97e2161add115e60f35b6b855cb5dc11d6fd37faf323d68c55",
       "taille_octets": 1566056,
       "version": "1.6",
-      "version_code": 9,
-      "ordre": 2
+      "version_code": 9
     },
     {
       "android_min": "7.0",
@@ -78,13 +78,13 @@
       "nom_ar": "مدير الراوتر",
       "nom_en": "Router Manager",
       "nom_origine": "Router Manager — gestionnaire de box fibre",
+      "ordre": 3,
       "paquet": "com.youssef.routermanager",
       "sha256": "29cb5c081ff443efa605ab21f81ccb7724c8aa20b0b1d20c3cf106860058f607",
       "taille_octets": 134189,
       "taille_texte": "143 Ko",
       "version": "1.4",
-      "version_code": 5,
-      "ordre": 3
+      "version_code": 5
     },
     {
       "android_min": "7.0",
@@ -627,9 +627,9 @@
       "description_courte": "Enregistreur vocal : micro 44,1 kHz, effets, montage, export WAV et M4A.",
       "description_courte_ar": "مسجّل صوتي: ميكروفون 44.1 كيلوهرتز، تأثيرات، مونتاج، تصدير WAV وM4A.",
       "description_courte_en": "Voice recorder: 44.1 kHz mic, effects, trim, WAV and M4A export.",
-      "description_longue": "Enregistreur vocal pour des notes nettes. On enregistre en 44,1 kHz mono sans perte, puis on applique une réduction de bruit, un égaliseur trois bandes, un compresseur, une réverbération, un écho ou un changement de voix (vieil homme, garçon, femme, robot, téléphone). On coupe le début et la fin, on exporte en WAV sans perte ou en M4A compressé, et on partage.\n\nVersion libre : enregistrement, trois effets de base, export WAV et bibliothèque. Le montage, l'export M4A et tous les réglages fins se débloquent avec un code d'activation lié à l'appareil : l'application affiche un code d'appareil, on envoie la demande à marstore.marjaninfo@gmail.com, et le code reçu vaut à vie sur ce téléphone, sans internet.\n\nTrois langues : français, arabe et anglais. Les enregistrements restent sur le téléphone, et l'application ne demande que l'accès au microphone et le réglage audio.",
-      "description_longue_ar": "مسجّل صوتي لتسجيل ملاحظات واضحة. التسجيل بجودة 44.1 كيلوهرتز، أحادي، دون فقدان، ثم تقليل الضجيج ومعادل صوتي بثلاثة نطاقات وضاغط ورنين وصدى وتغيير الصوت (رجل مسنّ، ولد، امرأة، روبوت، هاتف). يمكن قص البداية والنهاية، ثم التصدير بصيغة WAV دون فقدان أو M4A مضغوط، والمشاركة.\n\nالنسخة المجانية: التسجيل وثلاثة تأثيرات أساسية وتصدير WAV والمكتبة. أما المونتاج وتصدير M4A وكل الإعدادات الدقيقة فتُفتح برمز تنشيط مرتبط بالجهاز: يعرض التطبيق رمز الجهاز، وتُرسل الطلب إلى marstore.marjaninfo@gmail.com، والرمز المستلم صالح مدى الحياة على هذا الهاتف، دون إنترنت.\n\nثلاث لغات: الفرنسية والعربية والإنجليزية. تبقى التسجيلات على الهاتف، ولا يطلب التطبيق سوى إذن الميكروفون وضبط الصوت.",
-      "description_longue_en": "Voice recorder for clean notes. It records at 44.1 kHz mono, lossless, then applies noise reduction, a three-band equalizer, a compressor, reverb, echo or a voice change (old man, boy, woman, robot, telephone). Trim the start and the end, export as lossless WAV or compressed M4A, and share.\n\nFree version: recording, three basic effects, WAV export and the library. Trimming, M4A export and all the fine settings unlock with an activation code tied to the device: the app shows a device code, you send the request to marstore.marjaninfo@gmail.com, and the code you get back works for life on that phone, offline.\n\nThree languages: French, Arabic and English. Recordings stay on the phone, and the app asks only for microphone access and audio settings.",
+      "description_longue": "Enregistreur vocal pour des notes nettes. On enregistre en 44,1 kHz mono sans perte, puis on applique une réduction de bruit, un égaliseur trois bandes, un compresseur, une réverbération, un écho ou un changement de voix (vieil homme, garçon, femme, robot, téléphone). On coupe le début et la fin, on exporte en WAV sans perte ou en M4A compressé, et on partage.\n\nVersion libre : enregistrement, trois effets de base, export WAV et bibliothèque. Le montage, l'export M4A et tous les réglages fins se débloquent avec un code d'activation lié à l'appareil : l'application affiche un code d'appareil, on envoie la demande à marstore.marjaninfo@gmail.com, et le code reçu vaut à vie sur ce téléphone, sans internet.\n\nTrois langues : français, arabe et anglais. Les enregistrements restent sur le téléphone, et l'application ne demande que l'accès au microphone et le réglage audio.\n\nNouveautés de la 1.6.2 : une ligne de contact discrète en haut de l'écran d'accueil, pour signaler un bug ou demander une application ; l'adresse marstore.marjaninfo@gmail.com est cliquable et ouvre l'application de messagerie. Elle s'affiche dans les trois langues. Même clé de signature : elle s'installe par-dessus la 1.6.1 sans désinstallation. Rien d'autre ne change.",
+      "description_longue_ar": "مسجّل صوتي لتسجيل ملاحظات واضحة. التسجيل بجودة 44.1 كيلوهرتز، أحادي، دون فقدان، ثم تقليل الضجيج ومعادل صوتي بثلاثة نطاقات وضاغط ورنين وصدى وتغيير الصوت (رجل مسنّ، ولد، امرأة، روبوت، هاتف). يمكن قص البداية والنهاية، ثم التصدير بصيغة WAV دون فقدان أو M4A مضغوط، والمشاركة.\n\nالنسخة المجانية: التسجيل وثلاثة تأثيرات أساسية وتصدير WAV والمكتبة. أما المونتاج وتصدير M4A وكل الإعدادات الدقيقة فتُفتح برمز تنشيط مرتبط بالجهاز: يعرض التطبيق رمز الجهاز، وتُرسل الطلب إلى marstore.marjaninfo@gmail.com، والرمز المستلم صالح مدى الحياة على هذا الهاتف، دون إنترنت.\n\nثلاث لغات: الفرنسية والعربية والإنجليزية. تبقى التسجيلات على الهاتف، ولا يطلب التطبيق سوى إذن الميكروفون وضبط الصوت.\n\nجديد الإصدار 1.6.2: سطر تواصل بسيط في أعلى الشاشة الرئيسية، للإبلاغ عن خطأ أو طلب تطبيق، والعنوان marstore.marjaninfo@gmail.com قابل للنقر ويفتح تطبيق البريد. ويظهر باللغات الثلاث. المفتاح نفسه: تُثبَّت فوق الإصدار 1.6.1 دون حذف. ولا يتغير شيء آخر.",
+      "description_longue_en": "Voice recorder for clean notes. It records at 44.1 kHz mono, lossless, then applies noise reduction, a three-band equalizer, a compressor, reverb, echo or a voice change (old man, boy, woman, robot, telephone). Trim the start and the end, export as lossless WAV or compressed M4A, and share.\n\nFree version: recording, three basic effects, WAV export and the library. Trimming, M4A export and all the fine settings unlock with an activation code tied to the device: the app shows a device code, you send the request to marstore.marjaninfo@gmail.com, and the code you get back works for life on that phone, offline.\n\nThree languages: French, Arabic and English. Recordings stay on the phone, and the app asks only for microphone access and audio settings.\n\nWhat's new in 1.6.2: a discreet contact line at the top of the home screen to report a bug or ask for an app; marstore.marjaninfo@gmail.com is clickable and opens the mail app. It shows in all three languages. Same signing key: it installs over 1.6.1 without uninstalling. Nothing else changes.",
       "icone": "icone-mic-pro-512.png",
       "id": "mic-pro",
       "mode_telechargement": "direct",
