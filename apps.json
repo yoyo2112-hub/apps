@@ -20,12 +20,12 @@
       "nom_ar": "القرآن الكريم للهاتف",
       "nom_en": "Quran — phone",
       "nom_origine": "Islam — Coran pour le téléphone",
-      "ordre": 1,
       "paquet": "com.youssef.islam",
       "sha256": "1549650084df7dfd07eeb3281bb7b3b8b2f6ccc81a47d37271a41793aac8c8be",
       "taille_octets": 5003702,
       "version": "1.50",
-      "version_code": 52
+      "version_code": 52,
+      "ordre": 1
     },
     {
       "android_min": "7.0",
@@ -40,6 +40,7 @@
       "description_longue": "La même application, en version pour la télévision : lecture du Coran et horaires de prière, avec une interface prévue pour une télécommande. À installer sur un téléviseur ou un boîtier Android TV, pas sur un téléphone.\n\nNouveautés de la 1.4 : une ligne de contact discrète en haut de l'écran d'accueil, sous le titre. L'adresse marstore.marjaninfo@gmail.com est cliquable à la télécommande et ouvre l'application de messagerie. Elle s'affiche alignée à droite en arabe.\n\nNouveautés de la 1.6 : Saad El Ghamidi (سعد الغامدي) en tête de la liste des récitateurs et par défaut ; les deux récitateurs ajoutés la veille, حسن صالح et يونس اسويلص ; l'avance et le recul de 10 secondes à la télécommande ; et le bouton RETOUR qui ramène à la liste des sourates au lieu de quitter l'application.",
       "description_longue_ar": "النسخة نفسها من تطبيق القرآن، مخصّصة للتلفاز: قراءة القرآن ومواقيت الصلاة بواجهة تُستخدم بجهاز التحكم عن بعد. تُثبَّت على تلفاز أو جهاز Android TV، لا على الهاتف.\n\nجديد الإصدار 1.4: سطر تواصل بسيط في أعلى الشاشة الرئيسية تحت العنوان. العنوان marstore.marjaninfo@gmail.com قابل للنقر بجهاز التحكم ويفتح تطبيق البريد. ويظهر محاذياً إلى اليمين بالعربية.\n\nجديد الإصدار 1.6: سعد الغامدي في أول قائمة القرّاء وهو القارئ الافتراضي؛ والقارئان المضافان أمس، حسن صالح ويونس اسويلص؛ والتقديم والتأخير 10 ثوانٍ بجهاز التحكم؛ وزر الرجوع يعيد إلى قائمة السور بدل الخروج من التطبيق.",
       "description_longue_en": "The same Quran app, made for television: reading and prayer times with an interface built for a remote control. Install it on a TV or an Android TV box, not on a phone.\n\nNew in 1.4: a discreet contact line at the top of the home screen, under the title. The address marstore.marjaninfo@gmail.com can be selected with the remote and opens the email app. It sits right-aligned in Arabic.\n\nNew in 1.6: Saad El Ghamidi (سعد الغامدي) first in the reciter list and the default one; the two reciters added the day before, حسن صالح and يونس اسويلص; 10-second skip forward and back on the remote; and the BACK button returns to the surah list instead of quitting the app.",
+      "downloader_code": "8013872",
       "icone": "icone-islam.png",
       "id": "islam-tv",
       "mode_telechargement": "direct",
@@ -50,12 +51,12 @@
       "notes": "Version pour téléviseur ou boîtier Android TV.",
       "notes_ar": "نسخة للتلفاز أو لجهاز Android TV.",
       "notes_en": "Version for a TV or an Android TV box.",
-      "ordre": 2,
       "paquet": "com.youssef.islamtv",
       "sha256": "3be95f6c707d6b97e2161add115e60f35b6b855cb5dc11d6fd37faf323d68c55",
       "taille_octets": 1566056,
       "version": "1.6",
-      "version_code": 9
+      "version_code": 9,
+      "ordre": 2
     },
     {
       "android_min": "7.0",
@@ -77,13 +78,13 @@
       "nom_ar": "مدير الراوتر",
       "nom_en": "Router Manager",
       "nom_origine": "Router Manager — gestionnaire de box fibre",
-      "ordre": 3,
       "paquet": "com.youssef.routermanager",
       "sha256": "29cb5c081ff443efa605ab21f81ccb7724c8aa20b0b1d20c3cf106860058f607",
       "taille_octets": 134189,
       "taille_texte": "143 Ko",
       "version": "1.4",
-      "version_code": 5
+      "version_code": 5,
+      "ordre": 3
     },
     {
       "android_min": "7.0",

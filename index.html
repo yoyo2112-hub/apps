@@ -98,6 +98,14 @@
   .code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem}
   .captures{display:flex;gap:10px;overflow-x:auto;margin:18px 0 0;padding-bottom:6px}
   .captures img{height:250px;border-radius:8px;border:1px solid var(--trait)}
+  .tv{margin:20px 0 0;padding:16px 18px;border:1px solid var(--trait);border-radius:10px;background:rgba(0,0,0,.025)}
+  .tv h3{margin:0 0 10px;font-size:.95rem;letter-spacing:.02em}
+  .tv-code{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 12px}
+  .tv-code .tv-label{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--discret)}
+  .tv-code strong{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:1.7rem;letter-spacing:.14em;color:var(--accent,#1f6f5c)}
+  .tv-code button{font:inherit;font-size:.8rem;padding:5px 12px;border:1px solid var(--trait);border-radius:999px;background:transparent;color:inherit;cursor:pointer}
+  .tv ol{margin:0 0 10px;padding-inline-start:1.3em;font-size:.9rem;line-height:1.5}
+  .tv .tv-lien{margin:0;font-size:.82rem;color:var(--discret);overflow-wrap:anywhere}
   [dir="rtl"] .marque{text-align:right}
   [dir="rtl"] .langues{direction:ltr}
   [dir="rtl"] .recherche input{text-align:right}
@@ -163,7 +171,16 @@
       pied3a: "Catalogue décrit dans", pied3b: "Pour ajouter une application :", pied3c: "l'outil d'ajout",
       outil: "ajouter.html", etPlus: "et plus", langue: "Langue", fermer: "Fermer", annee: "2026",
       bientot: "Bientôt disponible", badgeBeta: "Bêta",
-      contactTexte: "Pour signaler un bug ou demander une application, écrivez-moi."
+      contactTexte: "Pour signaler un bug ou demander une application, écrivez-moi.",
+      tvTitre: "Installer sur Android TV",
+      tvCode: "Code Downloader",
+      tvCopier: "Copier", tvCopie: "Code copié",
+      tvEtapes: [
+        "Installer l'application Downloader sur la TV (elle est gratuite).",
+        "Ouvrir Downloader, saisir le code ci-dessus, puis valider.",
+        "L'APK se télécharge : accepter l'installation, puis ouvrir l'application."
+      ],
+      tvLien: "Depuis un ordinateur, le même code en lien :"
     },
     ar: {
       chapeau: "تطبيقات وبرامج أبنيها بنفسي، تُثبَّت مباشرة على الهاتف أو على الحاسوب دون المرور بمتجر Play.",
@@ -185,7 +202,16 @@
       pied3a: "الفهرس موصوف في", pied3b: "لإضافة تطبيق:", pied3c: "أداة الإضافة",
       outil: "ajouter.html", etPlus: "وأحدث", langue: "اللغة", fermer: "إغلاق", annee: "2026",
       bientot: "قريباً", badgeBeta: "تجريبي",
-      contactTexte: "للإبلاغ عن خطأ أو طلب تطبيق، راسلني."
+      contactTexte: "للإبلاغ عن خطأ أو طلب تطبيق، راسلني.",
+      tvTitre: "التثبيت على أندرويد تي في",
+      tvCode: "رمز Downloader",
+      tvCopier: "نسخ", tvCopie: "تم نسخ الرمز",
+      tvEtapes: [
+        "ثبّت تطبيق Downloader على التلفاز (مجاني).",
+        "افتح Downloader وأدخل الرمز أعلاه ثم أكّد.",
+        "يبدأ تنزيل ملف APK: اقبل التثبيت ثم افتح التطبيق."
+      ],
+      tvLien: "من الحاسوب، الرمز نفسه على شكل رابط:"
     },
     en: {
       chapeau: "The apps I build, installed straight on the phone or the PC, without going through the Play Store.",
@@ -207,7 +233,16 @@
       pied3a: "Catalogue described in", pied3b: "To add an app:", pied3c: "the add tool",
       outil: "ajouter.html", etPlus: "and up", langue: "Language", fermer: "Close", annee: "2026",
       bientot: "Coming soon", badgeBeta: "Beta",
-      contactTexte: "To report a bug or ask for an app, write to me."
+      contactTexte: "To report a bug or ask for an app, write to me.",
+      tvTitre: "Install on Android TV",
+      tvCode: "Downloader code",
+      tvCopier: "Copy", tvCopie: "Code copied",
+      tvEtapes: [
+        "Install the Downloader app on the TV (it is free).",
+        "Open Downloader, enter the code above and confirm.",
+        "The APK downloads: accept the install, then open the app."
+      ],
+      tvLien: "From a computer, the same code as a link:"
     }
   };
   var CATEGORIES = {
@@ -348,9 +383,24 @@
       '<p class="texte">' + esc(longueApp(a)) + '</p>' +
       (avertApp(a) ? '<p class="avert">' + esc(avertApp(a)) + '</p>' : '') +
       (captures ? '<div class="captures">' + captures + '</div>' : '') +
+      (a.downloader_code ? '<div class="tv"><h3>' + esc(t('tvTitre')) + '</h3>' +
+        '<div class="tv-code"><span class="tv-label">' + esc(t('tvCode')) + '</span><strong>' + esc(a.downloader_code) + '</strong>' +
+        '<button type="button" id="tvCopier">' + esc(t('tvCopier')) + '</button></div>' +
+        '<ol>' + t('tvEtapes').map(function(e){ return '<li>' + esc(e) + '</li>'; }).join('') + '</ol>' +
+        '<p class="tv-lien">' + esc(t('tvLien')) + ' <a href="https://aftv.news/' + esc(a.downloader_code) + '" rel="noopener">aftv.news/' + esc(a.downloader_code) + '</a></p>' +
+        '</div>' : '') +
       '<dl>' + lignes.map(function(l){ return '<dt>' + l[0] + '</dt><dd>' + l[1] + '</dd>'; }).join('') + '</dl>' + blocContact() +
       '<p style="margin-top:22px">' + (a.apk ? '<a class="lien" data-dl="' + esc(a.id) + '" href="' + esc(absolu(a.apk)) + '" rel="noopener">' + esc(a.plateforme === 'windows' ? t('telechargerWindows') : t('apk')) + ' ' + FLECHE + '</a>' : '<span class="lien attente">' + esc(t('bientot')) + '</span>') + '</p>';
     panneau.querySelector('.fermer').addEventListener('click', fermer);
+    var btnCopier = panneau.querySelector('#tvCopier');
+    if(btnCopier){
+      btnCopier.addEventListener('click', function(){
+        var code = a.downloader_code;
+        var fini = function(){ btnCopier.textContent = t('tvCopie'); setTimeout(function(){ btnCopier.textContent = t('tvCopier'); }, 1800); };
+        if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(code).then(fini, fini); }
+        else { fini(); }
+      });
+    }
     volet.hidden = false;
     document.body.style.overflow = 'hidden';
     if(a.id && history.replaceState) history.replaceState(null, '', '#' + a.id);
