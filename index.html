@@ -43,6 +43,7 @@
   .sections button{background:none;border:0;padding:4px 0;font:inherit;font-size:.85rem;color:var(--discret);cursor:pointer;border-bottom:2px solid transparent;letter-spacing:.01em}
   .sections button.on{color:var(--encre);border-bottom-color:var(--or)}
   .sections button:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+  .note-top{margin:14px 0 0;font-size:12.5px;line-height:1.45;color:var(--discret)}
   .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 40px;margin:8px 0 0}
   .fiche{padding:26px 0 24px;border-bottom:1px solid var(--trait);display:flex;flex-direction:column}
   .fiche .haut{display:flex;gap:16px;align-items:flex-start}
@@ -155,6 +156,8 @@
       chapeau: "Les applications que je construis, à installer directement sur le téléphone ou sur le PC, sans passer par le Play Store.",
       recherche: "Rechercher",
       toutes: "Toutes",
+      plusTelechargees: "Les plus téléchargées",
+      noteTop: "Ces chiffres comptent les clics sur le bouton Télécharger depuis le site, pas les installations. Les applications sans chiffre n'en ont pas encore reçu.",
       telecharger: "Télécharger",
       fiche: "La fiche",
       version: "Version", taille: "Taille", publiee: "Publiée le", categorie: "Catégorie",
@@ -186,6 +189,8 @@
       chapeau: "تطبيقات وبرامج أبنيها بنفسي، تُثبَّت مباشرة على الهاتف أو على الحاسوب دون المرور بمتجر Play.",
       recherche: "بحث",
       toutes: "الكل",
+      plusTelechargees: "الأكثر تحميلاً",
+      noteTop: "هذه الأرقام تحسب النقرات على زر التحميل من الموقع، وليست عدد التثبيتات. التطبيقات التي بلا رقم لم تتلقَّ بعد أي نقرة محسوبة.",
       telecharger: "تنزيل",
       fiche: "البطاقة",
       version: "الإصدار", taille: "الحجم", publiee: "تاريخ النشر", categorie: "الفئة",
@@ -217,6 +222,8 @@
       chapeau: "The apps I build, installed straight on the phone or the PC, without going through the Play Store.",
       recherche: "Search",
       toutes: "All",
+      plusTelechargees: "Most downloaded",
+      noteTop: "These figures count clicks on the Download button from the site, not installs. Apps with no figure have not had a counted click yet.",
       telecharger: "Download",
       fiche: "Details",
       version: "Version", taille: "Size", publiee: "Published", categorie: "Category",
@@ -271,6 +278,16 @@
   var contactEntete = document.getElementById('contact-entete');
   var apps = [];
   var categorie = 'Toutes';
+  var TOP = '__top__';
+  var COMPTEURS = (typeof window !== 'undefined' && window.MARSTORE_COMPTEURS) || null;
+  var noteTop = document.createElement('p');
+  noteTop.className = 'note-top'; noteTop.hidden = true;
+  if(grille && grille.parentNode) grille.parentNode.insertBefore(noteTop, grille);
+  document.addEventListener('marstore-compteurs', function(){
+    COMPTEURS = window.MARSTORE_COMPTEURS || null;
+    if(categorie === TOP) dessiner();
+  });
+  function nbClics(a){ var c = COMPTEURS && COMPTEURS[a.id]; return (c && typeof c.n === 'number') ? c.n : -1; }
   var langue = 'fr';
   var ficheOuverte = null;   // la fiche affichée, pour la redessiner si la langue change
 
@@ -432,11 +449,18 @@
     var q = champ.value.trim().toLowerCase();
     grille.innerHTML = '';
     var vus = apps.filter(function(a){
-      var okCat = categorie === 'Toutes' || a.categorie === categorie;
+      var okCat = (categorie === 'Toutes' || categorie === TOP) || a.categorie === categorie;
       var texte = [nomApp(a), courteApp(a), longueApp(a), catApp(a.categorie)].join(' ').toLowerCase();
       return okCat && (!q || texte.indexOf(q) !== -1);
     });
+    if(categorie === TOP){
+      /* les applis avec un compteur d'abord, de la plus telechargee a la moins ; les autres ensuite,
+         dans l'ordre du catalogue et sans chiffre. Le tri est stable : a egalite, l'ordre du catalogue reste. */
+      vus.sort(function(x, y){ return nbClics(y) - nbClics(x); });
+    }
     vus.forEach(function(a){ grille.appendChild(carte(a)); });
+    noteTop.hidden = (categorie !== TOP);
+    if(categorie === TOP) noteTop.textContent = t('noteTop');
     if(!vus.length){
       avis.hidden = false;
       avis.textContent = apps.length ? t('aucune') : t('vide');
@@ -446,14 +470,14 @@
   }
 
   function sections(){
-    var liste = ['Toutes'];
+    var liste = ['Toutes', TOP];
     apps.forEach(function(a){ if(a.categorie && liste.indexOf(a.categorie) === -1) liste.push(a.categorie); });
     zoneSections.innerHTML = '';
     liste.forEach(function(c){
       var b = document.createElement('button');
       b.type = 'button';
       b.className = (c === categorie) ? 'on' : '';
-      b.textContent = (c === 'Toutes') ? t('toutes') : catApp(c);
+      b.textContent = (c === 'Toutes') ? t('toutes') : (c === TOP ? t('plusTelechargees') : catApp(c));
       b.addEventListener('click', function(){ categorie = c; sections(); dessiner(); });
       zoneSections.appendChild(b);
     });
@@ -535,7 +559,8 @@
     if(ctrl) opts.signal = ctrl.signal;
     fetch('https://apps-youssef.pages.dev/api/compteurs', opts)
       .then(function(r){ return r.json(); })
-      .then(function(d){ if(minuteur) clearTimeout(minuteur); if(d && d.compteurs){ donnees = d.compteurs; peindre(); } })
+      .then(function(d){ if(minuteur) clearTimeout(minuteur); if(d && d.compteurs){ donnees = d.compteurs; window.MARSTORE_COMPTEURS = d.compteurs; peindre();
+        try { document.dispatchEvent(new CustomEvent('marstore-compteurs')); } catch(e){ var ev = document.createEvent('Event'); ev.initEvent('marstore-compteurs', true, true); document.dispatchEvent(ev); } } })
       .catch(function(){ if(minuteur) clearTimeout(minuteur); });
   }
   charger();
