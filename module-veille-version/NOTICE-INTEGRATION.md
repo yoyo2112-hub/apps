@@ -5,8 +5,8 @@ l'application est publiée dans le catalogue MarStore, et si oui il affiche **un
 la version disponible et la version installée. Rien ne se télécharge ni ne s'installe tout seul : la notification ouvre la
 page de téléchargement, l'utilisateur décide.
 
-Il a été intégré à Dourous 5.x, à Opération Atlas 1.0.3+ et à MarStore 1.29+. C'est la version de MarStore 1.31 qui est
-fournie ici, avec l'icône de notification utilisée par Dourous et Atlas.
+Il a été intégré à plusieurs applications du store, dont Opération Atlas 1.0.3+ et MarStore 1.29+. C'est la version de MarStore 1.31 qui est
+fournie ici, avec l'icône de notification utilisée par Opération Atlas.
 
 ## Ce que contient l'archive
 
@@ -55,7 +55,7 @@ C'est tout. `onLaunch(Activity)` demande aussi la permission des notifications s
 réponse est mémorisée) puis lance le contrôle. Si l'application n'a pas d'`Activity` sous la main, il existe
 `onLaunch(Context)`, qui ne demande pas la permission mais fait le contrôle.
 
-Variante utilisée par Dourous : la notification part quand l'utilisateur **quitte** l'application, pour ne pas tomber au
+Variante utilisée par certaines applications : la notification part quand l'utilisateur **quitte** l'application, pour ne pas tomber au
 milieu d'une lecture. Cela se fait avec un appel supplémentaire dans `onStop()` ou `onPause()`, avec la variante du
 module qui expose `onDepart(Activity)`. Demandez-la si vous la voulez, elle n'est pas dans cette archive.
 
